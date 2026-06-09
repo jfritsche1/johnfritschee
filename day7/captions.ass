@@ -1,0 +1,94 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap, Arial, 78, &H00FFFFFF, &H000000FF, &H00000000, &H64000000, -1, 0, 0, 0, 100, 100, 0, 0, 1, 6, 3, 2, 80, 80, 500, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.50,0:00:01.00,Cap,,0,0,0,,TODAY,
+Dialogue: 0,0:00:01.00,0:00:01.24,Cap,,0,0,0,,I'M GOING TO
+Dialogue: 0,0:00:01.24,0:00:01.80,Cap,,0,0,0,,SHARE ONE OF
+Dialogue: 0,0:00:01.80,0:00:02.34,Cap,,0,0,0,,THE MOST IMPORTANT
+Dialogue: 0,0:00:02.34,0:00:03.06,Cap,,0,0,0,,LESSONS I EVER
+Dialogue: 0,0:00:03.06,0:00:04.54,Cap,,0,0,0,,LEARNED.
+Dialogue: 0,0:00:04.54,0:00:06.22,Cap,,0,0,0,,OBSERVE THE SABBATH.
+Dialogue: 0,0:00:06.22,0:00:07.02,Cap,,0,0,0,,TAKE A DAY
+Dialogue: 0,0:00:07.02,0:00:08.34,Cap,,0,0,0,,OFF EACH WEEK.
+Dialogue: 0,0:00:08.34,0:00:09.06,Cap,,0,0,0,,WHEN I WAS
+Dialogue: 0,0:00:09.06,0:00:09.48,Cap,,0,0,0,,GOING TO SCHOOL
+Dialogue: 0,0:00:09.48,0:00:10.30,Cap,,0,0,0,,AND WORKING AT
+Dialogue: 0,0:00:10.30,0:00:11.08,Cap,,0,0,0,,THE SAME TIME,
+Dialogue: 0,0:00:11.08,0:00:12.54,Cap,,0,0,0,,WE HAD A
+Dialogue: 0,0:00:12.54,0:00:13.38,Cap,,0,0,0,,GOAL OF GRADUATING
+Dialogue: 0,0:00:13.38,0:00:14.66,Cap,,0,0,0,,DEBT-FREE WITH
+Dialogue: 0,0:00:14.66,0:00:15.54,Cap,,0,0,0,,A MASTER'S,
+Dialogue: 0,0:00:15.54,0:00:16.76,Cap,,0,0,0,,SO THAT MEANT
+Dialogue: 0,0:00:16.76,0:00:17.14,Cap,,0,0,0,,THAT I WAS
+Dialogue: 0,0:00:17.14,0:00:18.04,Cap,,0,0,0,,WORKING DURING SCHOOL
+Dialogue: 0,0:00:18.04,0:00:18.62,Cap,,0,0,0,,TO SUPPORT MY
+Dialogue: 0,0:00:18.62,0:00:19.22,Cap,,0,0,0,,FAMILY.
+Dialogue: 0,0:00:19.22,0:00:20.36,Cap,,0,0,0,,I WOULD WORK
+Dialogue: 0,0:00:20.36,0:00:21.74,Cap,,0,0,0,,60 TO 70
+Dialogue: 0,0:00:21.74,0:00:22.44,Cap,,0,0,0,,HOURS A WEEK,
+Dialogue: 0,0:00:22.44,0:00:24.24,Cap,,0,0,0,,SOMETIMES 80,
+Dialogue: 0,0:00:24.24,0:00:26.00,Cap,,0,0,0,,BUT EVERY
+Dialogue: 0,0:00:26.00,0:00:26.56,Cap,,0,0,0,,SUNDAY,
+Dialogue: 0,0:00:26.56,0:00:28.12,Cap,,0,0,0,,MY FAMILY KNEW
+Dialogue: 0,0:00:28.12,0:00:29.04,Cap,,0,0,0,,THAT THEY HAD
+Dialogue: 0,0:00:29.04,0:00:30.30,Cap,,0,0,0,,MY FULL ATTENTION.
+Dialogue: 0,0:00:30.30,0:00:31.48,Cap,,0,0,0,,I WOULD TURN
+Dialogue: 0,0:00:31.48,0:00:32.36,Cap,,0,0,0,,OFF MY PHONE
+Dialogue: 0,0:00:32.36,0:00:33.36,Cap,,0,0,0,,A LOT OF
+Dialogue: 0,0:00:33.36,0:00:33.78,Cap,,0,0,0,,TIMES,
+Dialogue: 0,0:00:33.78,0:00:34.50,Cap,,0,0,0,,AND WE WOULDN'T
+Dialogue: 0,0:00:34.50,0:00:35.44,Cap,,0,0,0,,WATCH MOVIES OR
+Dialogue: 0,0:00:35.44,0:00:36.16,Cap,,0,0,0,,PUT THE TV
+Dialogue: 0,0:00:36.16,0:00:36.58,Cap,,0,0,0,,ON.
+Dialogue: 0,0:00:36.58,0:00:37.64,Cap,,0,0,0,,WE WERE FULLY
+Dialogue: 0,0:00:37.64,0:00:38.68,Cap,,0,0,0,,THERE AND CONNECTED,
+Dialogue: 0,0:00:38.68,0:00:40.18,Cap,,0,0,0,,AND NOW MY
+Dialogue: 0,0:00:40.18,0:00:40.68,Cap,,0,0,0,,KIDS ARE MUCH
+Dialogue: 0,0:00:40.68,0:00:41.00,Cap,,0,0,0,,OLDER,
+Dialogue: 0,0:00:41.00,0:00:41.50,Cap,,0,0,0,,AND THEY KNOW
+Dialogue: 0,0:00:41.50,0:00:43.16,Cap,,0,0,0,,ON SUNDAY I
+Dialogue: 0,0:00:43.16,0:00:44.18,Cap,,0,0,0,,AM THERE.
+Dialogue: 0,0:00:44.18,0:00:45.26,Cap,,0,0,0,,I AM FULLY
+Dialogue: 0,0:00:45.26,0:00:47.04,Cap,,0,0,0,,AWARE OF WHAT'S
+Dialogue: 0,0:00:47.04,0:00:47.50,Cap,,0,0,0,,GOING ON.
+Dialogue: 0,0:00:47.50,0:00:49.06,Cap,,0,0,0,,I'M FULLY
+Dialogue: 0,0:00:49.06,0:00:49.72,Cap,,0,0,0,,INVOLVED,
+Dialogue: 0,0:00:49.72,0:00:51.52,Cap,,0,0,0,,AND IT'S
+Dialogue: 0,0:00:51.52,0:00:52.16,Cap,,0,0,0,,BEEN A HUGE
+Dialogue: 0,0:00:52.16,0:00:53.02,Cap,,0,0,0,,BLESSING TO OUR
+Dialogue: 0,0:00:53.02,0:00:54.92,Cap,,0,0,0,,FAMILY IN MORE
+Dialogue: 0,0:00:54.92,0:00:55.52,Cap,,0,0,0,,WAYS THAN I
+Dialogue: 0,0:00:55.52,0:00:56.00,Cap,,0,0,0,,COULD EVEN IMAGINE.
+Dialogue: 0,0:00:56.00,0:00:57.22,Cap,,0,0,0,,SO,
+Dialogue: 0,0:00:57.22,0:00:58.32,Cap,,0,0,0,,I WOULD ENCOURAGE
+Dialogue: 0,0:00:58.32,0:00:59.24,Cap,,0,0,0,,YOU TO TAKE
+Dialogue: 0,0:00:59.24,0:01:01.02,Cap,,0,0,0,,SOME TIME TOMORROW
+Dialogue: 0,0:01:01.02,0:01:02.50,Cap,,0,0,0,,ON SUNDAY
+Dialogue: 0,0:01:02.50,0:01:05.04,Cap,,0,0,0,,TO JUST DISCONNECT
+Dialogue: 0,0:01:05.04,0:01:06.64,Cap,,0,0,0,,FROM THE
+Dialogue: 0,0:01:06.64,0:01:07.22,Cap,,0,0,0,,INTERNET,
+Dialogue: 0,0:01:07.22,0:01:08.68,Cap,,0,0,0,,FROM THE
+Dialogue: 0,0:01:08.68,0:01:09.62,Cap,,0,0,0,,ONLINE REALM,
+Dialogue: 0,0:01:09.62,0:01:11.24,Cap,,0,0,0,,AND CONNECT TO
+Dialogue: 0,0:01:11.24,0:01:11.96,Cap,,0,0,0,,THE PEOPLE AROUND
+Dialogue: 0,0:01:11.96,0:01:12.48,Cap,,0,0,0,,YOU THAT ARE
+Dialogue: 0,0:01:12.48,0:01:13.66,Cap,,0,0,0,,CLOSEST TO YOU.
+Dialogue: 0,0:01:13.66,0:01:14.62,Cap,,0,0,0,,CONNECT TO GOD.
+Dialogue: 0,0:01:14.62,0:01:15.52,Cap,,0,0,0,,CONNECT TO YOUR
+Dialogue: 0,0:01:15.52,0:01:16.88,Cap,,0,0,0,,FAMILY AND FRIENDS,
+Dialogue: 0,0:01:16.88,0:01:18.92,Cap,,0,0,0,,AND ENJOY
+Dialogue: 0,0:01:18.92,0:01:20.58,Cap,,0,0,0,,A GREAT RESTFUL
+Dialogue: 0,0:01:20.58,0:01:22.02,Cap,,0,0,0,,SABBATH.
+Dialogue: 0,0:01:22.02,0:01:23.02,Cap,,0,0,0,,SEE YOU NEXT
+Dialogue: 0,0:01:23.02,0:01:23.48,Cap,,0,0,0,,WEEK.

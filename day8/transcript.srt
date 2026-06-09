@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:02,540
+Dividends are money you receive for owning a stock.
+
+2
+00:00:02,760 --> 00:00:07,360
+The company decides how much they're going to pay for a dividend and the frequency in which they're going to pay it.
+
+3
+00:00:07,440 --> 00:00:12,820
+Not all stocks have dividends, but we can pretty easily find out with a Google search if they do.
+
+4
+00:00:13,040 --> 00:00:21,600
+If we go to Google and look for Coca-Cola dividend, we're going to see the amount paid annually, 2.66%.
+
+5
+00:00:21,600 --> 00:00:25,580
+That means that the quarterly dividend is 53 cents.
+
+6
+00:00:25,800 --> 00:00:29,560
+But there's a couple of things we want to know with a stock when we're considering the dividend.
+
+7
+00:00:30,060 --> 00:00:36,720
+If we go to dividend.com, we can search for, let's go KO, that's the ticker for Coca-Cola.
+
+8
+00:00:37,000 --> 00:00:42,460
+So as we bring up the stock, we want to look at the frequency in which they're paying the dividend and how much.
+
+9
+00:00:42,880 --> 00:00:52,580
+So if we look at the frequency, we can see it's quarterly, and then we can see that an annualized dividend yield is $2.12.
+
+10
+00:00:53,880 --> 00:00:57,160
+And if we go down, we can see the dates that are important.
+
+11
+00:00:57,460 --> 00:01:00,500
+The next expected pay date is July 1st, 2026.
+
+12
+00:01:00,780 --> 00:01:05,280
+If you purchase your shares before June 12th, then you're going to receive the dividend payout.
+
+13
+00:01:05,740 --> 00:01:08,780
+Reinvesting dividends is a great way to compound your returns.
+
+14
+00:01:08,960 --> 00:01:19,120
+It makes it to where you go from a linear increase based on price action to a compounding return that's going to be continually working for you and making you money.
+
+15
+00:01:19,260 --> 00:01:21,720
+This is not financial advice, this is financial education.
+
+16
+00:01:22,160 --> 00:01:27,560
+So go look and find some stocks that you're interested in, make some good decisions, and I'll see you tomorrow.
+

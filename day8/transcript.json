@@ -1,0 +1,1775 @@
+{
+  "device": "cuda/float16",
+  "source": "/media/john/Storage1/johnfritschee/Day8of30.mp4",
+  "duration": 88.2346875,
+  "language": "en",
+  "loops_removed_words": 26,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.54,
+      "text": "Dividends are money you receive for owning a stock.",
+      "words": [
+        {
+          "w": " Dividends",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.996
+        },
+        {
+          "w": " are",
+          "start": 0.58,
+          "end": 0.74,
+          "prob": 0.993
+        },
+        {
+          "w": " money",
+          "start": 0.74,
+          "end": 1.0,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 1.0,
+          "end": 1.18,
+          "prob": 0.783
+        },
+        {
+          "w": " receive",
+          "start": 1.18,
+          "end": 1.48,
+          "prob": 0.996
+        },
+        {
+          "w": " for",
+          "start": 1.48,
+          "end": 1.86,
+          "prob": 0.994
+        },
+        {
+          "w": " owning",
+          "start": 1.86,
+          "end": 2.12,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 2.12,
+          "end": 2.26,
+          "prob": 0.999
+        },
+        {
+          "w": " stock.",
+          "start": 2.26,
+          "end": 2.54,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 2.76,
+      "end": 7.36,
+      "text": "The company decides how much they're going to pay for a dividend and the frequency in which they're going to pay it.",
+      "words": [
+        {
+          "w": " The",
+          "start": 2.76,
+          "end": 2.96,
+          "prob": 1.0
+        },
+        {
+          "w": " company",
+          "start": 2.96,
+          "end": 3.3,
+          "prob": 1.0
+        },
+        {
+          "w": " decides",
+          "start": 3.3,
+          "end": 3.66,
+          "prob": 0.999
+        },
+        {
+          "w": " how",
+          "start": 3.66,
+          "end": 4.0,
+          "prob": 1.0
+        },
+        {
+          "w": " much",
+          "start": 4.0,
+          "end": 4.22,
+          "prob": 1.0
+        },
+        {
+          "w": " they're",
+          "start": 4.22,
+          "end": 4.4,
+          "prob": 0.996
+        },
+        {
+          "w": " going",
+          "start": 4.4,
+          "end": 4.46,
+          "prob": 0.808
+        },
+        {
+          "w": " to",
+          "start": 4.46,
+          "end": 4.54,
+          "prob": 1.0
+        },
+        {
+          "w": " pay",
+          "start": 4.54,
+          "end": 4.76,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 4.76,
+          "end": 5.0,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 5.0,
+          "end": 5.1,
+          "prob": 0.996
+        },
+        {
+          "w": " dividend",
+          "start": 5.1,
+          "end": 5.34,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 5.34,
+          "end": 5.7,
+          "prob": 0.965
+        },
+        {
+          "w": " the",
+          "start": 5.7,
+          "end": 5.9,
+          "prob": 1.0
+        },
+        {
+          "w": " frequency",
+          "start": 5.9,
+          "end": 6.3,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 6.3,
+          "end": 6.6,
+          "prob": 1.0
+        },
+        {
+          "w": " which",
+          "start": 6.6,
+          "end": 6.76,
+          "prob": 1.0
+        },
+        {
+          "w": " they're",
+          "start": 6.76,
+          "end": 6.94,
+          "prob": 0.999
+        },
+        {
+          "w": " going",
+          "start": 6.94,
+          "end": 7.02,
+          "prob": 0.997
+        },
+        {
+          "w": " to",
+          "start": 7.02,
+          "end": 7.04,
+          "prob": 1.0
+        },
+        {
+          "w": " pay",
+          "start": 7.04,
+          "end": 7.24,
+          "prob": 1.0
+        },
+        {
+          "w": " it.",
+          "start": 7.24,
+          "end": 7.36,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.44,
+      "end": 12.82,
+      "text": "Not all stocks have dividends, but we can pretty easily find out with a Google search if they do.",
+      "words": [
+        {
+          "w": " Not",
+          "start": 7.44,
+          "end": 7.84,
+          "prob": 1.0
+        },
+        {
+          "w": " all",
+          "start": 7.84,
+          "end": 8.02,
+          "prob": 1.0
+        },
+        {
+          "w": " stocks",
+          "start": 8.02,
+          "end": 8.24,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 8.24,
+          "end": 8.6,
+          "prob": 1.0
+        },
+        {
+          "w": " dividends,",
+          "start": 8.6,
+          "end": 9.0,
+          "prob": 0.999
+        },
+        {
+          "w": " but",
+          "start": 9.26,
+          "end": 9.8,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 9.8,
+          "end": 10.02,
+          "prob": 1.0
+        },
+        {
+          "w": " can",
+          "start": 10.02,
+          "end": 10.16,
+          "prob": 1.0
+        },
+        {
+          "w": " pretty",
+          "start": 10.16,
+          "end": 10.38,
+          "prob": 1.0
+        },
+        {
+          "w": " easily",
+          "start": 10.38,
+          "end": 10.72,
+          "prob": 1.0
+        },
+        {
+          "w": " find",
+          "start": 10.72,
+          "end": 11.1,
+          "prob": 1.0
+        },
+        {
+          "w": " out",
+          "start": 11.1,
+          "end": 11.42,
+          "prob": 1.0
+        },
+        {
+          "w": " with",
+          "start": 11.42,
+          "end": 11.5,
+          "prob": 0.985
+        },
+        {
+          "w": " a",
+          "start": 11.5,
+          "end": 11.58,
+          "prob": 0.821
+        },
+        {
+          "w": " Google",
+          "start": 11.58,
+          "end": 11.76,
+          "prob": 0.997
+        },
+        {
+          "w": " search",
+          "start": 11.76,
+          "end": 12.08,
+          "prob": 1.0
+        },
+        {
+          "w": " if",
+          "start": 12.08,
+          "end": 12.42,
+          "prob": 0.998
+        },
+        {
+          "w": " they",
+          "start": 12.42,
+          "end": 12.6,
+          "prob": 1.0
+        },
+        {
+          "w": " do.",
+          "start": 12.6,
+          "end": 12.82,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 13.04,
+      "end": 21.6,
+      "text": "If we go to Google and look for Coca-Cola dividend, we're going to see the amount paid annually, 2.66%.",
+      "words": [
+        {
+          "w": " If",
+          "start": 13.04,
+          "end": 13.22,
+          "prob": 0.948
+        },
+        {
+          "w": " we",
+          "start": 13.22,
+          "end": 13.3,
+          "prob": 1.0
+        },
+        {
+          "w": " go",
+          "start": 13.3,
+          "end": 13.46,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 13.46,
+          "end": 13.76,
+          "prob": 1.0
+        },
+        {
+          "w": " Google",
+          "start": 13.76,
+          "end": 14.36,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 14.36,
+          "end": 14.7,
+          "prob": 1.0
+        },
+        {
+          "w": " look",
+          "start": 14.7,
+          "end": 15.0,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 15.0,
+          "end": 15.34,
+          "prob": 1.0
+        },
+        {
+          "w": " Coca",
+          "start": 15.34,
+          "end": 16.18,
+          "prob": 0.992
+        },
+        {
+          "w": "-Cola",
+          "start": 16.18,
+          "end": 16.48,
+          "prob": 1.0
+        },
+        {
+          "w": " dividend,",
+          "start": 16.48,
+          "end": 16.74,
+          "prob": 0.982
+        },
+        {
+          "w": " we're",
+          "start": 17.04,
+          "end": 17.2,
+          "prob": 1.0
+        },
+        {
+          "w": " going",
+          "start": 17.2,
+          "end": 17.26,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 17.26,
+          "end": 17.36,
+          "prob": 1.0
+        },
+        {
+          "w": " see",
+          "start": 17.36,
+          "end": 17.6,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 17.6,
+          "end": 17.98,
+          "prob": 1.0
+        },
+        {
+          "w": " amount",
+          "start": 17.98,
+          "end": 18.24,
+          "prob": 1.0
+        },
+        {
+          "w": " paid",
+          "start": 18.24,
+          "end": 18.66,
+          "prob": 1.0
+        },
+        {
+          "w": " annually,",
+          "start": 18.66,
+          "end": 19.3,
+          "prob": 1.0
+        },
+        {
+          "w": " 2",
+          "start": 19.64,
+          "end": 20.38,
+          "prob": 0.999
+        },
+        {
+          "w": ".66%.",
+          "start": 20.38,
+          "end": 21.6,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 21.6,
+      "end": 25.58,
+      "text": "That means that the quarterly dividend is 53 cents.",
+      "words": [
+        {
+          "w": " That",
+          "start": 21.6,
+          "end": 22.22,
+          "prob": 1.0
+        },
+        {
+          "w": " means",
+          "start": 22.22,
+          "end": 22.42,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 22.42,
+          "end": 22.58,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 22.58,
+          "end": 22.72,
+          "prob": 1.0
+        },
+        {
+          "w": " quarterly",
+          "start": 22.72,
+          "end": 23.02,
+          "prob": 1.0
+        },
+        {
+          "w": " dividend",
+          "start": 23.02,
+          "end": 23.4,
+          "prob": 1.0
+        },
+        {
+          "w": " is",
+          "start": 23.4,
+          "end": 24.24,
+          "prob": 1.0
+        },
+        {
+          "w": " 53",
+          "start": 24.24,
+          "end": 25.02,
+          "prob": 0.863
+        },
+        {
+          "w": " cents.",
+          "start": 25.02,
+          "end": 25.58,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 25.8,
+      "end": 29.56,
+      "text": "But there's a couple of things we want to know with a stock when we're considering the dividend.",
+      "words": [
+        {
+          "w": " But",
+          "start": 25.8,
+          "end": 26.02,
+          "prob": 0.837
+        },
+        {
+          "w": " there's",
+          "start": 26.02,
+          "end": 26.24,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 26.24,
+          "end": 26.3,
+          "prob": 1.0
+        },
+        {
+          "w": " couple",
+          "start": 26.3,
+          "end": 26.54,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 26.54,
+          "end": 26.62,
+          "prob": 0.749
+        },
+        {
+          "w": " things",
+          "start": 26.62,
+          "end": 26.8,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 26.8,
+          "end": 27.02,
+          "prob": 1.0
+        },
+        {
+          "w": " want",
+          "start": 27.02,
+          "end": 27.18,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 27.18,
+          "end": 27.26,
+          "prob": 0.615
+        },
+        {
+          "w": " know",
+          "start": 27.26,
+          "end": 27.46,
+          "prob": 0.994
+        },
+        {
+          "w": " with",
+          "start": 27.46,
+          "end": 27.74,
+          "prob": 0.957
+        },
+        {
+          "w": " a",
+          "start": 27.74,
+          "end": 27.92,
+          "prob": 0.929
+        },
+        {
+          "w": " stock",
+          "start": 27.92,
+          "end": 28.34,
+          "prob": 0.997
+        },
+        {
+          "w": " when",
+          "start": 28.34,
+          "end": 28.52,
+          "prob": 0.792
+        },
+        {
+          "w": " we're",
+          "start": 28.52,
+          "end": 28.66,
+          "prob": 0.922
+        },
+        {
+          "w": " considering",
+          "start": 28.66,
+          "end": 28.92,
+          "prob": 0.989
+        },
+        {
+          "w": " the",
+          "start": 28.92,
+          "end": 29.3,
+          "prob": 0.926
+        },
+        {
+          "w": " dividend.",
+          "start": 29.3,
+          "end": 29.56,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 30.06,
+      "end": 36.72,
+      "text": "If we go to dividend.com, we can search for, let's go KO, that's the ticker for Coca-Cola.",
+      "words": [
+        {
+          "w": " If",
+          "start": 30.06,
+          "end": 30.46,
+          "prob": 0.955
+        },
+        {
+          "w": " we",
+          "start": 30.46,
+          "end": 30.56,
+          "prob": 0.997
+        },
+        {
+          "w": " go",
+          "start": 30.56,
+          "end": 30.68,
+          "prob": 0.997
+        },
+        {
+          "w": " to",
+          "start": 30.68,
+          "end": 30.76,
+          "prob": 0.998
+        },
+        {
+          "w": " dividend",
+          "start": 30.76,
+          "end": 31.02,
+          "prob": 0.686
+        },
+        {
+          "w": ".com,",
+          "start": 31.02,
+          "end": 31.52,
+          "prob": 0.978
+        },
+        {
+          "w": " we",
+          "start": 31.68,
+          "end": 31.88,
+          "prob": 0.985
+        },
+        {
+          "w": " can",
+          "start": 31.88,
+          "end": 32.0,
+          "prob": 0.996
+        },
+        {
+          "w": " search",
+          "start": 32.0,
+          "end": 32.32,
+          "prob": 0.999
+        },
+        {
+          "w": " for,",
+          "start": 32.32,
+          "end": 32.8,
+          "prob": 0.99
+        },
+        {
+          "w": " let's",
+          "start": 32.92,
+          "end": 34.04,
+          "prob": 0.975
+        },
+        {
+          "w": " go",
+          "start": 34.04,
+          "end": 34.14,
+          "prob": 0.995
+        },
+        {
+          "w": " KO,",
+          "start": 34.14,
+          "end": 34.54,
+          "prob": 0.639
+        },
+        {
+          "w": " that's",
+          "start": 34.88,
+          "end": 35.42,
+          "prob": 0.996
+        },
+        {
+          "w": " the",
+          "start": 35.42,
+          "end": 35.6,
+          "prob": 0.998
+        },
+        {
+          "w": " ticker",
+          "start": 35.6,
+          "end": 36.04,
+          "prob": 0.998
+        },
+        {
+          "w": " for",
+          "start": 36.04,
+          "end": 36.12,
+          "prob": 0.999
+        },
+        {
+          "w": " Coca",
+          "start": 36.12,
+          "end": 36.38,
+          "prob": 0.954
+        },
+        {
+          "w": "-Cola.",
+          "start": 36.38,
+          "end": 36.72,
+          "prob": 0.947
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 37.0,
+      "end": 42.46,
+      "text": "So as we bring up the stock, we want to look at the frequency in which they're paying the dividend and how much.",
+      "words": [
+        {
+          "w": " So",
+          "start": 37.0,
+          "end": 37.4,
+          "prob": 0.912
+        },
+        {
+          "w": " as",
+          "start": 37.4,
+          "end": 37.54,
+          "prob": 0.83
+        },
+        {
+          "w": " we",
+          "start": 37.54,
+          "end": 37.64,
+          "prob": 0.998
+        },
+        {
+          "w": " bring",
+          "start": 37.64,
+          "end": 37.92,
+          "prob": 0.998
+        },
+        {
+          "w": " up",
+          "start": 37.92,
+          "end": 38.08,
+          "prob": 0.995
+        },
+        {
+          "w": " the",
+          "start": 38.08,
+          "end": 38.26,
+          "prob": 0.982
+        },
+        {
+          "w": " stock,",
+          "start": 38.26,
+          "end": 38.52,
+          "prob": 0.999
+        },
+        {
+          "w": " we",
+          "start": 38.68,
+          "end": 38.78,
+          "prob": 1.0
+        },
+        {
+          "w": " want",
+          "start": 38.78,
+          "end": 38.92,
+          "prob": 0.889
+        },
+        {
+          "w": " to",
+          "start": 38.92,
+          "end": 39.0,
+          "prob": 1.0
+        },
+        {
+          "w": " look",
+          "start": 39.0,
+          "end": 39.16,
+          "prob": 1.0
+        },
+        {
+          "w": " at",
+          "start": 39.16,
+          "end": 39.3,
+          "prob": 0.999
+        },
+        {
+          "w": " the",
+          "start": 39.3,
+          "end": 39.42,
+          "prob": 1.0
+        },
+        {
+          "w": " frequency",
+          "start": 39.42,
+          "end": 40.06,
+          "prob": 0.998
+        },
+        {
+          "w": " in",
+          "start": 40.06,
+          "end": 40.46,
+          "prob": 0.989
+        },
+        {
+          "w": " which",
+          "start": 40.46,
+          "end": 40.7,
+          "prob": 1.0
+        },
+        {
+          "w": " they're",
+          "start": 40.7,
+          "end": 41.04,
+          "prob": 0.992
+        },
+        {
+          "w": " paying",
+          "start": 41.04,
+          "end": 41.32,
+          "prob": 0.999
+        },
+        {
+          "w": " the",
+          "start": 41.32,
+          "end": 41.46,
+          "prob": 1.0
+        },
+        {
+          "w": " dividend",
+          "start": 41.46,
+          "end": 41.7,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 41.7,
+          "end": 41.92,
+          "prob": 0.916
+        },
+        {
+          "w": " how",
+          "start": 41.92,
+          "end": 42.1,
+          "prob": 1.0
+        },
+        {
+          "w": " much.",
+          "start": 42.1,
+          "end": 42.46,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 42.88,
+      "end": 52.58,
+      "text": "So if we look at the frequency, we can see it's quarterly, and then we can see that an annualized dividend yield is $2.12.",
+      "words": [
+        {
+          "w": " So",
+          "start": 42.88,
+          "end": 43.28,
+          "prob": 0.99
+        },
+        {
+          "w": " if",
+          "start": 43.28,
+          "end": 43.54,
+          "prob": 0.984
+        },
+        {
+          "w": " we",
+          "start": 43.54,
+          "end": 43.7,
+          "prob": 1.0
+        },
+        {
+          "w": " look",
+          "start": 43.7,
+          "end": 43.82,
+          "prob": 0.998
+        },
+        {
+          "w": " at",
+          "start": 43.82,
+          "end": 43.98,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 43.98,
+          "end": 44.02,
+          "prob": 0.999
+        },
+        {
+          "w": " frequency,",
+          "start": 44.02,
+          "end": 44.32,
+          "prob": 0.998
+        },
+        {
+          "w": " we",
+          "start": 44.5,
+          "end": 44.62,
+          "prob": 0.999
+        },
+        {
+          "w": " can",
+          "start": 44.62,
+          "end": 44.72,
+          "prob": 0.999
+        },
+        {
+          "w": " see",
+          "start": 44.72,
+          "end": 44.9,
+          "prob": 1.0
+        },
+        {
+          "w": " it's",
+          "start": 44.9,
+          "end": 45.02,
+          "prob": 0.994
+        },
+        {
+          "w": " quarterly,",
+          "start": 45.02,
+          "end": 45.34,
+          "prob": 0.998
+        },
+        {
+          "w": " and",
+          "start": 45.52,
+          "end": 46.26,
+          "prob": 1.0
+        },
+        {
+          "w": " then",
+          "start": 46.26,
+          "end": 46.46,
+          "prob": 0.999
+        },
+        {
+          "w": " we",
+          "start": 46.46,
+          "end": 47.06,
+          "prob": 0.999
+        },
+        {
+          "w": " can",
+          "start": 47.06,
+          "end": 47.3,
+          "prob": 1.0
+        },
+        {
+          "w": " see",
+          "start": 47.3,
+          "end": 47.72,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 47.72,
+          "end": 47.96,
+          "prob": 0.996
+        },
+        {
+          "w": " an",
+          "start": 47.96,
+          "end": 48.12,
+          "prob": 0.576
+        },
+        {
+          "w": " annualized",
+          "start": 48.12,
+          "end": 49.04,
+          "prob": 0.999
+        },
+        {
+          "w": " dividend",
+          "start": 49.04,
+          "end": 50.34,
+          "prob": 0.996
+        },
+        {
+          "w": " yield",
+          "start": 50.34,
+          "end": 50.8,
+          "prob": 0.999
+        },
+        {
+          "w": " is",
+          "start": 50.8,
+          "end": 51.18,
+          "prob": 1.0
+        },
+        {
+          "w": " $2",
+          "start": 51.18,
+          "end": 51.96,
+          "prob": 0.971
+        },
+        {
+          "w": ".12.",
+          "start": 51.96,
+          "end": 52.58,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 53.88,
+      "end": 57.16,
+      "text": "And if we go down, we can see the dates that are important.",
+      "words": [
+        {
+          "w": " And",
+          "start": 53.88,
+          "end": 54.28,
+          "prob": 0.986
+        },
+        {
+          "w": " if",
+          "start": 54.28,
+          "end": 54.68,
+          "prob": 0.998
+        },
+        {
+          "w": " we",
+          "start": 54.68,
+          "end": 54.84,
+          "prob": 1.0
+        },
+        {
+          "w": " go",
+          "start": 54.84,
+          "end": 55.12,
+          "prob": 1.0
+        },
+        {
+          "w": " down,",
+          "start": 55.12,
+          "end": 55.58,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 55.62,
+          "end": 55.78,
+          "prob": 1.0
+        },
+        {
+          "w": " can",
+          "start": 55.78,
+          "end": 55.92,
+          "prob": 1.0
+        },
+        {
+          "w": " see",
+          "start": 55.92,
+          "end": 56.12,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 56.12,
+          "end": 56.26,
+          "prob": 1.0
+        },
+        {
+          "w": " dates",
+          "start": 56.26,
+          "end": 56.56,
+          "prob": 0.998
+        },
+        {
+          "w": " that",
+          "start": 56.56,
+          "end": 56.84,
+          "prob": 0.999
+        },
+        {
+          "w": " are",
+          "start": 56.84,
+          "end": 56.98,
+          "prob": 0.945
+        },
+        {
+          "w": " important.",
+          "start": 56.98,
+          "end": 57.16,
+          "prob": 0.456
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 57.46,
+      "end": 60.5,
+      "text": "The next expected pay date is July 1st, 2026.",
+      "words": [
+        {
+          "w": " The",
+          "start": 57.46,
+          "end": 57.7,
+          "prob": 0.83
+        },
+        {
+          "w": " next",
+          "start": 57.7,
+          "end": 57.9,
+          "prob": 0.988
+        },
+        {
+          "w": " expected",
+          "start": 57.9,
+          "end": 58.34,
+          "prob": 0.98
+        },
+        {
+          "w": " pay",
+          "start": 58.34,
+          "end": 58.64,
+          "prob": 0.951
+        },
+        {
+          "w": " date",
+          "start": 58.64,
+          "end": 58.86,
+          "prob": 0.844
+        },
+        {
+          "w": " is",
+          "start": 58.86,
+          "end": 59.1,
+          "prob": 0.965
+        },
+        {
+          "w": " July",
+          "start": 59.1,
+          "end": 59.4,
+          "prob": 0.981
+        },
+        {
+          "w": " 1st,",
+          "start": 59.4,
+          "end": 59.88,
+          "prob": 0.77
+        },
+        {
+          "w": " 2026.",
+          "start": 59.9,
+          "end": 60.5,
+          "prob": 0.962
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 60.78,
+      "end": 65.28,
+      "text": "If you purchase your shares before June 12th, then you're going to receive the dividend payout.",
+      "words": [
+        {
+          "w": " If",
+          "start": 60.78,
+          "end": 61.14,
+          "prob": 0.957
+        },
+        {
+          "w": " you",
+          "start": 61.14,
+          "end": 61.22,
+          "prob": 0.992
+        },
+        {
+          "w": " purchase",
+          "start": 61.22,
+          "end": 61.46,
+          "prob": 0.956
+        },
+        {
+          "w": " your",
+          "start": 61.46,
+          "end": 61.68,
+          "prob": 0.982
+        },
+        {
+          "w": " shares",
+          "start": 61.68,
+          "end": 62.0,
+          "prob": 0.98
+        },
+        {
+          "w": " before",
+          "start": 62.0,
+          "end": 62.28,
+          "prob": 0.989
+        },
+        {
+          "w": " June",
+          "start": 62.28,
+          "end": 62.68,
+          "prob": 0.986
+        },
+        {
+          "w": " 12th,",
+          "start": 62.68,
+          "end": 63.42,
+          "prob": 0.927
+        },
+        {
+          "w": " then",
+          "start": 63.42,
+          "end": 63.64,
+          "prob": 0.947
+        },
+        {
+          "w": " you're",
+          "start": 63.64,
+          "end": 63.76,
+          "prob": 0.954
+        },
+        {
+          "w": " going",
+          "start": 63.76,
+          "end": 63.82,
+          "prob": 0.714
+        },
+        {
+          "w": " to",
+          "start": 63.82,
+          "end": 63.92,
+          "prob": 0.998
+        },
+        {
+          "w": " receive",
+          "start": 63.92,
+          "end": 64.26,
+          "prob": 0.996
+        },
+        {
+          "w": " the",
+          "start": 64.26,
+          "end": 64.54,
+          "prob": 0.988
+        },
+        {
+          "w": " dividend",
+          "start": 64.54,
+          "end": 64.76,
+          "prob": 0.979
+        },
+        {
+          "w": " payout.",
+          "start": 64.76,
+          "end": 65.28,
+          "prob": 0.97
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 65.74,
+      "end": 68.78,
+      "text": "Reinvesting dividends is a great way to compound your returns.",
+      "words": [
+        {
+          "w": " Reinvesting",
+          "start": 65.74,
+          "end": 66.26,
+          "prob": 0.949
+        },
+        {
+          "w": " dividends",
+          "start": 66.26,
+          "end": 66.52,
+          "prob": 0.963
+        },
+        {
+          "w": " is",
+          "start": 66.52,
+          "end": 66.78,
+          "prob": 0.951
+        },
+        {
+          "w": " a",
+          "start": 66.78,
+          "end": 66.92,
+          "prob": 0.997
+        },
+        {
+          "w": " great",
+          "start": 66.92,
+          "end": 67.16,
+          "prob": 0.998
+        },
+        {
+          "w": " way",
+          "start": 67.16,
+          "end": 67.44,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 67.44,
+          "end": 67.68,
+          "prob": 0.999
+        },
+        {
+          "w": " compound",
+          "start": 67.68,
+          "end": 68.12,
+          "prob": 0.991
+        },
+        {
+          "w": " your",
+          "start": 68.12,
+          "end": 68.38,
+          "prob": 0.994
+        },
+        {
+          "w": " returns.",
+          "start": 68.38,
+          "end": 68.78,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 68.96,
+      "end": 79.12,
+      "text": "It makes it to where you go from a linear increase based on price action to a compounding return that's going to be continually working for you and making you money.",
+      "words": [
+        {
+          "w": " It",
+          "start": 68.96,
+          "end": 69.48,
+          "prob": 0.979
+        },
+        {
+          "w": " makes",
+          "start": 69.48,
+          "end": 69.68,
+          "prob": 0.995
+        },
+        {
+          "w": " it",
+          "start": 69.68,
+          "end": 69.8,
+          "prob": 0.787
+        },
+        {
+          "w": " to",
+          "start": 69.8,
+          "end": 69.84,
+          "prob": 0.765
+        },
+        {
+          "w": " where",
+          "start": 69.84,
+          "end": 69.94,
+          "prob": 0.997
+        },
+        {
+          "w": " you",
+          "start": 69.94,
+          "end": 70.06,
+          "prob": 0.999
+        },
+        {
+          "w": " go",
+          "start": 70.06,
+          "end": 70.18,
+          "prob": 0.989
+        },
+        {
+          "w": " from",
+          "start": 70.18,
+          "end": 70.54,
+          "prob": 0.998
+        },
+        {
+          "w": " a",
+          "start": 70.54,
+          "end": 71.04,
+          "prob": 0.99
+        },
+        {
+          "w": " linear",
+          "start": 71.04,
+          "end": 71.44,
+          "prob": 0.999
+        },
+        {
+          "w": " increase",
+          "start": 71.44,
+          "end": 72.32,
+          "prob": 0.992
+        },
+        {
+          "w": " based",
+          "start": 72.32,
+          "end": 73.02,
+          "prob": 0.903
+        },
+        {
+          "w": " on",
+          "start": 73.02,
+          "end": 73.26,
+          "prob": 1.0
+        },
+        {
+          "w": " price",
+          "start": 73.26,
+          "end": 73.5,
+          "prob": 0.999
+        },
+        {
+          "w": " action",
+          "start": 73.5,
+          "end": 73.86,
+          "prob": 0.997
+        },
+        {
+          "w": " to",
+          "start": 73.86,
+          "end": 74.48,
+          "prob": 0.865
+        },
+        {
+          "w": " a",
+          "start": 74.48,
+          "end": 74.56,
+          "prob": 0.948
+        },
+        {
+          "w": " compounding",
+          "start": 74.56,
+          "end": 75.24,
+          "prob": 0.998
+        },
+        {
+          "w": " return",
+          "start": 75.24,
+          "end": 75.44,
+          "prob": 0.995
+        },
+        {
+          "w": " that's",
+          "start": 75.44,
+          "end": 76.26,
+          "prob": 0.775
+        },
+        {
+          "w": " going",
+          "start": 76.26,
+          "end": 76.36,
+          "prob": 0.952
+        },
+        {
+          "w": " to",
+          "start": 76.36,
+          "end": 76.46,
+          "prob": 0.999
+        },
+        {
+          "w": " be",
+          "start": 76.46,
+          "end": 76.56,
+          "prob": 0.998
+        },
+        {
+          "w": " continually",
+          "start": 76.56,
+          "end": 76.92,
+          "prob": 0.99
+        },
+        {
+          "w": " working",
+          "start": 76.92,
+          "end": 77.36,
+          "prob": 0.999
+        },
+        {
+          "w": " for",
+          "start": 77.36,
+          "end": 77.66,
+          "prob": 0.998
+        },
+        {
+          "w": " you",
+          "start": 77.66,
+          "end": 77.86,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 77.86,
+          "end": 78.42,
+          "prob": 0.971
+        },
+        {
+          "w": " making",
+          "start": 78.42,
+          "end": 78.74,
+          "prob": 0.999
+        },
+        {
+          "w": " you",
+          "start": 78.74,
+          "end": 78.86,
+          "prob": 0.997
+        },
+        {
+          "w": " money.",
+          "start": 78.86,
+          "end": 79.12,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 79.26,
+      "end": 81.72,
+      "text": "This is not financial advice, this is financial education.",
+      "words": [
+        {
+          "w": " This",
+          "start": 79.26,
+          "end": 79.56,
+          "prob": 0.855
+        },
+        {
+          "w": " is",
+          "start": 79.56,
+          "end": 79.7,
+          "prob": 0.972
+        },
+        {
+          "w": " not",
+          "start": 79.7,
+          "end": 79.82,
+          "prob": 0.997
+        },
+        {
+          "w": " financial",
+          "start": 79.82,
+          "end": 80.14,
+          "prob": 0.997
+        },
+        {
+          "w": " advice,",
+          "start": 80.14,
+          "end": 80.6,
+          "prob": 0.996
+        },
+        {
+          "w": " this",
+          "start": 80.66,
+          "end": 80.84,
+          "prob": 0.812
+        },
+        {
+          "w": " is",
+          "start": 80.84,
+          "end": 80.92,
+          "prob": 0.934
+        },
+        {
+          "w": " financial",
+          "start": 80.92,
+          "end": 81.2,
+          "prob": 0.996
+        },
+        {
+          "w": " education.",
+          "start": 81.2,
+          "end": 81.72,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 82.16,
+      "end": 87.56,
+      "text": "So go look and find some stocks that you're interested in, make some good decisions, and I'll see you tomorrow.",
+      "words": [
+        {
+          "w": " So",
+          "start": 82.16,
+          "end": 82.68,
+          "prob": 0.944
+        },
+        {
+          "w": " go",
+          "start": 82.68,
+          "end": 82.98,
+          "prob": 0.864
+        },
+        {
+          "w": " look",
+          "start": 82.98,
+          "end": 83.22,
+          "prob": 0.996
+        },
+        {
+          "w": " and",
+          "start": 83.22,
+          "end": 83.42,
+          "prob": 0.984
+        },
+        {
+          "w": " find",
+          "start": 83.42,
+          "end": 83.7,
+          "prob": 1.0
+        },
+        {
+          "w": " some",
+          "start": 83.7,
+          "end": 83.84,
+          "prob": 0.999
+        },
+        {
+          "w": " stocks",
+          "start": 83.84,
+          "end": 84.16,
+          "prob": 0.998
+        },
+        {
+          "w": " that",
+          "start": 84.16,
+          "end": 84.32,
+          "prob": 0.993
+        },
+        {
+          "w": " you're",
+          "start": 84.32,
+          "end": 84.56,
+          "prob": 0.705
+        },
+        {
+          "w": " interested",
+          "start": 84.56,
+          "end": 84.98,
+          "prob": 0.998
+        },
+        {
+          "w": " in,",
+          "start": 84.98,
+          "end": 85.34,
+          "prob": 0.997
+        },
+        {
+          "w": " make",
+          "start": 85.4,
+          "end": 85.84,
+          "prob": 0.994
+        },
+        {
+          "w": " some",
+          "start": 85.84,
+          "end": 86.06,
+          "prob": 0.999
+        },
+        {
+          "w": " good",
+          "start": 86.06,
+          "end": 86.26,
+          "prob": 1.0
+        },
+        {
+          "w": " decisions,",
+          "start": 86.26,
+          "end": 86.64,
+          "prob": 0.996
+        },
+        {
+          "w": " and",
+          "start": 86.64,
+          "end": 86.98,
+          "prob": 0.472
+        },
+        {
+          "w": " I'll",
+          "start": 86.98,
+          "end": 87.14,
+          "prob": 0.97
+        },
+        {
+          "w": " see",
+          "start": 87.14,
+          "end": 87.28,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 87.28,
+          "end": 87.36,
+          "prob": 0.993
+        },
+        {
+          "w": " tomorrow.",
+          "start": 87.36,
+          "end": 87.56,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

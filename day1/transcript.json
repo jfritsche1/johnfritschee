@@ -1,0 +1,1777 @@
+{
+  "device": "cuda/float16",
+  "duration": 78.208,
+  "language": "en",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.88,
+      "end": 4.82,
+      "text": "30 days 30 videos I'm gonna share the wisdom that I've gained over my years as",
+      "words": [
+        {
+          "w": " 30",
+          "start": 0.88,
+          "end": 1.34,
+          "prob": 0.786
+        },
+        {
+          "w": " days",
+          "start": 1.34,
+          "end": 1.62,
+          "prob": 0.939
+        },
+        {
+          "w": " 30",
+          "start": 1.62,
+          "end": 1.86,
+          "prob": 0.632
+        },
+        {
+          "w": " videos",
+          "start": 1.86,
+          "end": 2.3,
+          "prob": 0.995
+        },
+        {
+          "w": " I'm",
+          "start": 2.3,
+          "end": 2.7,
+          "prob": 0.894
+        },
+        {
+          "w": " gonna",
+          "start": 2.7,
+          "end": 2.8,
+          "prob": 0.525
+        },
+        {
+          "w": " share",
+          "start": 2.8,
+          "end": 3.0,
+          "prob": 0.994
+        },
+        {
+          "w": " the",
+          "start": 3.0,
+          "end": 3.16,
+          "prob": 0.999
+        },
+        {
+          "w": " wisdom",
+          "start": 3.16,
+          "end": 3.36,
+          "prob": 0.998
+        },
+        {
+          "w": " that",
+          "start": 3.36,
+          "end": 3.58,
+          "prob": 0.997
+        },
+        {
+          "w": " I've",
+          "start": 3.58,
+          "end": 3.7,
+          "prob": 0.998
+        },
+        {
+          "w": " gained",
+          "start": 3.7,
+          "end": 3.92,
+          "prob": 1.0
+        },
+        {
+          "w": " over",
+          "start": 3.92,
+          "end": 4.08,
+          "prob": 0.999
+        },
+        {
+          "w": " my",
+          "start": 4.08,
+          "end": 4.24,
+          "prob": 0.998
+        },
+        {
+          "w": " years",
+          "start": 4.24,
+          "end": 4.48,
+          "prob": 0.998
+        },
+        {
+          "w": " as",
+          "start": 4.48,
+          "end": 4.82,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.82,
+      "end": 10.38,
+      "text": "a marine as an engineer as a husband of 17 years and as a father of three I want",
+      "words": [
+        {
+          "w": " a",
+          "start": 4.82,
+          "end": 4.92,
+          "prob": 1.0
+        },
+        {
+          "w": " marine",
+          "start": 4.92,
+          "end": 5.14,
+          "prob": 0.56
+        },
+        {
+          "w": " as",
+          "start": 5.14,
+          "end": 5.86,
+          "prob": 0.898
+        },
+        {
+          "w": " an",
+          "start": 5.86,
+          "end": 6.04,
+          "prob": 0.958
+        },
+        {
+          "w": " engineer",
+          "start": 6.04,
+          "end": 6.32,
+          "prob": 0.907
+        },
+        {
+          "w": " as",
+          "start": 6.32,
+          "end": 6.92,
+          "prob": 0.964
+        },
+        {
+          "w": " a",
+          "start": 6.92,
+          "end": 7.02,
+          "prob": 0.994
+        },
+        {
+          "w": " husband",
+          "start": 7.02,
+          "end": 7.28,
+          "prob": 0.979
+        },
+        {
+          "w": " of",
+          "start": 7.28,
+          "end": 7.56,
+          "prob": 0.952
+        },
+        {
+          "w": " 17",
+          "start": 7.56,
+          "end": 7.84,
+          "prob": 0.969
+        },
+        {
+          "w": " years",
+          "start": 7.84,
+          "end": 8.32,
+          "prob": 0.905
+        },
+        {
+          "w": " and",
+          "start": 8.32,
+          "end": 8.58,
+          "prob": 0.774
+        },
+        {
+          "w": " as",
+          "start": 8.58,
+          "end": 8.72,
+          "prob": 0.686
+        },
+        {
+          "w": " a",
+          "start": 8.72,
+          "end": 8.88,
+          "prob": 0.99
+        },
+        {
+          "w": " father",
+          "start": 8.88,
+          "end": 9.06,
+          "prob": 0.973
+        },
+        {
+          "w": " of",
+          "start": 9.06,
+          "end": 9.26,
+          "prob": 0.993
+        },
+        {
+          "w": " three",
+          "start": 9.26,
+          "end": 9.48,
+          "prob": 0.919
+        },
+        {
+          "w": " I",
+          "start": 9.48,
+          "end": 10.24,
+          "prob": 0.844
+        },
+        {
+          "w": " want",
+          "start": 10.24,
+          "end": 10.38,
+          "prob": 0.961
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.38,
+      "end": 13.9,
+      "text": "to make sure that you have the opportunity to capitalize on the wisdom",
+      "words": [
+        {
+          "w": " to",
+          "start": 10.38,
+          "end": 10.46,
+          "prob": 0.999
+        },
+        {
+          "w": " make",
+          "start": 10.46,
+          "end": 10.56,
+          "prob": 0.999
+        },
+        {
+          "w": " sure",
+          "start": 10.56,
+          "end": 10.72,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 10.72,
+          "end": 10.9,
+          "prob": 0.999
+        },
+        {
+          "w": " you",
+          "start": 10.9,
+          "end": 11.0,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 11.0,
+          "end": 11.1,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 11.1,
+          "end": 11.22,
+          "prob": 1.0
+        },
+        {
+          "w": " opportunity",
+          "start": 11.22,
+          "end": 11.68,
+          "prob": 0.999
+        },
+        {
+          "w": " to",
+          "start": 11.68,
+          "end": 12.56,
+          "prob": 0.995
+        },
+        {
+          "w": " capitalize",
+          "start": 12.56,
+          "end": 13.32,
+          "prob": 0.95
+        },
+        {
+          "w": " on",
+          "start": 13.32,
+          "end": 13.58,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 13.58,
+          "end": 13.7,
+          "prob": 1.0
+        },
+        {
+          "w": " wisdom",
+          "start": 13.7,
+          "end": 13.9,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 13.9,
+      "end": 19.44,
+      "text": "that I've gained over the years and my dad told me a story once where he was",
+      "words": [
+        {
+          "w": " that",
+          "start": 13.9,
+          "end": 14.12,
+          "prob": 0.999
+        },
+        {
+          "w": " I've",
+          "start": 14.12,
+          "end": 14.26,
+          "prob": 0.999
+        },
+        {
+          "w": " gained",
+          "start": 14.26,
+          "end": 14.46,
+          "prob": 1.0
+        },
+        {
+          "w": " over",
+          "start": 14.46,
+          "end": 14.64,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 14.64,
+          "end": 14.76,
+          "prob": 1.0
+        },
+        {
+          "w": " years",
+          "start": 14.76,
+          "end": 15.02,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 15.02,
+          "end": 15.82,
+          "prob": 0.995
+        },
+        {
+          "w": " my",
+          "start": 15.82,
+          "end": 16.9,
+          "prob": 0.278
+        },
+        {
+          "w": " dad",
+          "start": 16.9,
+          "end": 17.38,
+          "prob": 0.986
+        },
+        {
+          "w": " told",
+          "start": 17.38,
+          "end": 17.58,
+          "prob": 0.85
+        },
+        {
+          "w": " me",
+          "start": 17.58,
+          "end": 17.72,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 17.72,
+          "end": 17.82,
+          "prob": 0.999
+        },
+        {
+          "w": " story",
+          "start": 17.82,
+          "end": 18.04,
+          "prob": 1.0
+        },
+        {
+          "w": " once",
+          "start": 18.04,
+          "end": 18.3,
+          "prob": 0.999
+        },
+        {
+          "w": " where",
+          "start": 18.3,
+          "end": 18.64,
+          "prob": 0.996
+        },
+        {
+          "w": " he",
+          "start": 18.64,
+          "end": 19.1,
+          "prob": 0.975
+        },
+        {
+          "w": " was",
+          "start": 19.1,
+          "end": 19.44,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 19.44,
+      "end": 26.04,
+      "text": "saying listen to the voice of regret and I want to share that wisdom so that you",
+      "words": [
+        {
+          "w": " saying",
+          "start": 19.44,
+          "end": 19.7,
+          "prob": 1.0
+        },
+        {
+          "w": " listen",
+          "start": 19.7,
+          "end": 20.34,
+          "prob": 0.988
+        },
+        {
+          "w": " to",
+          "start": 20.34,
+          "end": 20.5,
+          "prob": 0.685
+        },
+        {
+          "w": " the",
+          "start": 20.5,
+          "end": 20.52,
+          "prob": 0.991
+        },
+        {
+          "w": " voice",
+          "start": 20.52,
+          "end": 20.72,
+          "prob": 0.995
+        },
+        {
+          "w": " of",
+          "start": 20.72,
+          "end": 20.84,
+          "prob": 0.982
+        },
+        {
+          "w": " regret",
+          "start": 20.84,
+          "end": 21.04,
+          "prob": 0.996
+        },
+        {
+          "w": " and",
+          "start": 21.04,
+          "end": 21.9,
+          "prob": 0.971
+        },
+        {
+          "w": " I",
+          "start": 21.9,
+          "end": 22.3,
+          "prob": 0.997
+        },
+        {
+          "w": " want",
+          "start": 22.3,
+          "end": 22.84,
+          "prob": 0.979
+        },
+        {
+          "w": " to",
+          "start": 22.84,
+          "end": 23.1,
+          "prob": 1.0
+        },
+        {
+          "w": " share",
+          "start": 23.1,
+          "end": 23.52,
+          "prob": 0.999
+        },
+        {
+          "w": " that",
+          "start": 23.52,
+          "end": 23.82,
+          "prob": 1.0
+        },
+        {
+          "w": " wisdom",
+          "start": 23.82,
+          "end": 25.08,
+          "prob": 0.401
+        },
+        {
+          "w": " so",
+          "start": 25.08,
+          "end": 25.48,
+          "prob": 0.932
+        },
+        {
+          "w": " that",
+          "start": 25.48,
+          "end": 25.66,
+          "prob": 0.999
+        },
+        {
+          "w": " you",
+          "start": 25.66,
+          "end": 26.04,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 26.04,
+      "end": 29.32,
+      "text": "don't have the same regrets that I do I didn't take advantage of some",
+      "words": [
+        {
+          "w": " don't",
+          "start": 26.04,
+          "end": 26.4,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 26.4,
+          "end": 26.56,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 26.56,
+          "end": 26.78,
+          "prob": 1.0
+        },
+        {
+          "w": " same",
+          "start": 26.78,
+          "end": 27.0,
+          "prob": 1.0
+        },
+        {
+          "w": " regrets",
+          "start": 27.0,
+          "end": 27.28,
+          "prob": 0.995
+        },
+        {
+          "w": " that",
+          "start": 27.28,
+          "end": 27.42,
+          "prob": 0.996
+        },
+        {
+          "w": " I",
+          "start": 27.42,
+          "end": 27.58,
+          "prob": 0.999
+        },
+        {
+          "w": " do",
+          "start": 27.58,
+          "end": 27.76,
+          "prob": 0.998
+        },
+        {
+          "w": " I",
+          "start": 27.76,
+          "end": 28.3,
+          "prob": 0.939
+        },
+        {
+          "w": " didn't",
+          "start": 28.3,
+          "end": 28.54,
+          "prob": 0.991
+        },
+        {
+          "w": " take",
+          "start": 28.54,
+          "end": 28.64,
+          "prob": 1.0
+        },
+        {
+          "w": " advantage",
+          "start": 28.64,
+          "end": 28.98,
+          "prob": 0.997
+        },
+        {
+          "w": " of",
+          "start": 28.98,
+          "end": 29.22,
+          "prob": 0.998
+        },
+        {
+          "w": " some",
+          "start": 29.22,
+          "end": 29.32,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 29.32,
+      "end": 33.92,
+      "text": "opportunities that I could have and that now I wish I would have but I want",
+      "words": [
+        {
+          "w": " opportunities",
+          "start": 29.32,
+          "end": 29.56,
+          "prob": 0.359
+        },
+        {
+          "w": " that",
+          "start": 29.56,
+          "end": 30.1,
+          "prob": 0.992
+        },
+        {
+          "w": " I",
+          "start": 30.1,
+          "end": 30.26,
+          "prob": 0.938
+        },
+        {
+          "w": " could",
+          "start": 30.26,
+          "end": 30.52,
+          "prob": 0.995
+        },
+        {
+          "w": " have",
+          "start": 30.52,
+          "end": 30.72,
+          "prob": 0.886
+        },
+        {
+          "w": " and",
+          "start": 30.72,
+          "end": 31.28,
+          "prob": 0.868
+        },
+        {
+          "w": " that",
+          "start": 31.28,
+          "end": 31.66,
+          "prob": 0.972
+        },
+        {
+          "w": " now",
+          "start": 31.66,
+          "end": 31.9,
+          "prob": 0.99
+        },
+        {
+          "w": " I",
+          "start": 31.9,
+          "end": 32.08,
+          "prob": 0.983
+        },
+        {
+          "w": " wish",
+          "start": 32.08,
+          "end": 32.28,
+          "prob": 0.998
+        },
+        {
+          "w": " I",
+          "start": 32.28,
+          "end": 32.42,
+          "prob": 0.995
+        },
+        {
+          "w": " would",
+          "start": 32.42,
+          "end": 32.58,
+          "prob": 0.999
+        },
+        {
+          "w": " have",
+          "start": 32.58,
+          "end": 32.74,
+          "prob": 0.934
+        },
+        {
+          "w": " but",
+          "start": 32.74,
+          "end": 33.52,
+          "prob": 0.466
+        },
+        {
+          "w": " I",
+          "start": 33.52,
+          "end": 33.78,
+          "prob": 0.968
+        },
+        {
+          "w": " want",
+          "start": 33.78,
+          "end": 33.92,
+          "prob": 0.985
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 33.92,
+      "end": 36.76,
+      "text": "to make sure that you know what those opportunities are and that you're able",
+      "words": [
+        {
+          "w": " to",
+          "start": 33.92,
+          "end": 34.0,
+          "prob": 0.999
+        },
+        {
+          "w": " make",
+          "start": 34.0,
+          "end": 34.1,
+          "prob": 0.999
+        },
+        {
+          "w": " sure",
+          "start": 34.1,
+          "end": 34.28,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 34.28,
+          "end": 34.46,
+          "prob": 0.991
+        },
+        {
+          "w": " you",
+          "start": 34.46,
+          "end": 34.6,
+          "prob": 0.996
+        },
+        {
+          "w": " know",
+          "start": 34.6,
+          "end": 34.82,
+          "prob": 0.999
+        },
+        {
+          "w": " what",
+          "start": 34.82,
+          "end": 34.98,
+          "prob": 0.997
+        },
+        {
+          "w": " those",
+          "start": 34.98,
+          "end": 35.14,
+          "prob": 0.999
+        },
+        {
+          "w": " opportunities",
+          "start": 35.14,
+          "end": 35.54,
+          "prob": 0.998
+        },
+        {
+          "w": " are",
+          "start": 35.54,
+          "end": 35.96,
+          "prob": 0.999
+        },
+        {
+          "w": " and",
+          "start": 35.96,
+          "end": 36.3,
+          "prob": 0.988
+        },
+        {
+          "w": " that",
+          "start": 36.3,
+          "end": 36.44,
+          "prob": 0.997
+        },
+        {
+          "w": " you're",
+          "start": 36.44,
+          "end": 36.6,
+          "prob": 0.996
+        },
+        {
+          "w": " able",
+          "start": 36.6,
+          "end": 36.76,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 36.76,
+      "end": 40.62,
+      "text": "to capitalize on it I went from almost not graduating high school I've failed",
+      "words": [
+        {
+          "w": " to",
+          "start": 36.76,
+          "end": 36.88,
+          "prob": 1.0
+        },
+        {
+          "w": " capitalize",
+          "start": 36.88,
+          "end": 37.22,
+          "prob": 0.998
+        },
+        {
+          "w": " on",
+          "start": 37.22,
+          "end": 37.5,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 37.5,
+          "end": 37.66,
+          "prob": 0.989
+        },
+        {
+          "w": " I",
+          "start": 37.66,
+          "end": 37.88,
+          "prob": 0.233
+        },
+        {
+          "w": " went",
+          "start": 37.88,
+          "end": 38.02,
+          "prob": 0.993
+        },
+        {
+          "w": " from",
+          "start": 38.02,
+          "end": 38.18,
+          "prob": 1.0
+        },
+        {
+          "w": " almost",
+          "start": 38.18,
+          "end": 38.5,
+          "prob": 0.999
+        },
+        {
+          "w": " not",
+          "start": 38.5,
+          "end": 38.7,
+          "prob": 0.984
+        },
+        {
+          "w": " graduating",
+          "start": 38.7,
+          "end": 39.04,
+          "prob": 0.993
+        },
+        {
+          "w": " high",
+          "start": 39.04,
+          "end": 39.34,
+          "prob": 0.994
+        },
+        {
+          "w": " school",
+          "start": 39.34,
+          "end": 39.64,
+          "prob": 0.999
+        },
+        {
+          "w": " I've",
+          "start": 39.64,
+          "end": 40.34,
+          "prob": 0.489
+        },
+        {
+          "w": " failed",
+          "start": 40.34,
+          "end": 40.62,
+          "prob": 0.976
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 40.62,
+      "end": 44.6,
+      "text": "out of summer school I didn't even know what I was gonna do I joined the Marines",
+      "words": [
+        {
+          "w": " out",
+          "start": 40.62,
+          "end": 40.8,
+          "prob": 0.925
+        },
+        {
+          "w": " of",
+          "start": 40.8,
+          "end": 40.88,
+          "prob": 0.638
+        },
+        {
+          "w": " summer",
+          "start": 40.88,
+          "end": 41.12,
+          "prob": 0.973
+        },
+        {
+          "w": " school",
+          "start": 41.12,
+          "end": 41.44,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 41.44,
+          "end": 42.0,
+          "prob": 0.967
+        },
+        {
+          "w": " didn't",
+          "start": 42.0,
+          "end": 42.22,
+          "prob": 0.997
+        },
+        {
+          "w": " even",
+          "start": 42.22,
+          "end": 42.36,
+          "prob": 0.999
+        },
+        {
+          "w": " know",
+          "start": 42.36,
+          "end": 42.5,
+          "prob": 1.0
+        },
+        {
+          "w": " what",
+          "start": 42.5,
+          "end": 42.68,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 42.68,
+          "end": 42.78,
+          "prob": 0.997
+        },
+        {
+          "w": " was",
+          "start": 42.78,
+          "end": 42.9,
+          "prob": 1.0
+        },
+        {
+          "w": " gonna",
+          "start": 42.9,
+          "end": 43.0,
+          "prob": 0.569
+        },
+        {
+          "w": " do",
+          "start": 43.0,
+          "end": 43.28,
+          "prob": 0.999
+        },
+        {
+          "w": " I",
+          "start": 43.28,
+          "end": 43.98,
+          "prob": 0.669
+        },
+        {
+          "w": " joined",
+          "start": 43.98,
+          "end": 44.24,
+          "prob": 0.965
+        },
+        {
+          "w": " the",
+          "start": 44.24,
+          "end": 44.38,
+          "prob": 0.999
+        },
+        {
+          "w": " Marines",
+          "start": 44.38,
+          "end": 44.6,
+          "prob": 0.977
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 44.6,
+      "end": 51.16,
+      "text": "and now I have a master's from UCLA I own my own home I have a great life and",
+      "words": [
+        {
+          "w": " and",
+          "start": 44.6,
+          "end": 45.14,
+          "prob": 0.999
+        },
+        {
+          "w": " now",
+          "start": 45.14,
+          "end": 45.68,
+          "prob": 0.999
+        },
+        {
+          "w": " I",
+          "start": 45.68,
+          "end": 46.08,
+          "prob": 0.996
+        },
+        {
+          "w": " have",
+          "start": 46.08,
+          "end": 46.32,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 46.32,
+          "end": 46.44,
+          "prob": 0.999
+        },
+        {
+          "w": " master's",
+          "start": 46.44,
+          "end": 46.84,
+          "prob": 0.847
+        },
+        {
+          "w": " from",
+          "start": 46.84,
+          "end": 46.98,
+          "prob": 1.0
+        },
+        {
+          "w": " UCLA",
+          "start": 46.98,
+          "end": 47.3,
+          "prob": 0.997
+        },
+        {
+          "w": " I",
+          "start": 47.3,
+          "end": 48.34,
+          "prob": 0.977
+        },
+        {
+          "w": " own",
+          "start": 48.34,
+          "end": 49.18,
+          "prob": 0.895
+        },
+        {
+          "w": " my",
+          "start": 49.18,
+          "end": 49.32,
+          "prob": 1.0
+        },
+        {
+          "w": " own",
+          "start": 49.32,
+          "end": 49.48,
+          "prob": 1.0
+        },
+        {
+          "w": " home",
+          "start": 49.48,
+          "end": 49.72,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 49.72,
+          "end": 49.98,
+          "prob": 0.993
+        },
+        {
+          "w": " have",
+          "start": 49.98,
+          "end": 50.12,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 50.12,
+          "end": 50.2,
+          "prob": 0.999
+        },
+        {
+          "w": " great",
+          "start": 50.2,
+          "end": 50.4,
+          "prob": 0.999
+        },
+        {
+          "w": " life",
+          "start": 50.4,
+          "end": 50.72,
+          "prob": 0.999
+        },
+        {
+          "w": " and",
+          "start": 50.72,
+          "end": 51.16,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 51.16,
+      "end": 56.0,
+      "text": "a wonderful wife and I want to make sure that I pass on as much wisdom as I can",
+      "words": [
+        {
+          "w": " a",
+          "start": 51.16,
+          "end": 51.38,
+          "prob": 0.994
+        },
+        {
+          "w": " wonderful",
+          "start": 51.38,
+          "end": 51.64,
+          "prob": 1.0
+        },
+        {
+          "w": " wife",
+          "start": 51.64,
+          "end": 51.98,
+          "prob": 0.962
+        },
+        {
+          "w": " and",
+          "start": 51.98,
+          "end": 52.82,
+          "prob": 0.997
+        },
+        {
+          "w": " I",
+          "start": 52.82,
+          "end": 53.14,
+          "prob": 0.999
+        },
+        {
+          "w": " want",
+          "start": 53.14,
+          "end": 53.36,
+          "prob": 0.998
+        },
+        {
+          "w": " to",
+          "start": 53.36,
+          "end": 53.44,
+          "prob": 1.0
+        },
+        {
+          "w": " make",
+          "start": 53.44,
+          "end": 53.56,
+          "prob": 1.0
+        },
+        {
+          "w": " sure",
+          "start": 53.56,
+          "end": 53.76,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 53.76,
+          "end": 54.02,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 54.02,
+          "end": 54.2,
+          "prob": 0.998
+        },
+        {
+          "w": " pass",
+          "start": 54.2,
+          "end": 54.44,
+          "prob": 0.995
+        },
+        {
+          "w": " on",
+          "start": 54.44,
+          "end": 54.72,
+          "prob": 1.0
+        },
+        {
+          "w": " as",
+          "start": 54.72,
+          "end": 55.02,
+          "prob": 1.0
+        },
+        {
+          "w": " much",
+          "start": 55.02,
+          "end": 55.22,
+          "prob": 1.0
+        },
+        {
+          "w": " wisdom",
+          "start": 55.22,
+          "end": 55.56,
+          "prob": 0.999
+        },
+        {
+          "w": " as",
+          "start": 55.56,
+          "end": 55.74,
+          "prob": 0.952
+        },
+        {
+          "w": " I",
+          "start": 55.74,
+          "end": 55.82,
+          "prob": 0.998
+        },
+        {
+          "w": " can",
+          "start": 55.82,
+          "end": 56.0,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 56.0,
+      "end": 58.46,
+      "text": "to you so that you can take advantage of your life",
+      "words": [
+        {
+          "w": " to",
+          "start": 56.0,
+          "end": 56.2,
+          "prob": 0.999
+        },
+        {
+          "w": " you",
+          "start": 56.2,
+          "end": 56.4,
+          "prob": 1.0
+        },
+        {
+          "w": " so",
+          "start": 56.4,
+          "end": 56.78,
+          "prob": 0.998
+        },
+        {
+          "w": " that",
+          "start": 56.78,
+          "end": 56.92,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 56.92,
+          "end": 57.16,
+          "prob": 1.0
+        },
+        {
+          "w": " can",
+          "start": 57.16,
+          "end": 57.3,
+          "prob": 1.0
+        },
+        {
+          "w": " take",
+          "start": 57.3,
+          "end": 57.48,
+          "prob": 1.0
+        },
+        {
+          "w": " advantage",
+          "start": 57.48,
+          "end": 57.86,
+          "prob": 0.997
+        },
+        {
+          "w": " of",
+          "start": 57.86,
+          "end": 58.06,
+          "prob": 1.0
+        },
+        {
+          "w": " your",
+          "start": 58.06,
+          "end": 58.18,
+          "prob": 0.999
+        },
+        {
+          "w": " life",
+          "start": 58.18,
+          "end": 58.46,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 58.46,
+      "end": 59.3,
+      "text": "and put it in your hands and work towards your goals and for the rest of your life",
+      "words": [
+        {
+          "w": " and",
+          "start": 58.46,
+          "end": 59.08,
+          "prob": 0.999
+        },
+        {
+          "w": " put",
+          "start": 59.08,
+          "end": 59.3,
+          "prob": 0.941
+        },
+        {
+          "w": " it",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.178
+        },
+        {
+          "w": " in",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.293
+        },
+        {
+          "w": " your",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.238
+        },
+        {
+          "w": " hands",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.092
+        },
+        {
+          "w": " and",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.488
+        },
+        {
+          "w": " work",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.011
+        },
+        {
+          "w": " towards",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.158
+        },
+        {
+          "w": " your",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.131
+        },
+        {
+          "w": " goals",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.451
+        },
+        {
+          "w": " and",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.328
+        },
+        {
+          "w": " for",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.018
+        },
+        {
+          "w": " the",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.114
+        },
+        {
+          "w": " rest",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.692
+        },
+        {
+          "w": " of",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.952
+        },
+        {
+          "w": " your",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.72
+        },
+        {
+          "w": " life",
+          "start": 59.3,
+          "end": 59.3,
+          "prob": 0.849
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 59.32,
+      "end": 63.88,
+      "text": "yourself in the best position possible. I'm going to talk about the military, I'm",
+      "words": [
+        {
+          "w": " yourself",
+          "start": 59.32,
+          "end": 59.58,
+          "prob": 0.941
+        },
+        {
+          "w": " in",
+          "start": 59.58,
+          "end": 59.74,
+          "prob": 0.996
+        },
+        {
+          "w": " the",
+          "start": 59.74,
+          "end": 59.78,
+          "prob": 0.999
+        },
+        {
+          "w": " best",
+          "start": 59.78,
+          "end": 59.94,
+          "prob": 1.0
+        },
+        {
+          "w": " position",
+          "start": 59.94,
+          "end": 60.26,
+          "prob": 0.995
+        },
+        {
+          "w": " possible.",
+          "start": 60.26,
+          "end": 60.72,
+          "prob": 0.998
+        },
+        {
+          "w": " I'm",
+          "start": 61.38,
+          "end": 61.9,
+          "prob": 0.984
+        },
+        {
+          "w": " going",
+          "start": 61.9,
+          "end": 61.98,
+          "prob": 0.85
+        },
+        {
+          "w": " to",
+          "start": 61.98,
+          "end": 62.0,
+          "prob": 0.996
+        },
+        {
+          "w": " talk",
+          "start": 62.0,
+          "end": 62.16,
+          "prob": 0.999
+        },
+        {
+          "w": " about",
+          "start": 62.16,
+          "end": 62.42,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 62.42,
+          "end": 62.92,
+          "prob": 0.996
+        },
+        {
+          "w": " military,",
+          "start": 62.92,
+          "end": 63.3,
+          "prob": 0.995
+        },
+        {
+          "w": " I'm",
+          "start": 63.58,
+          "end": 63.88,
+          "prob": 0.938
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 63.88,
+      "end": 69.34,
+      "text": "going to talk about business and finance, and talk about your career, and I'll talk",
+      "words": [
+        {
+          "w": " going",
+          "start": 63.88,
+          "end": 63.94,
+          "prob": 0.933
+        },
+        {
+          "w": " to",
+          "start": 63.94,
+          "end": 63.96,
+          "prob": 0.995
+        },
+        {
+          "w": " talk",
+          "start": 63.96,
+          "end": 64.14,
+          "prob": 0.998
+        },
+        {
+          "w": " about",
+          "start": 64.14,
+          "end": 64.4,
+          "prob": 0.998
+        },
+        {
+          "w": " business",
+          "start": 64.4,
+          "end": 65.2,
+          "prob": 0.996
+        },
+        {
+          "w": " and",
+          "start": 65.2,
+          "end": 65.82,
+          "prob": 0.954
+        },
+        {
+          "w": " finance,",
+          "start": 65.82,
+          "end": 66.36,
+          "prob": 0.994
+        },
+        {
+          "w": " and",
+          "start": 66.62,
+          "end": 67.0,
+          "prob": 0.264
+        },
+        {
+          "w": " talk",
+          "start": 67.0,
+          "end": 67.2,
+          "prob": 0.823
+        },
+        {
+          "w": " about",
+          "start": 67.2,
+          "end": 67.34,
+          "prob": 1.0
+        },
+        {
+          "w": " your",
+          "start": 67.34,
+          "end": 67.54,
+          "prob": 0.999
+        },
+        {
+          "w": " career,",
+          "start": 67.54,
+          "end": 67.94,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 68.1,
+          "end": 68.76,
+          "prob": 0.996
+        },
+        {
+          "w": " I'll",
+          "start": 68.76,
+          "end": 69.14,
+          "prob": 0.979
+        },
+        {
+          "w": " talk",
+          "start": 69.14,
+          "end": 69.34,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 69.34,
+      "end": 75.54,
+      "text": "about marriage, kids, all the stuff that life entails that you should know. So",
+      "words": [
+        {
+          "w": " about",
+          "start": 69.34,
+          "end": 69.6,
+          "prob": 1.0
+        },
+        {
+          "w": " marriage,",
+          "start": 69.6,
+          "end": 70.28,
+          "prob": 0.999
+        },
+        {
+          "w": " kids,",
+          "start": 70.5,
+          "end": 70.92,
+          "prob": 0.997
+        },
+        {
+          "w": " all",
+          "start": 71.12,
+          "end": 71.96,
+          "prob": 0.899
+        },
+        {
+          "w": " the",
+          "start": 71.96,
+          "end": 72.14,
+          "prob": 0.947
+        },
+        {
+          "w": " stuff",
+          "start": 72.14,
+          "end": 72.36,
+          "prob": 0.995
+        },
+        {
+          "w": " that",
+          "start": 72.36,
+          "end": 72.64,
+          "prob": 0.99
+        },
+        {
+          "w": " life",
+          "start": 72.64,
+          "end": 73.26,
+          "prob": 0.994
+        },
+        {
+          "w": " entails",
+          "start": 73.26,
+          "end": 73.58,
+          "prob": 0.999
+        },
+        {
+          "w": " that",
+          "start": 73.58,
+          "end": 73.96,
+          "prob": 0.972
+        },
+        {
+          "w": " you",
+          "start": 73.96,
+          "end": 74.18,
+          "prob": 0.999
+        },
+        {
+          "w": " should",
+          "start": 74.18,
+          "end": 74.34,
+          "prob": 0.999
+        },
+        {
+          "w": " know.",
+          "start": 74.34,
+          "end": 74.56,
+          "prob": 0.999
+        },
+        {
+          "w": " So",
+          "start": 75.02,
+          "end": 75.54,
+          "prob": 0.93
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 75.54,
+      "end": 76.46,
+      "text": "I'll see you tomorrow.",
+      "words": [
+        {
+          "w": " I'll",
+          "start": 75.54,
+          "end": 76.14,
+          "prob": 0.682
+        },
+        {
+          "w": " see",
+          "start": 76.14,
+          "end": 76.24,
+          "prob": 0.999
+        },
+        {
+          "w": " you",
+          "start": 76.24,
+          "end": 76.34,
+          "prob": 0.962
+        },
+        {
+          "w": " tomorrow.",
+          "start": 76.34,
+          "end": 76.46,
+          "prob": 0.997
+        }
+      ]
+    }
+  ]
+}

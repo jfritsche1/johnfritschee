@@ -1,0 +1,1369 @@
+{
+  "device": "cuda/float16",
+  "duration": 74.88,
+  "language": "en",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.66,
+      "end": 5.12,
+      "text": "Discipline means doing what you need to do, when you need to do it, regardless of how you feel.",
+      "words": [
+        {
+          "w": " Discipline",
+          "start": 0.66,
+          "end": 1.38,
+          "prob": 0.919
+        },
+        {
+          "w": " means",
+          "start": 1.38,
+          "end": 1.54,
+          "prob": 0.999
+        },
+        {
+          "w": " doing",
+          "start": 1.54,
+          "end": 1.88,
+          "prob": 0.999
+        },
+        {
+          "w": " what",
+          "start": 1.88,
+          "end": 2.12,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 2.12,
+          "end": 2.22,
+          "prob": 1.0
+        },
+        {
+          "w": " need",
+          "start": 2.22,
+          "end": 2.4,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 2.4,
+          "end": 2.5,
+          "prob": 1.0
+        },
+        {
+          "w": " do,",
+          "start": 2.5,
+          "end": 2.72,
+          "prob": 0.999
+        },
+        {
+          "w": " when",
+          "start": 2.74,
+          "end": 3.02,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 3.02,
+          "end": 3.18,
+          "prob": 1.0
+        },
+        {
+          "w": " need",
+          "start": 3.18,
+          "end": 3.36,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 3.36,
+          "end": 3.46,
+          "prob": 1.0
+        },
+        {
+          "w": " do",
+          "start": 3.46,
+          "end": 3.58,
+          "prob": 1.0
+        },
+        {
+          "w": " it,",
+          "start": 3.58,
+          "end": 3.74,
+          "prob": 1.0
+        },
+        {
+          "w": " regardless",
+          "start": 3.76,
+          "end": 4.28,
+          "prob": 0.999
+        },
+        {
+          "w": " of",
+          "start": 4.28,
+          "end": 4.62,
+          "prob": 1.0
+        },
+        {
+          "w": " how",
+          "start": 4.62,
+          "end": 4.72,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 4.72,
+          "end": 4.88,
+          "prob": 1.0
+        },
+        {
+          "w": " feel.",
+          "start": 4.88,
+          "end": 5.12,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.66,
+      "end": 8.74,
+      "text": "You might want to sleep in, but it's worth it to take care of yourself.",
+      "words": [
+        {
+          "w": " You",
+          "start": 5.66,
+          "end": 6.1,
+          "prob": 1.0
+        },
+        {
+          "w": " might",
+          "start": 6.1,
+          "end": 6.24,
+          "prob": 1.0
+        },
+        {
+          "w": " want",
+          "start": 6.24,
+          "end": 6.36,
+          "prob": 0.987
+        },
+        {
+          "w": " to",
+          "start": 6.36,
+          "end": 6.44,
+          "prob": 1.0
+        },
+        {
+          "w": " sleep",
+          "start": 6.44,
+          "end": 6.62,
+          "prob": 1.0
+        },
+        {
+          "w": " in,",
+          "start": 6.62,
+          "end": 6.86,
+          "prob": 1.0
+        },
+        {
+          "w": " but",
+          "start": 7.0,
+          "end": 7.42,
+          "prob": 1.0
+        },
+        {
+          "w": " it's",
+          "start": 7.42,
+          "end": 7.54,
+          "prob": 0.998
+        },
+        {
+          "w": " worth",
+          "start": 7.54,
+          "end": 7.72,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 7.72,
+          "end": 7.92,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 7.92,
+          "end": 8.0,
+          "prob": 1.0
+        },
+        {
+          "w": " take",
+          "start": 8.0,
+          "end": 8.18,
+          "prob": 1.0
+        },
+        {
+          "w": " care",
+          "start": 8.18,
+          "end": 8.36,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 8.36,
+          "end": 8.52,
+          "prob": 1.0
+        },
+        {
+          "w": " yourself.",
+          "start": 8.52,
+          "end": 8.74,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9.48,
+      "end": 13.68,
+      "text": "You're setting yourself up for success, no matter what chaos the day brings.",
+      "words": [
+        {
+          "w": " You're",
+          "start": 9.48,
+          "end": 9.92,
+          "prob": 0.996
+        },
+        {
+          "w": " setting",
+          "start": 9.92,
+          "end": 10.12,
+          "prob": 1.0
+        },
+        {
+          "w": " yourself",
+          "start": 10.12,
+          "end": 10.34,
+          "prob": 1.0
+        },
+        {
+          "w": " up",
+          "start": 10.34,
+          "end": 10.68,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 10.68,
+          "end": 10.82,
+          "prob": 1.0
+        },
+        {
+          "w": " success,",
+          "start": 10.82,
+          "end": 11.2,
+          "prob": 1.0
+        },
+        {
+          "w": " no",
+          "start": 11.46,
+          "end": 11.74,
+          "prob": 1.0
+        },
+        {
+          "w": " matter",
+          "start": 11.74,
+          "end": 11.96,
+          "prob": 1.0
+        },
+        {
+          "w": " what",
+          "start": 11.96,
+          "end": 12.14,
+          "prob": 1.0
+        },
+        {
+          "w": " chaos",
+          "start": 12.14,
+          "end": 12.58,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 12.58,
+          "end": 13.22,
+          "prob": 0.998
+        },
+        {
+          "w": " day",
+          "start": 13.22,
+          "end": 13.38,
+          "prob": 1.0
+        },
+        {
+          "w": " brings.",
+          "start": 13.38,
+          "end": 13.68,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.68,
+      "end": 18.78,
+      "text": "This is my morning routine. If you don't have one, try this.",
+      "words": [
+        {
+          "w": " This",
+          "start": 15.68,
+          "end": 16.12,
+          "prob": 1.0
+        },
+        {
+          "w": " is",
+          "start": 16.12,
+          "end": 16.22,
+          "prob": 1.0
+        },
+        {
+          "w": " my",
+          "start": 16.22,
+          "end": 16.32,
+          "prob": 1.0
+        },
+        {
+          "w": " morning",
+          "start": 16.32,
+          "end": 16.58,
+          "prob": 1.0
+        },
+        {
+          "w": " routine.",
+          "start": 16.58,
+          "end": 16.86,
+          "prob": 1.0
+        },
+        {
+          "w": " If",
+          "start": 17.1,
+          "end": 17.46,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 17.46,
+          "end": 17.56,
+          "prob": 1.0
+        },
+        {
+          "w": " don't",
+          "start": 17.56,
+          "end": 17.7,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 17.7,
+          "end": 17.84,
+          "prob": 1.0
+        },
+        {
+          "w": " one,",
+          "start": 17.84,
+          "end": 18.08,
+          "prob": 1.0
+        },
+        {
+          "w": " try",
+          "start": 18.18,
+          "end": 18.5,
+          "prob": 1.0
+        },
+        {
+          "w": " this.",
+          "start": 18.5,
+          "end": 18.78,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 19.32,
+      "end": 21.22,
+      "text": "Wake up at the same time each day.",
+      "words": [
+        {
+          "w": " Wake",
+          "start": 19.32,
+          "end": 19.76,
+          "prob": 0.997
+        },
+        {
+          "w": " up",
+          "start": 19.76,
+          "end": 19.9,
+          "prob": 1.0
+        },
+        {
+          "w": " at",
+          "start": 19.9,
+          "end": 20.02,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 20.02,
+          "end": 20.04,
+          "prob": 1.0
+        },
+        {
+          "w": " same",
+          "start": 20.04,
+          "end": 20.26,
+          "prob": 1.0
+        },
+        {
+          "w": " time",
+          "start": 20.26,
+          "end": 20.58,
+          "prob": 1.0
+        },
+        {
+          "w": " each",
+          "start": 20.58,
+          "end": 20.92,
+          "prob": 0.984
+        },
+        {
+          "w": " day.",
+          "start": 20.92,
+          "end": 21.22,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 21.68,
+      "end": 24.34,
+      "text": "I wake up at 6, get ready and go outside.",
+      "words": [
+        {
+          "w": " I",
+          "start": 21.68,
+          "end": 22.12,
+          "prob": 1.0
+        },
+        {
+          "w": " wake",
+          "start": 22.12,
+          "end": 22.24,
+          "prob": 1.0
+        },
+        {
+          "w": " up",
+          "start": 22.24,
+          "end": 22.4,
+          "prob": 1.0
+        },
+        {
+          "w": " at",
+          "start": 22.4,
+          "end": 22.52,
+          "prob": 1.0
+        },
+        {
+          "w": " 6,",
+          "start": 22.52,
+          "end": 22.72,
+          "prob": 0.8
+        },
+        {
+          "w": " get",
+          "start": 22.98,
+          "end": 23.46,
+          "prob": 1.0
+        },
+        {
+          "w": " ready",
+          "start": 23.46,
+          "end": 23.72,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 23.72,
+          "end": 23.88,
+          "prob": 0.941
+        },
+        {
+          "w": " go",
+          "start": 23.88,
+          "end": 24.0,
+          "prob": 1.0
+        },
+        {
+          "w": " outside.",
+          "start": 24.0,
+          "end": 24.34,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 24.96,
+      "end": 26.42,
+      "text": "I pray and do my workout.",
+      "words": [
+        {
+          "w": " I",
+          "start": 24.96,
+          "end": 25.4,
+          "prob": 1.0
+        },
+        {
+          "w": " pray",
+          "start": 25.4,
+          "end": 25.64,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 25.64,
+          "end": 25.84,
+          "prob": 1.0
+        },
+        {
+          "w": " do",
+          "start": 25.84,
+          "end": 25.98,
+          "prob": 1.0
+        },
+        {
+          "w": " my",
+          "start": 25.98,
+          "end": 26.1,
+          "prob": 1.0
+        },
+        {
+          "w": " workout.",
+          "start": 26.1,
+          "end": 26.42,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 26.42,
+      "end": 32.64,
+      "text": "In between sets, I pray for my wife, each of my kids, extended family and friends.",
+      "words": [
+        {
+          "w": " In",
+          "start": 26.42,
+          "end": 26.84,
+          "prob": 0.096
+        },
+        {
+          "w": " between",
+          "start": 26.84,
+          "end": 27.94,
+          "prob": 0.992
+        },
+        {
+          "w": " sets,",
+          "start": 27.94,
+          "end": 28.32,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 28.52,
+          "end": 28.7,
+          "prob": 1.0
+        },
+        {
+          "w": " pray",
+          "start": 28.7,
+          "end": 28.92,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 28.92,
+          "end": 29.06,
+          "prob": 1.0
+        },
+        {
+          "w": " my",
+          "start": 29.06,
+          "end": 29.22,
+          "prob": 1.0
+        },
+        {
+          "w": " wife,",
+          "start": 29.22,
+          "end": 29.56,
+          "prob": 1.0
+        },
+        {
+          "w": " each",
+          "start": 29.7,
+          "end": 30.28,
+          "prob": 0.999
+        },
+        {
+          "w": " of",
+          "start": 30.28,
+          "end": 30.44,
+          "prob": 1.0
+        },
+        {
+          "w": " my",
+          "start": 30.44,
+          "end": 30.54,
+          "prob": 1.0
+        },
+        {
+          "w": " kids,",
+          "start": 30.54,
+          "end": 30.86,
+          "prob": 1.0
+        },
+        {
+          "w": " extended",
+          "start": 31.02,
+          "end": 31.72,
+          "prob": 0.999
+        },
+        {
+          "w": " family",
+          "start": 31.72,
+          "end": 32.12,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 32.12,
+          "end": 32.36,
+          "prob": 0.345
+        },
+        {
+          "w": " friends.",
+          "start": 32.36,
+          "end": 32.64,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 33.22,
+      "end": 37.26,
+      "text": "I make sure to pray for each person individually, for their unique needs.",
+      "words": [
+        {
+          "w": " I",
+          "start": 33.22,
+          "end": 33.7,
+          "prob": 1.0
+        },
+        {
+          "w": " make",
+          "start": 33.7,
+          "end": 33.88,
+          "prob": 1.0
+        },
+        {
+          "w": " sure",
+          "start": 33.88,
+          "end": 34.08,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 34.08,
+          "end": 34.24,
+          "prob": 1.0
+        },
+        {
+          "w": " pray",
+          "start": 34.24,
+          "end": 34.42,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 34.42,
+          "end": 34.62,
+          "prob": 1.0
+        },
+        {
+          "w": " each",
+          "start": 34.62,
+          "end": 34.84,
+          "prob": 1.0
+        },
+        {
+          "w": " person",
+          "start": 34.84,
+          "end": 35.22,
+          "prob": 0.999
+        },
+        {
+          "w": " individually,",
+          "start": 35.22,
+          "end": 35.8,
+          "prob": 0.999
+        },
+        {
+          "w": " for",
+          "start": 36.0,
+          "end": 36.44,
+          "prob": 0.999
+        },
+        {
+          "w": " their",
+          "start": 36.44,
+          "end": 36.64,
+          "prob": 1.0
+        },
+        {
+          "w": " unique",
+          "start": 36.64,
+          "end": 36.9,
+          "prob": 0.998
+        },
+        {
+          "w": " needs.",
+          "start": 36.9,
+          "end": 37.26,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 38.02,
+      "end": 40.6,
+      "text": "I finish my workout and get ready for work.",
+      "words": [
+        {
+          "w": " I",
+          "start": 38.02,
+          "end": 38.5,
+          "prob": 0.996
+        },
+        {
+          "w": " finish",
+          "start": 38.5,
+          "end": 38.74,
+          "prob": 0.994
+        },
+        {
+          "w": " my",
+          "start": 38.74,
+          "end": 38.96,
+          "prob": 1.0
+        },
+        {
+          "w": " workout",
+          "start": 38.96,
+          "end": 39.28,
+          "prob": 0.978
+        },
+        {
+          "w": " and",
+          "start": 39.28,
+          "end": 39.7,
+          "prob": 0.828
+        },
+        {
+          "w": " get",
+          "start": 39.7,
+          "end": 39.9,
+          "prob": 1.0
+        },
+        {
+          "w": " ready",
+          "start": 39.9,
+          "end": 40.08,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 40.08,
+          "end": 40.3,
+          "prob": 1.0
+        },
+        {
+          "w": " work.",
+          "start": 40.3,
+          "end": 40.6,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 41.32,
+      "end": 44.22,
+      "text": "I grab my pre-made lunch and head out the door.",
+      "words": [
+        {
+          "w": " I",
+          "start": 41.32,
+          "end": 41.8,
+          "prob": 0.992
+        },
+        {
+          "w": " grab",
+          "start": 41.8,
+          "end": 42.04,
+          "prob": 0.999
+        },
+        {
+          "w": " my",
+          "start": 42.04,
+          "end": 42.28,
+          "prob": 1.0
+        },
+        {
+          "w": " pre",
+          "start": 42.28,
+          "end": 42.58,
+          "prob": 0.869
+        },
+        {
+          "w": "-made",
+          "start": 42.58,
+          "end": 42.76,
+          "prob": 0.998
+        },
+        {
+          "w": " lunch",
+          "start": 42.76,
+          "end": 43.06,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 43.06,
+          "end": 43.46,
+          "prob": 0.923
+        },
+        {
+          "w": " head",
+          "start": 43.46,
+          "end": 43.76,
+          "prob": 1.0
+        },
+        {
+          "w": " out",
+          "start": 43.76,
+          "end": 43.9,
+          "prob": 0.999
+        },
+        {
+          "w": " the",
+          "start": 43.9,
+          "end": 44.04,
+          "prob": 1.0
+        },
+        {
+          "w": " door.",
+          "start": 44.04,
+          "end": 44.22,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 45.16,
+      "end": 51.9,
+      "text": "When I don't do this routine, I feel behind, and it feels like the whole world is coming at me from every angle.",
+      "words": [
+        {
+          "w": " When",
+          "start": 45.16,
+          "end": 45.64,
+          "prob": 0.999
+        },
+        {
+          "w": " I",
+          "start": 45.64,
+          "end": 45.76,
+          "prob": 1.0
+        },
+        {
+          "w": " don't",
+          "start": 45.76,
+          "end": 46.04,
+          "prob": 0.999
+        },
+        {
+          "w": " do",
+          "start": 46.04,
+          "end": 46.14,
+          "prob": 1.0
+        },
+        {
+          "w": " this",
+          "start": 46.14,
+          "end": 46.32,
+          "prob": 1.0
+        },
+        {
+          "w": " routine,",
+          "start": 46.32,
+          "end": 46.6,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 46.84,
+          "end": 47.46,
+          "prob": 1.0
+        },
+        {
+          "w": " feel",
+          "start": 47.46,
+          "end": 47.64,
+          "prob": 1.0
+        },
+        {
+          "w": " behind,",
+          "start": 47.64,
+          "end": 47.92,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 48.2,
+          "end": 48.84,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 48.84,
+          "end": 48.96,
+          "prob": 1.0
+        },
+        {
+          "w": " feels",
+          "start": 48.96,
+          "end": 49.14,
+          "prob": 1.0
+        },
+        {
+          "w": " like",
+          "start": 49.14,
+          "end": 49.3,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 49.3,
+          "end": 49.42,
+          "prob": 1.0
+        },
+        {
+          "w": " whole",
+          "start": 49.42,
+          "end": 49.62,
+          "prob": 0.999
+        },
+        {
+          "w": " world",
+          "start": 49.62,
+          "end": 49.96,
+          "prob": 1.0
+        },
+        {
+          "w": " is",
+          "start": 49.96,
+          "end": 50.12,
+          "prob": 1.0
+        },
+        {
+          "w": " coming",
+          "start": 50.12,
+          "end": 50.36,
+          "prob": 1.0
+        },
+        {
+          "w": " at",
+          "start": 50.36,
+          "end": 50.86,
+          "prob": 0.999
+        },
+        {
+          "w": " me",
+          "start": 50.86,
+          "end": 51.02,
+          "prob": 1.0
+        },
+        {
+          "w": " from",
+          "start": 51.02,
+          "end": 51.28,
+          "prob": 0.998
+        },
+        {
+          "w": " every",
+          "start": 51.28,
+          "end": 51.56,
+          "prob": 1.0
+        },
+        {
+          "w": " angle.",
+          "start": 51.56,
+          "end": 51.9,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 52.5,
+      "end": 53.54,
+      "text": "There is no peace.",
+      "words": [
+        {
+          "w": " There",
+          "start": 52.5,
+          "end": 52.98,
+          "prob": 1.0
+        },
+        {
+          "w": " is",
+          "start": 52.98,
+          "end": 53.1,
+          "prob": 1.0
+        },
+        {
+          "w": " no",
+          "start": 53.1,
+          "end": 53.26,
+          "prob": 1.0
+        },
+        {
+          "w": " peace.",
+          "start": 53.26,
+          "end": 53.54,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 54.52,
+      "end": 56.36,
+      "text": "There's a scripture that says,",
+      "words": [
+        {
+          "w": " There's",
+          "start": 54.52,
+          "end": 55.0,
+          "prob": 0.866
+        },
+        {
+          "w": " a",
+          "start": 55.0,
+          "end": 55.1,
+          "prob": 1.0
+        },
+        {
+          "w": " scripture",
+          "start": 55.1,
+          "end": 55.34,
+          "prob": 0.986
+        },
+        {
+          "w": " that",
+          "start": 55.34,
+          "end": 55.96,
+          "prob": 0.985
+        },
+        {
+          "w": " says,",
+          "start": 55.96,
+          "end": 56.36,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 56.42,
+      "end": 60.48,
+      "text": "It's Hebrews 12, 11.",
+      "words": [
+        {
+          "w": " It's",
+          "start": 56.42,
+          "end": 57.38,
+          "prob": 0.05
+        },
+        {
+          "w": " Hebrews",
+          "start": 57.38,
+          "end": 59.36,
+          "prob": 0.984
+        },
+        {
+          "w": " 12,",
+          "start": 59.36,
+          "end": 60.0,
+          "prob": 0.996
+        },
+        {
+          "w": " 11.",
+          "start": 60.18,
+          "end": 60.48,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 61.14,
+      "end": 64.26,
+      "text": "No discipline seems pleasant at the time, but painful.",
+      "words": [
+        {
+          "w": " No",
+          "start": 61.14,
+          "end": 61.74,
+          "prob": 0.328
+        },
+        {
+          "w": " discipline",
+          "start": 61.74,
+          "end": 62.14,
+          "prob": 0.999
+        },
+        {
+          "w": " seems",
+          "start": 62.14,
+          "end": 62.44,
+          "prob": 1.0
+        },
+        {
+          "w": " pleasant",
+          "start": 62.44,
+          "end": 62.9,
+          "prob": 1.0
+        },
+        {
+          "w": " at",
+          "start": 62.9,
+          "end": 63.12,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 63.12,
+          "end": 63.24,
+          "prob": 1.0
+        },
+        {
+          "w": " time,",
+          "start": 63.24,
+          "end": 63.64,
+          "prob": 1.0
+        },
+        {
+          "w": " but",
+          "start": 63.64,
+          "end": 63.94,
+          "prob": 1.0
+        },
+        {
+          "w": " painful.",
+          "start": 63.94,
+          "end": 64.26,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 64.92,
+      "end": 71.1,
+      "text": "Later on, however, it produces a harvest of righteousness and peace for those who have been trained by it.",
+      "words": [
+        {
+          "w": " Later",
+          "start": 64.92,
+          "end": 65.52,
+          "prob": 1.0
+        },
+        {
+          "w": " on,",
+          "start": 65.52,
+          "end": 65.76,
+          "prob": 1.0
+        },
+        {
+          "w": " however,",
+          "start": 65.8,
+          "end": 66.12,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 66.34,
+          "end": 66.98,
+          "prob": 1.0
+        },
+        {
+          "w": " produces",
+          "start": 66.98,
+          "end": 67.32,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 67.32,
+          "end": 67.56,
+          "prob": 1.0
+        },
+        {
+          "w": " harvest",
+          "start": 67.56,
+          "end": 67.86,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 67.86,
+          "end": 68.14,
+          "prob": 1.0
+        },
+        {
+          "w": " righteousness",
+          "start": 68.14,
+          "end": 68.46,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 68.46,
+          "end": 68.94,
+          "prob": 1.0
+        },
+        {
+          "w": " peace",
+          "start": 68.94,
+          "end": 69.2,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 69.2,
+          "end": 69.74,
+          "prob": 0.999
+        },
+        {
+          "w": " those",
+          "start": 69.74,
+          "end": 69.96,
+          "prob": 1.0
+        },
+        {
+          "w": " who",
+          "start": 69.96,
+          "end": 70.16,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 70.16,
+          "end": 70.26,
+          "prob": 1.0
+        },
+        {
+          "w": " been",
+          "start": 70.26,
+          "end": 70.42,
+          "prob": 1.0
+        },
+        {
+          "w": " trained",
+          "start": 70.42,
+          "end": 70.7,
+          "prob": 1.0
+        },
+        {
+          "w": " by",
+          "start": 70.7,
+          "end": 70.9,
+          "prob": 1.0
+        },
+        {
+          "w": " it.",
+          "start": 70.9,
+          "end": 71.1,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 71.58,
+      "end": 73.8,
+      "text": "Stay disciplined, and I'll see you tomorrow.",
+      "words": [
+        {
+          "w": " Stay",
+          "start": 71.58,
+          "end": 72.18,
+          "prob": 1.0
+        },
+        {
+          "w": " disciplined,",
+          "start": 72.18,
+          "end": 72.6,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 72.76,
+          "end": 73.18,
+          "prob": 1.0
+        },
+        {
+          "w": " I'll",
+          "start": 73.18,
+          "end": 73.34,
+          "prob": 1.0
+        },
+        {
+          "w": " see",
+          "start": 73.34,
+          "end": 73.5,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 73.5,
+          "end": 73.58,
+          "prob": 1.0
+        },
+        {
+          "w": " tomorrow.",
+          "start": 73.58,
+          "end": 73.8,
+          "prob": 1.0
+        }
+      ]
+    }
+  ]
+}

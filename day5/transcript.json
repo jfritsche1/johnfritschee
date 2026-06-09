@@ -1,0 +1,1577 @@
+{
+  "device": "cuda/float16",
+  "duration": 82.2826875,
+  "language": "en",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.84,
+      "text": "This is one of the best financial wins that I had and this is not financial advice. This is just my",
+      "words": [
+        {
+          "w": " This",
+          "start": 0.0,
+          "end": 0.3,
+          "prob": 0.728
+        },
+        {
+          "w": " is",
+          "start": 0.3,
+          "end": 0.42,
+          "prob": 0.947
+        },
+        {
+          "w": " one",
+          "start": 0.42,
+          "end": 0.5,
+          "prob": 0.996
+        },
+        {
+          "w": " of",
+          "start": 0.5,
+          "end": 0.6,
+          "prob": 0.997
+        },
+        {
+          "w": " the",
+          "start": 0.6,
+          "end": 0.6,
+          "prob": 0.998
+        },
+        {
+          "w": " best",
+          "start": 0.6,
+          "end": 0.88,
+          "prob": 0.999
+        },
+        {
+          "w": " financial",
+          "start": 0.88,
+          "end": 1.48,
+          "prob": 0.974
+        },
+        {
+          "w": " wins",
+          "start": 1.48,
+          "end": 2.02,
+          "prob": 0.972
+        },
+        {
+          "w": " that",
+          "start": 2.02,
+          "end": 2.38,
+          "prob": 0.991
+        },
+        {
+          "w": " I",
+          "start": 2.38,
+          "end": 2.48,
+          "prob": 0.995
+        },
+        {
+          "w": " had",
+          "start": 2.48,
+          "end": 2.68,
+          "prob": 0.986
+        },
+        {
+          "w": " and",
+          "start": 2.68,
+          "end": 3.28,
+          "prob": 0.296
+        },
+        {
+          "w": " this",
+          "start": 3.28,
+          "end": 3.66,
+          "prob": 0.994
+        },
+        {
+          "w": " is",
+          "start": 3.66,
+          "end": 3.84,
+          "prob": 0.999
+        },
+        {
+          "w": " not",
+          "start": 3.84,
+          "end": 4.0,
+          "prob": 0.999
+        },
+        {
+          "w": " financial",
+          "start": 4.0,
+          "end": 4.36,
+          "prob": 0.998
+        },
+        {
+          "w": " advice.",
+          "start": 4.36,
+          "end": 4.68,
+          "prob": 0.997
+        },
+        {
+          "w": " This",
+          "start": 4.9,
+          "end": 5.14,
+          "prob": 0.996
+        },
+        {
+          "w": " is",
+          "start": 5.14,
+          "end": 5.32,
+          "prob": 1.0
+        },
+        {
+          "w": " just",
+          "start": 5.32,
+          "end": 5.56,
+          "prob": 0.999
+        },
+        {
+          "w": " my",
+          "start": 5.56,
+          "end": 5.84,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.84,
+      "end": 12.02,
+      "text": "own financial experience and hopefully for your education. I took a class in high school where",
+      "words": [
+        {
+          "w": " own",
+          "start": 5.84,
+          "end": 6.1,
+          "prob": 1.0
+        },
+        {
+          "w": " financial",
+          "start": 6.1,
+          "end": 6.66,
+          "prob": 0.994
+        },
+        {
+          "w": " experience",
+          "start": 6.66,
+          "end": 7.56,
+          "prob": 0.982
+        },
+        {
+          "w": " and",
+          "start": 7.56,
+          "end": 8.1,
+          "prob": 0.921
+        },
+        {
+          "w": " hopefully",
+          "start": 8.1,
+          "end": 9.04,
+          "prob": 0.85
+        },
+        {
+          "w": " for",
+          "start": 9.04,
+          "end": 9.32,
+          "prob": 0.99
+        },
+        {
+          "w": " your",
+          "start": 9.32,
+          "end": 9.46,
+          "prob": 1.0
+        },
+        {
+          "w": " education.",
+          "start": 9.46,
+          "end": 9.8,
+          "prob": 0.999
+        },
+        {
+          "w": " I",
+          "start": 10.3,
+          "end": 10.78,
+          "prob": 0.999
+        },
+        {
+          "w": " took",
+          "start": 10.78,
+          "end": 11.14,
+          "prob": 0.988
+        },
+        {
+          "w": " a",
+          "start": 11.14,
+          "end": 11.2,
+          "prob": 0.997
+        },
+        {
+          "w": " class",
+          "start": 11.2,
+          "end": 11.48,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 11.48,
+          "end": 11.56,
+          "prob": 0.999
+        },
+        {
+          "w": " high",
+          "start": 11.56,
+          "end": 11.66,
+          "prob": 0.998
+        },
+        {
+          "w": " school",
+          "start": 11.66,
+          "end": 11.88,
+          "prob": 0.999
+        },
+        {
+          "w": " where",
+          "start": 11.88,
+          "end": 12.02,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 12.02,
+      "end": 18.56,
+      "text": "they talked about investing. Now the teacher had said open a Roth IRA when you turn 18 and from",
+      "words": [
+        {
+          "w": " they",
+          "start": 12.02,
+          "end": 12.12,
+          "prob": 1.0
+        },
+        {
+          "w": " talked",
+          "start": 12.12,
+          "end": 12.3,
+          "prob": 0.999
+        },
+        {
+          "w": " about",
+          "start": 12.3,
+          "end": 12.5,
+          "prob": 1.0
+        },
+        {
+          "w": " investing.",
+          "start": 12.5,
+          "end": 12.96,
+          "prob": 0.999
+        },
+        {
+          "w": " Now",
+          "start": 13.16,
+          "end": 13.64,
+          "prob": 0.986
+        },
+        {
+          "w": " the",
+          "start": 13.64,
+          "end": 13.76,
+          "prob": 0.834
+        },
+        {
+          "w": " teacher",
+          "start": 13.76,
+          "end": 14.06,
+          "prob": 1.0
+        },
+        {
+          "w": " had",
+          "start": 14.06,
+          "end": 14.38,
+          "prob": 0.998
+        },
+        {
+          "w": " said",
+          "start": 14.38,
+          "end": 14.64,
+          "prob": 1.0
+        },
+        {
+          "w": " open",
+          "start": 14.64,
+          "end": 15.58,
+          "prob": 0.543
+        },
+        {
+          "w": " a",
+          "start": 15.58,
+          "end": 15.74,
+          "prob": 0.999
+        },
+        {
+          "w": " Roth",
+          "start": 15.74,
+          "end": 15.88,
+          "prob": 0.99
+        },
+        {
+          "w": " IRA",
+          "start": 15.88,
+          "end": 16.12,
+          "prob": 1.0
+        },
+        {
+          "w": " when",
+          "start": 16.12,
+          "end": 16.94,
+          "prob": 0.992
+        },
+        {
+          "w": " you",
+          "start": 16.94,
+          "end": 17.12,
+          "prob": 1.0
+        },
+        {
+          "w": " turn",
+          "start": 17.12,
+          "end": 17.3,
+          "prob": 1.0
+        },
+        {
+          "w": " 18",
+          "start": 17.3,
+          "end": 17.5,
+          "prob": 0.996
+        },
+        {
+          "w": " and",
+          "start": 17.5,
+          "end": 18.12,
+          "prob": 0.972
+        },
+        {
+          "w": " from",
+          "start": 18.12,
+          "end": 18.56,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 18.56,
+      "end": 23.76,
+      "text": "there put a hundred dollars into it a month and it will compound over time. I didn't understand",
+      "words": [
+        {
+          "w": " there",
+          "start": 18.56,
+          "end": 18.78,
+          "prob": 1.0
+        },
+        {
+          "w": " put",
+          "start": 18.78,
+          "end": 19.14,
+          "prob": 0.988
+        },
+        {
+          "w": " a",
+          "start": 19.14,
+          "end": 19.26,
+          "prob": 0.333
+        },
+        {
+          "w": " hundred",
+          "start": 19.26,
+          "end": 19.46,
+          "prob": 0.977
+        },
+        {
+          "w": " dollars",
+          "start": 19.46,
+          "end": 19.7,
+          "prob": 0.999
+        },
+        {
+          "w": " into",
+          "start": 19.7,
+          "end": 20.12,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 20.12,
+          "end": 20.28,
+          "prob": 0.893
+        },
+        {
+          "w": " a",
+          "start": 20.28,
+          "end": 20.36,
+          "prob": 0.997
+        },
+        {
+          "w": " month",
+          "start": 20.36,
+          "end": 20.62,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 20.62,
+          "end": 21.36,
+          "prob": 0.983
+        },
+        {
+          "w": " it",
+          "start": 21.36,
+          "end": 21.5,
+          "prob": 0.996
+        },
+        {
+          "w": " will",
+          "start": 21.5,
+          "end": 21.62,
+          "prob": 1.0
+        },
+        {
+          "w": " compound",
+          "start": 21.62,
+          "end": 22.02,
+          "prob": 0.999
+        },
+        {
+          "w": " over",
+          "start": 22.02,
+          "end": 22.32,
+          "prob": 0.999
+        },
+        {
+          "w": " time.",
+          "start": 22.32,
+          "end": 22.56,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 22.74,
+          "end": 23.22,
+          "prob": 1.0
+        },
+        {
+          "w": " didn't",
+          "start": 23.22,
+          "end": 23.46,
+          "prob": 1.0
+        },
+        {
+          "w": " understand",
+          "start": 23.46,
+          "end": 23.76,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 23.76,
+      "end": 29.86,
+      "text": "what that meant but I followed his advice. I went and I did it and the Roth IRA is a tax",
+      "words": [
+        {
+          "w": " what",
+          "start": 23.76,
+          "end": 23.96,
+          "prob": 0.738
+        },
+        {
+          "w": " that",
+          "start": 23.96,
+          "end": 24.12,
+          "prob": 0.996
+        },
+        {
+          "w": " meant",
+          "start": 24.12,
+          "end": 24.3,
+          "prob": 0.997
+        },
+        {
+          "w": " but",
+          "start": 24.3,
+          "end": 24.94,
+          "prob": 0.346
+        },
+        {
+          "w": " I",
+          "start": 24.94,
+          "end": 25.26,
+          "prob": 0.953
+        },
+        {
+          "w": " followed",
+          "start": 25.26,
+          "end": 25.58,
+          "prob": 0.939
+        },
+        {
+          "w": " his",
+          "start": 25.58,
+          "end": 25.74,
+          "prob": 0.691
+        },
+        {
+          "w": " advice.",
+          "start": 25.74,
+          "end": 25.98,
+          "prob": 0.995
+        },
+        {
+          "w": " I",
+          "start": 26.24,
+          "end": 26.58,
+          "prob": 0.992
+        },
+        {
+          "w": " went",
+          "start": 26.58,
+          "end": 26.78,
+          "prob": 0.999
+        },
+        {
+          "w": " and",
+          "start": 26.78,
+          "end": 26.88,
+          "prob": 0.961
+        },
+        {
+          "w": " I",
+          "start": 26.88,
+          "end": 26.96,
+          "prob": 0.966
+        },
+        {
+          "w": " did",
+          "start": 26.96,
+          "end": 27.1,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 27.1,
+          "end": 27.22,
+          "prob": 0.989
+        },
+        {
+          "w": " and",
+          "start": 27.22,
+          "end": 27.8,
+          "prob": 0.542
+        },
+        {
+          "w": " the",
+          "start": 27.8,
+          "end": 28.24,
+          "prob": 0.988
+        },
+        {
+          "w": " Roth",
+          "start": 28.24,
+          "end": 28.48,
+          "prob": 0.976
+        },
+        {
+          "w": " IRA",
+          "start": 28.48,
+          "end": 28.72,
+          "prob": 0.997
+        },
+        {
+          "w": " is",
+          "start": 28.72,
+          "end": 29.38,
+          "prob": 0.995
+        },
+        {
+          "w": " a",
+          "start": 29.38,
+          "end": 29.56,
+          "prob": 0.996
+        },
+        {
+          "w": " tax",
+          "start": 29.56,
+          "end": 29.86,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 29.86,
+      "end": 34.48,
+      "text": "advantaged account. It does have some rules where there's some withdrawal restrictions,",
+      "words": [
+        {
+          "w": " advantaged",
+          "start": 29.86,
+          "end": 30.34,
+          "prob": 0.601
+        },
+        {
+          "w": " account.",
+          "start": 30.34,
+          "end": 30.56,
+          "prob": 0.995
+        },
+        {
+          "w": " It",
+          "start": 30.78,
+          "end": 31.18,
+          "prob": 0.977
+        },
+        {
+          "w": " does",
+          "start": 31.18,
+          "end": 31.34,
+          "prob": 0.999
+        },
+        {
+          "w": " have",
+          "start": 31.34,
+          "end": 31.54,
+          "prob": 0.999
+        },
+        {
+          "w": " some",
+          "start": 31.54,
+          "end": 31.7,
+          "prob": 1.0
+        },
+        {
+          "w": " rules",
+          "start": 31.7,
+          "end": 31.94,
+          "prob": 0.954
+        },
+        {
+          "w": " where",
+          "start": 31.94,
+          "end": 32.56,
+          "prob": 0.946
+        },
+        {
+          "w": " there's",
+          "start": 32.56,
+          "end": 33.02,
+          "prob": 0.982
+        },
+        {
+          "w": " some",
+          "start": 33.02,
+          "end": 33.18,
+          "prob": 0.991
+        },
+        {
+          "w": " withdrawal",
+          "start": 33.18,
+          "end": 33.88,
+          "prob": 0.993
+        },
+        {
+          "w": " restrictions,",
+          "start": 33.88,
+          "end": 34.48,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 34.62,
+      "end": 40.86,
+      "text": "some eligibility restrictions, and contribution limits but it's tax advantaged meaning that it",
+      "words": [
+        {
+          "w": " some",
+          "start": 34.62,
+          "end": 34.94,
+          "prob": 0.997
+        },
+        {
+          "w": " eligibility",
+          "start": 34.94,
+          "end": 35.34,
+          "prob": 1.0
+        },
+        {
+          "w": " restrictions,",
+          "start": 35.34,
+          "end": 35.98,
+          "prob": 0.996
+        },
+        {
+          "w": " and",
+          "start": 36.06,
+          "end": 36.78,
+          "prob": 0.999
+        },
+        {
+          "w": " contribution",
+          "start": 36.78,
+          "end": 37.32,
+          "prob": 0.997
+        },
+        {
+          "w": " limits",
+          "start": 37.32,
+          "end": 37.8,
+          "prob": 0.997
+        },
+        {
+          "w": " but",
+          "start": 37.8,
+          "end": 38.64,
+          "prob": 0.619
+        },
+        {
+          "w": " it's",
+          "start": 38.64,
+          "end": 38.86,
+          "prob": 0.97
+        },
+        {
+          "w": " tax",
+          "start": 38.86,
+          "end": 39.16,
+          "prob": 0.999
+        },
+        {
+          "w": " advantaged",
+          "start": 39.16,
+          "end": 39.7,
+          "prob": 0.965
+        },
+        {
+          "w": " meaning",
+          "start": 39.7,
+          "end": 40.32,
+          "prob": 0.375
+        },
+        {
+          "w": " that",
+          "start": 40.32,
+          "end": 40.6,
+          "prob": 0.997
+        },
+        {
+          "w": " it",
+          "start": 40.6,
+          "end": 40.86,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 40.86,
+      "end": 48.7,
+      "text": "grows tax-free. So I went and opened this account and then I decided okay what am I going to put it",
+      "words": [
+        {
+          "w": " grows",
+          "start": 40.86,
+          "end": 41.24,
+          "prob": 0.998
+        },
+        {
+          "w": " tax",
+          "start": 41.24,
+          "end": 41.92,
+          "prob": 0.999
+        },
+        {
+          "w": "-free.",
+          "start": 41.92,
+          "end": 42.3,
+          "prob": 0.844
+        },
+        {
+          "w": " So",
+          "start": 42.78,
+          "end": 43.26,
+          "prob": 0.955
+        },
+        {
+          "w": " I",
+          "start": 43.26,
+          "end": 43.96,
+          "prob": 0.891
+        },
+        {
+          "w": " went",
+          "start": 43.96,
+          "end": 45.12,
+          "prob": 0.998
+        },
+        {
+          "w": " and",
+          "start": 45.12,
+          "end": 45.22,
+          "prob": 0.979
+        },
+        {
+          "w": " opened",
+          "start": 45.22,
+          "end": 45.38,
+          "prob": 0.965
+        },
+        {
+          "w": " this",
+          "start": 45.38,
+          "end": 45.56,
+          "prob": 0.999
+        },
+        {
+          "w": " account",
+          "start": 45.56,
+          "end": 45.82,
+          "prob": 0.999
+        },
+        {
+          "w": " and",
+          "start": 45.82,
+          "end": 46.3,
+          "prob": 0.992
+        },
+        {
+          "w": " then",
+          "start": 46.3,
+          "end": 46.54,
+          "prob": 0.999
+        },
+        {
+          "w": " I",
+          "start": 46.54,
+          "end": 46.82,
+          "prob": 0.993
+        },
+        {
+          "w": " decided",
+          "start": 46.82,
+          "end": 47.24,
+          "prob": 0.999
+        },
+        {
+          "w": " okay",
+          "start": 47.24,
+          "end": 47.9,
+          "prob": 0.5
+        },
+        {
+          "w": " what",
+          "start": 47.9,
+          "end": 48.12,
+          "prob": 0.939
+        },
+        {
+          "w": " am",
+          "start": 48.12,
+          "end": 48.24,
+          "prob": 0.966
+        },
+        {
+          "w": " I",
+          "start": 48.24,
+          "end": 48.34,
+          "prob": 0.95
+        },
+        {
+          "w": " going",
+          "start": 48.34,
+          "end": 48.38,
+          "prob": 0.572
+        },
+        {
+          "w": " to",
+          "start": 48.38,
+          "end": 48.44,
+          "prob": 0.997
+        },
+        {
+          "w": " put",
+          "start": 48.44,
+          "end": 48.6,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 48.6,
+          "end": 48.7,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 48.7,
+      "end": 53.68,
+      "text": "in? I have this money in this account and I need it to be invested. I decided to invest that",
+      "words": [
+        {
+          "w": " in?",
+          "start": 48.7,
+          "end": 48.92,
+          "prob": 0.996
+        },
+        {
+          "w": " I",
+          "start": 49.0,
+          "end": 49.28,
+          "prob": 0.996
+        },
+        {
+          "w": " have",
+          "start": 49.28,
+          "end": 49.48,
+          "prob": 0.999
+        },
+        {
+          "w": " this",
+          "start": 49.48,
+          "end": 49.64,
+          "prob": 0.999
+        },
+        {
+          "w": " money",
+          "start": 49.64,
+          "end": 49.88,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 49.88,
+          "end": 50.04,
+          "prob": 0.998
+        },
+        {
+          "w": " this",
+          "start": 50.04,
+          "end": 50.18,
+          "prob": 1.0
+        },
+        {
+          "w": " account",
+          "start": 50.18,
+          "end": 50.46,
+          "prob": 0.999
+        },
+        {
+          "w": " and",
+          "start": 50.46,
+          "end": 51.12,
+          "prob": 0.993
+        },
+        {
+          "w": " I",
+          "start": 51.12,
+          "end": 51.24,
+          "prob": 0.997
+        },
+        {
+          "w": " need",
+          "start": 51.24,
+          "end": 51.4,
+          "prob": 0.854
+        },
+        {
+          "w": " it",
+          "start": 51.4,
+          "end": 51.5,
+          "prob": 0.999
+        },
+        {
+          "w": " to",
+          "start": 51.5,
+          "end": 51.6,
+          "prob": 1.0
+        },
+        {
+          "w": " be",
+          "start": 51.6,
+          "end": 51.68,
+          "prob": 1.0
+        },
+        {
+          "w": " invested.",
+          "start": 51.68,
+          "end": 52.06,
+          "prob": 0.998
+        },
+        {
+          "w": " I",
+          "start": 52.24,
+          "end": 52.72,
+          "prob": 0.999
+        },
+        {
+          "w": " decided",
+          "start": 52.72,
+          "end": 53.04,
+          "prob": 0.999
+        },
+        {
+          "w": " to",
+          "start": 53.04,
+          "end": 53.24,
+          "prob": 1.0
+        },
+        {
+          "w": " invest",
+          "start": 53.24,
+          "end": 53.46,
+          "prob": 0.998
+        },
+        {
+          "w": " that",
+          "start": 53.46,
+          "end": 53.68,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 53.68,
+      "end": 59.52,
+      "text": "money in an index fund. I had to understand the fees and so I found good performing low fee",
+      "words": [
+        {
+          "w": " money",
+          "start": 53.68,
+          "end": 53.82,
+          "prob": 0.365
+        },
+        {
+          "w": " in",
+          "start": 53.82,
+          "end": 54.0,
+          "prob": 0.96
+        },
+        {
+          "w": " an",
+          "start": 54.0,
+          "end": 54.12,
+          "prob": 0.971
+        },
+        {
+          "w": " index",
+          "start": 54.12,
+          "end": 54.44,
+          "prob": 0.989
+        },
+        {
+          "w": " fund.",
+          "start": 54.44,
+          "end": 54.76,
+          "prob": 0.994
+        },
+        {
+          "w": " I",
+          "start": 54.88,
+          "end": 55.3,
+          "prob": 0.984
+        },
+        {
+          "w": " had",
+          "start": 55.3,
+          "end": 55.42,
+          "prob": 0.676
+        },
+        {
+          "w": " to",
+          "start": 55.42,
+          "end": 55.48,
+          "prob": 0.901
+        },
+        {
+          "w": " understand",
+          "start": 55.48,
+          "end": 55.86,
+          "prob": 0.996
+        },
+        {
+          "w": " the",
+          "start": 55.86,
+          "end": 56.3,
+          "prob": 0.997
+        },
+        {
+          "w": " fees",
+          "start": 56.3,
+          "end": 56.64,
+          "prob": 0.998
+        },
+        {
+          "w": " and",
+          "start": 56.64,
+          "end": 57.3,
+          "prob": 0.61
+        },
+        {
+          "w": " so",
+          "start": 57.3,
+          "end": 57.44,
+          "prob": 0.988
+        },
+        {
+          "w": " I",
+          "start": 57.44,
+          "end": 57.56,
+          "prob": 0.949
+        },
+        {
+          "w": " found",
+          "start": 57.56,
+          "end": 57.8,
+          "prob": 0.998
+        },
+        {
+          "w": " good",
+          "start": 57.8,
+          "end": 58.12,
+          "prob": 0.994
+        },
+        {
+          "w": " performing",
+          "start": 58.12,
+          "end": 58.52,
+          "prob": 0.875
+        },
+        {
+          "w": " low",
+          "start": 58.52,
+          "end": 59.16,
+          "prob": 0.754
+        },
+        {
+          "w": " fee",
+          "start": 59.16,
+          "end": 59.52,
+          "prob": 0.814
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 60.3,
+      "end": 68.0,
+      "text": "index funds with Vanguard. We picked one and I reinvested the dividends. Now a dividend is money",
+      "words": [
+        {
+          "w": " index",
+          "start": 60.3,
+          "end": 60.82,
+          "prob": 0.959
+        },
+        {
+          "w": " funds",
+          "start": 60.82,
+          "end": 61.28,
+          "prob": 0.995
+        },
+        {
+          "w": " with",
+          "start": 61.28,
+          "end": 61.88,
+          "prob": 0.99
+        },
+        {
+          "w": " Vanguard.",
+          "start": 61.88,
+          "end": 62.24,
+          "prob": 0.957
+        },
+        {
+          "w": " We",
+          "start": 62.48,
+          "end": 62.82,
+          "prob": 0.813
+        },
+        {
+          "w": " picked",
+          "start": 62.82,
+          "end": 63.08,
+          "prob": 0.954
+        },
+        {
+          "w": " one",
+          "start": 63.08,
+          "end": 63.32,
+          "prob": 0.998
+        },
+        {
+          "w": " and",
+          "start": 63.32,
+          "end": 64.06,
+          "prob": 0.896
+        },
+        {
+          "w": " I",
+          "start": 64.06,
+          "end": 64.66,
+          "prob": 0.983
+        },
+        {
+          "w": " reinvested",
+          "start": 64.66,
+          "end": 65.62,
+          "prob": 0.991
+        },
+        {
+          "w": " the",
+          "start": 65.62,
+          "end": 65.7,
+          "prob": 0.998
+        },
+        {
+          "w": " dividends.",
+          "start": 65.7,
+          "end": 66.06,
+          "prob": 0.964
+        },
+        {
+          "w": " Now",
+          "start": 66.3,
+          "end": 66.8,
+          "prob": 0.97
+        },
+        {
+          "w": " a",
+          "start": 66.8,
+          "end": 66.92,
+          "prob": 0.818
+        },
+        {
+          "w": " dividend",
+          "start": 66.92,
+          "end": 67.24,
+          "prob": 0.993
+        },
+        {
+          "w": " is",
+          "start": 67.24,
+          "end": 67.66,
+          "prob": 0.998
+        },
+        {
+          "w": " money",
+          "start": 67.66,
+          "end": 68.0,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 68.0,
+      "end": 73.26,
+      "text": "that you receive because you're a share owner and when I received that money I put it back into",
+      "words": [
+        {
+          "w": " that",
+          "start": 68.0,
+          "end": 68.22,
+          "prob": 0.996
+        },
+        {
+          "w": " you",
+          "start": 68.22,
+          "end": 68.34,
+          "prob": 1.0
+        },
+        {
+          "w": " receive",
+          "start": 68.34,
+          "end": 68.64,
+          "prob": 0.919
+        },
+        {
+          "w": " because",
+          "start": 68.64,
+          "end": 69.1,
+          "prob": 0.994
+        },
+        {
+          "w": " you're",
+          "start": 69.1,
+          "end": 69.5,
+          "prob": 0.992
+        },
+        {
+          "w": " a",
+          "start": 69.5,
+          "end": 69.58,
+          "prob": 0.998
+        },
+        {
+          "w": " share",
+          "start": 69.58,
+          "end": 69.8,
+          "prob": 0.996
+        },
+        {
+          "w": " owner",
+          "start": 69.8,
+          "end": 70.08,
+          "prob": 0.914
+        },
+        {
+          "w": " and",
+          "start": 70.08,
+          "end": 70.8,
+          "prob": 0.613
+        },
+        {
+          "w": " when",
+          "start": 70.8,
+          "end": 71.34,
+          "prob": 0.992
+        },
+        {
+          "w": " I",
+          "start": 71.34,
+          "end": 71.46,
+          "prob": 0.977
+        },
+        {
+          "w": " received",
+          "start": 71.46,
+          "end": 71.72,
+          "prob": 0.689
+        },
+        {
+          "w": " that",
+          "start": 71.72,
+          "end": 71.94,
+          "prob": 1.0
+        },
+        {
+          "w": " money",
+          "start": 71.94,
+          "end": 72.16,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 72.16,
+          "end": 72.58,
+          "prob": 0.794
+        },
+        {
+          "w": " put",
+          "start": 72.58,
+          "end": 72.78,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 72.78,
+          "end": 72.9,
+          "prob": 0.999
+        },
+        {
+          "w": " back",
+          "start": 72.9,
+          "end": 73.06,
+          "prob": 1.0
+        },
+        {
+          "w": " into",
+          "start": 73.06,
+          "end": 73.26,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 73.26,
+      "end": 79.36,
+      "text": "buying more shares and that allowed me to compound that return which we're going to talk about",
+      "words": [
+        {
+          "w": " buying",
+          "start": 73.26,
+          "end": 73.44,
+          "prob": 0.997
+        },
+        {
+          "w": " more",
+          "start": 73.44,
+          "end": 73.7,
+          "prob": 1.0
+        },
+        {
+          "w": " shares",
+          "start": 73.7,
+          "end": 74.12,
+          "prob": 0.999
+        },
+        {
+          "w": " and",
+          "start": 74.12,
+          "end": 74.64,
+          "prob": 0.84
+        },
+        {
+          "w": " that",
+          "start": 74.64,
+          "end": 74.86,
+          "prob": 1.0
+        },
+        {
+          "w": " allowed",
+          "start": 74.86,
+          "end": 75.2,
+          "prob": 0.999
+        },
+        {
+          "w": " me",
+          "start": 75.2,
+          "end": 75.38,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 75.38,
+          "end": 75.52,
+          "prob": 0.999
+        },
+        {
+          "w": " compound",
+          "start": 75.52,
+          "end": 75.9,
+          "prob": 0.992
+        },
+        {
+          "w": " that",
+          "start": 75.9,
+          "end": 76.92,
+          "prob": 0.997
+        },
+        {
+          "w": " return",
+          "start": 76.92,
+          "end": 77.26,
+          "prob": 0.999
+        },
+        {
+          "w": " which",
+          "start": 77.26,
+          "end": 78.24,
+          "prob": 0.44
+        },
+        {
+          "w": " we're",
+          "start": 78.24,
+          "end": 78.92,
+          "prob": 0.979
+        },
+        {
+          "w": " going",
+          "start": 78.92,
+          "end": 79.02,
+          "prob": 0.896
+        },
+        {
+          "w": " to",
+          "start": 79.02,
+          "end": 79.06,
+          "prob": 0.998
+        },
+        {
+          "w": " talk",
+          "start": 79.06,
+          "end": 79.22,
+          "prob": 1.0
+        },
+        {
+          "w": " about",
+          "start": 79.22,
+          "end": 79.36,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 79.36,
+      "end": 81.5,
+      "text": "compounding in the next video. I'll see you tomorrow.",
+      "words": [
+        {
+          "w": " compounding",
+          "start": 79.36,
+          "end": 80.0,
+          "prob": 0.991
+        },
+        {
+          "w": " in",
+          "start": 80.0,
+          "end": 80.06,
+          "prob": 0.987
+        },
+        {
+          "w": " the",
+          "start": 80.06,
+          "end": 80.16,
+          "prob": 0.999
+        },
+        {
+          "w": " next",
+          "start": 80.16,
+          "end": 80.32,
+          "prob": 1.0
+        },
+        {
+          "w": " video.",
+          "start": 80.32,
+          "end": 80.6,
+          "prob": 0.999
+        },
+        {
+          "w": " I'll",
+          "start": 80.74,
+          "end": 81.14,
+          "prob": 0.994
+        },
+        {
+          "w": " see",
+          "start": 81.14,
+          "end": 81.26,
+          "prob": 0.999
+        },
+        {
+          "w": " you",
+          "start": 81.26,
+          "end": 81.32,
+          "prob": 0.998
+        },
+        {
+          "w": " tomorrow.",
+          "start": 81.32,
+          "end": 81.5,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}

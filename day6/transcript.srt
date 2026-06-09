@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:05,980
+Today we're talking about compound interest. Now, if you're saving dollars into a savings account,
+
+2
+00:00:06,220 --> 00:00:12,760
+then your dollars are losing value because of inflation. Now, gold is a hedge against inflation.
+
+3
+00:00:13,040 --> 00:00:18,860
+That means it's going to maintain its value over time. If you have bad debt, it's going to compound
+
+4
+00:00:18,860 --> 00:00:25,280
+against you. It has this rate that you're paying, and it's going to become larger and become worse.
+
+5
+00:00:25,280 --> 00:00:32,720
+Now, what we want is compounding investments that work for us. Now, when we put the initial
+
+6
+00:00:32,720 --> 00:00:39,120
+investment into that fund, it's going to receive a rate of return. But then the next term, the next
+
+7
+00:00:39,120 --> 00:00:45,260
+period of time, is going to get another rate of return on that new amount that you received the
+
+8
+00:00:45,260 --> 00:00:51,860
+previous one. And so it continues over time to where the money that you're making from that
+
+9
+00:00:51,860 --> 00:00:54,880
+investment is continuing to add to itself.
+
+10
+00:00:55,280 --> 00:01:00,040
+In a multiplying way, it's an exponential function. When you reinvest dividends,
+
+11
+00:01:00,380 --> 00:01:05,940
+it makes it to where your money is working for you, and you're not having to work for it.
+
+12
+00:01:06,200 --> 00:01:09,460
+So go look into compound interest, and I'll see you later.
+

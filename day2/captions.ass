@@ -1,0 +1,95 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap, Arial, 78, &H00FFFFFF, &H000000FF, &H00000000, &H64000000, -1, 0, 0, 0, 100, 100, 0, 0, 1, 6, 3, 2, 80, 80, 500, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.66,0:00:01.88,Cap,,0,0,0,,DISCIPLINE MEANS DOING
+Dialogue: 0,0:00:01.88,0:00:02.40,Cap,,0,0,0,,WHAT YOU NEED
+Dialogue: 0,0:00:02.40,0:00:02.74,Cap,,0,0,0,,TO DO,
+Dialogue: 0,0:00:02.74,0:00:03.36,Cap,,0,0,0,,WHEN YOU NEED
+Dialogue: 0,0:00:03.36,0:00:03.76,Cap,,0,0,0,,TO DO IT,
+Dialogue: 0,0:00:03.76,0:00:04.72,Cap,,0,0,0,,REGARDLESS OF HOW
+Dialogue: 0,0:00:04.72,0:00:05.66,Cap,,0,0,0,,YOU FEEL.
+Dialogue: 0,0:00:05.66,0:00:06.36,Cap,,0,0,0,,YOU MIGHT WANT
+Dialogue: 0,0:00:06.36,0:00:07.00,Cap,,0,0,0,,TO SLEEP IN,
+Dialogue: 0,0:00:07.00,0:00:07.72,Cap,,0,0,0,,BUT IT'S WORTH
+Dialogue: 0,0:00:07.72,0:00:08.18,Cap,,0,0,0,,IT TO TAKE
+Dialogue: 0,0:00:08.18,0:00:09.48,Cap,,0,0,0,,CARE OF YOURSELF.
+Dialogue: 0,0:00:09.48,0:00:10.34,Cap,,0,0,0,,YOU'RE SETTING YOURSELF
+Dialogue: 0,0:00:10.34,0:00:11.46,Cap,,0,0,0,,UP FOR SUCCESS,
+Dialogue: 0,0:00:11.46,0:00:12.14,Cap,,0,0,0,,NO MATTER WHAT
+Dialogue: 0,0:00:12.14,0:00:13.38,Cap,,0,0,0,,CHAOS THE DAY
+Dialogue: 0,0:00:13.38,0:00:15.68,Cap,,0,0,0,,BRINGS.
+Dialogue: 0,0:00:15.68,0:00:16.32,Cap,,0,0,0,,THIS IS MY
+Dialogue: 0,0:00:16.32,0:00:17.10,Cap,,0,0,0,,MORNING ROUTINE.
+Dialogue: 0,0:00:17.10,0:00:17.70,Cap,,0,0,0,,IF YOU DON'T
+Dialogue: 0,0:00:17.70,0:00:18.18,Cap,,0,0,0,,HAVE ONE,
+Dialogue: 0,0:00:18.18,0:00:19.32,Cap,,0,0,0,,TRY THIS.
+Dialogue: 0,0:00:19.32,0:00:20.02,Cap,,0,0,0,,WAKE UP AT
+Dialogue: 0,0:00:20.02,0:00:20.58,Cap,,0,0,0,,THE SAME TIME
+Dialogue: 0,0:00:20.58,0:00:21.68,Cap,,0,0,0,,EACH DAY.
+Dialogue: 0,0:00:21.68,0:00:22.40,Cap,,0,0,0,,I WAKE UP
+Dialogue: 0,0:00:22.40,0:00:22.98,Cap,,0,0,0,,AT 6,
+Dialogue: 0,0:00:22.98,0:00:23.88,Cap,,0,0,0,,GET READY AND
+Dialogue: 0,0:00:23.88,0:00:24.96,Cap,,0,0,0,,GO OUTSIDE.
+Dialogue: 0,0:00:24.96,0:00:25.84,Cap,,0,0,0,,I PRAY AND
+Dialogue: 0,0:00:25.84,0:00:26.42,Cap,,0,0,0,,DO MY WORKOUT.
+Dialogue: 0,0:00:26.42,0:00:27.94,Cap,,0,0,0,,IN BETWEEN
+Dialogue: 0,0:00:27.94,0:00:28.52,Cap,,0,0,0,,SETS,
+Dialogue: 0,0:00:28.52,0:00:29.06,Cap,,0,0,0,,I PRAY FOR
+Dialogue: 0,0:00:29.06,0:00:29.70,Cap,,0,0,0,,MY WIFE,
+Dialogue: 0,0:00:29.70,0:00:30.54,Cap,,0,0,0,,EACH OF MY
+Dialogue: 0,0:00:30.54,0:00:31.02,Cap,,0,0,0,,KIDS,
+Dialogue: 0,0:00:31.02,0:00:32.36,Cap,,0,0,0,,EXTENDED FAMILY AND
+Dialogue: 0,0:00:32.36,0:00:33.22,Cap,,0,0,0,,FRIENDS.
+Dialogue: 0,0:00:33.22,0:00:34.08,Cap,,0,0,0,,I MAKE SURE
+Dialogue: 0,0:00:34.08,0:00:34.62,Cap,,0,0,0,,TO PRAY FOR
+Dialogue: 0,0:00:34.62,0:00:36.00,Cap,,0,0,0,,EACH PERSON INDIVIDUALLY,
+Dialogue: 0,0:00:36.00,0:00:36.90,Cap,,0,0,0,,FOR THEIR UNIQUE
+Dialogue: 0,0:00:36.90,0:00:38.02,Cap,,0,0,0,,NEEDS.
+Dialogue: 0,0:00:38.02,0:00:38.96,Cap,,0,0,0,,I FINISH MY
+Dialogue: 0,0:00:38.96,0:00:39.90,Cap,,0,0,0,,WORKOUT AND GET
+Dialogue: 0,0:00:39.90,0:00:41.32,Cap,,0,0,0,,READY FOR WORK.
+Dialogue: 0,0:00:41.32,0:00:42.28,Cap,,0,0,0,,I GRAB MY
+Dialogue: 0,0:00:42.28,0:00:43.06,Cap,,0,0,0,,PRE-MADE LUNCH
+Dialogue: 0,0:00:43.06,0:00:43.90,Cap,,0,0,0,,AND HEAD OUT
+Dialogue: 0,0:00:43.90,0:00:45.16,Cap,,0,0,0,,THE DOOR.
+Dialogue: 0,0:00:45.16,0:00:46.04,Cap,,0,0,0,,WHEN I DON'T
+Dialogue: 0,0:00:46.04,0:00:46.84,Cap,,0,0,0,,DO THIS ROUTINE,
+Dialogue: 0,0:00:46.84,0:00:48.20,Cap,,0,0,0,,I FEEL BEHIND,
+Dialogue: 0,0:00:48.20,0:00:49.14,Cap,,0,0,0,,AND IT FEELS
+Dialogue: 0,0:00:49.14,0:00:49.62,Cap,,0,0,0,,LIKE THE WHOLE
+Dialogue: 0,0:00:49.62,0:00:50.36,Cap,,0,0,0,,WORLD IS COMING
+Dialogue: 0,0:00:50.36,0:00:51.28,Cap,,0,0,0,,AT ME FROM
+Dialogue: 0,0:00:51.28,0:00:52.50,Cap,,0,0,0,,EVERY ANGLE.
+Dialogue: 0,0:00:52.50,0:00:53.26,Cap,,0,0,0,,THERE IS NO
+Dialogue: 0,0:00:53.26,0:00:54.52,Cap,,0,0,0,,PEACE.
+Dialogue: 0,0:00:54.52,0:00:55.34,Cap,,0,0,0,,THERE'S A SCRIPTURE
+Dialogue: 0,0:00:55.34,0:00:56.42,Cap,,0,0,0,,THAT SAYS,
+Dialogue: 0,0:00:56.42,0:00:59.36,Cap,,0,0,0,,IT'S HEBREWS
+Dialogue: 0,0:00:59.36,0:01:00.18,Cap,,0,0,0,,12,
+Dialogue: 0,0:01:00.18,0:01:01.14,Cap,,0,0,0,,11.
+Dialogue: 0,0:01:01.14,0:01:02.44,Cap,,0,0,0,,NO DISCIPLINE SEEMS
+Dialogue: 0,0:01:02.44,0:01:03.24,Cap,,0,0,0,,PLEASANT AT THE
+Dialogue: 0,0:01:03.24,0:01:03.64,Cap,,0,0,0,,TIME,
+Dialogue: 0,0:01:03.64,0:01:04.92,Cap,,0,0,0,,BUT PAINFUL.
+Dialogue: 0,0:01:04.92,0:01:05.80,Cap,,0,0,0,,LATER ON,
+Dialogue: 0,0:01:05.80,0:01:06.34,Cap,,0,0,0,,HOWEVER,
+Dialogue: 0,0:01:06.34,0:01:07.56,Cap,,0,0,0,,IT PRODUCES A
+Dialogue: 0,0:01:07.56,0:01:08.46,Cap,,0,0,0,,HARVEST OF RIGHTEOUSNESS
+Dialogue: 0,0:01:08.46,0:01:09.74,Cap,,0,0,0,,AND PEACE FOR
+Dialogue: 0,0:01:09.74,0:01:10.26,Cap,,0,0,0,,THOSE WHO HAVE
+Dialogue: 0,0:01:10.26,0:01:10.90,Cap,,0,0,0,,BEEN TRAINED BY
+Dialogue: 0,0:01:10.90,0:01:11.58,Cap,,0,0,0,,IT.
+Dialogue: 0,0:01:11.58,0:01:12.76,Cap,,0,0,0,,STAY DISCIPLINED,
+Dialogue: 0,0:01:12.76,0:01:13.50,Cap,,0,0,0,,AND I'LL SEE
+Dialogue: 0,0:01:13.50,0:01:14.10,Cap,,0,0,0,,YOU TOMORROW.

@@ -1,0 +1,1881 @@
+{
+  "device": "cuda/float16",
+  "duration": 93.8666875,
+  "language": "en",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.66,
+      "text": "we didn't have much money we weren't irresponsible we just were just starting out and we didn't",
+      "words": [
+        {
+          "w": " we",
+          "start": 0.0,
+          "end": 0.3,
+          "prob": 0.021
+        },
+        {
+          "w": " didn't",
+          "start": 0.3,
+          "end": 0.52,
+          "prob": 0.998
+        },
+        {
+          "w": " have",
+          "start": 0.52,
+          "end": 0.62,
+          "prob": 1.0
+        },
+        {
+          "w": " much",
+          "start": 0.62,
+          "end": 0.82,
+          "prob": 0.999
+        },
+        {
+          "w": " money",
+          "start": 0.82,
+          "end": 1.1,
+          "prob": 0.999
+        },
+        {
+          "w": " we",
+          "start": 1.1,
+          "end": 1.58,
+          "prob": 0.672
+        },
+        {
+          "w": " weren't",
+          "start": 1.58,
+          "end": 1.82,
+          "prob": 0.999
+        },
+        {
+          "w": " irresponsible",
+          "start": 1.82,
+          "end": 2.22,
+          "prob": 0.998
+        },
+        {
+          "w": " we",
+          "start": 2.22,
+          "end": 3.06,
+          "prob": 0.971
+        },
+        {
+          "w": " just",
+          "start": 3.06,
+          "end": 3.28,
+          "prob": 0.982
+        },
+        {
+          "w": " were",
+          "start": 3.28,
+          "end": 3.68,
+          "prob": 0.851
+        },
+        {
+          "w": " just",
+          "start": 3.68,
+          "end": 3.86,
+          "prob": 1.0
+        },
+        {
+          "w": " starting",
+          "start": 3.86,
+          "end": 4.24,
+          "prob": 1.0
+        },
+        {
+          "w": " out",
+          "start": 4.24,
+          "end": 4.5,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 4.5,
+          "end": 5.32,
+          "prob": 0.997
+        },
+        {
+          "w": " we",
+          "start": 5.32,
+          "end": 5.42,
+          "prob": 1.0
+        },
+        {
+          "w": " didn't",
+          "start": 5.42,
+          "end": 5.66,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.66,
+      "end": 11.06,
+      "text": "really have a financial plan up to this point my wife's car had just broken down and we had about",
+      "words": [
+        {
+          "w": " really",
+          "start": 5.66,
+          "end": 5.8,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 5.8,
+          "end": 6.12,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 6.12,
+          "end": 6.54,
+          "prob": 1.0
+        },
+        {
+          "w": " financial",
+          "start": 6.54,
+          "end": 6.98,
+          "prob": 1.0
+        },
+        {
+          "w": " plan",
+          "start": 6.98,
+          "end": 7.38,
+          "prob": 1.0
+        },
+        {
+          "w": " up",
+          "start": 7.38,
+          "end": 7.64,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 7.64,
+          "end": 7.76,
+          "prob": 1.0
+        },
+        {
+          "w": " this",
+          "start": 7.76,
+          "end": 7.9,
+          "prob": 1.0
+        },
+        {
+          "w": " point",
+          "start": 7.9,
+          "end": 8.18,
+          "prob": 1.0
+        },
+        {
+          "w": " my",
+          "start": 8.18,
+          "end": 8.86,
+          "prob": 0.964
+        },
+        {
+          "w": " wife's",
+          "start": 8.86,
+          "end": 9.1,
+          "prob": 1.0
+        },
+        {
+          "w": " car",
+          "start": 9.1,
+          "end": 9.28,
+          "prob": 1.0
+        },
+        {
+          "w": " had",
+          "start": 9.28,
+          "end": 9.46,
+          "prob": 0.995
+        },
+        {
+          "w": " just",
+          "start": 9.46,
+          "end": 9.6,
+          "prob": 1.0
+        },
+        {
+          "w": " broken",
+          "start": 9.6,
+          "end": 9.8,
+          "prob": 1.0
+        },
+        {
+          "w": " down",
+          "start": 9.8,
+          "end": 10.1,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 10.1,
+          "end": 10.6,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 10.6,
+          "end": 10.7,
+          "prob": 1.0
+        },
+        {
+          "w": " had",
+          "start": 10.7,
+          "end": 10.86,
+          "prob": 1.0
+        },
+        {
+          "w": " about",
+          "start": 10.86,
+          "end": 11.06,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.06,
+      "end": 17.66,
+      "text": "six thousand dollars saved we looked for a car found one that was 12 000 that was what we thought",
+      "words": [
+        {
+          "w": " six",
+          "start": 11.06,
+          "end": 11.34,
+          "prob": 0.886
+        },
+        {
+          "w": " thousand",
+          "start": 11.34,
+          "end": 11.7,
+          "prob": 0.998
+        },
+        {
+          "w": " dollars",
+          "start": 11.7,
+          "end": 12.0,
+          "prob": 1.0
+        },
+        {
+          "w": " saved",
+          "start": 12.0,
+          "end": 12.42,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 12.42,
+          "end": 13.02,
+          "prob": 0.993
+        },
+        {
+          "w": " looked",
+          "start": 13.02,
+          "end": 13.76,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 13.76,
+          "end": 13.92,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 13.92,
+          "end": 14.06,
+          "prob": 1.0
+        },
+        {
+          "w": " car",
+          "start": 14.06,
+          "end": 14.28,
+          "prob": 1.0
+        },
+        {
+          "w": " found",
+          "start": 14.28,
+          "end": 14.88,
+          "prob": 0.997
+        },
+        {
+          "w": " one",
+          "start": 14.88,
+          "end": 15.08,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 15.08,
+          "end": 15.2,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 15.2,
+          "end": 15.36,
+          "prob": 1.0
+        },
+        {
+          "w": " 12",
+          "start": 15.36,
+          "end": 15.58,
+          "prob": 0.457
+        },
+        {
+          "w": " 000",
+          "start": 15.58,
+          "end": 15.94,
+          "prob": 0.934
+        },
+        {
+          "w": " that",
+          "start": 15.94,
+          "end": 16.72,
+          "prob": 0.995
+        },
+        {
+          "w": " was",
+          "start": 16.72,
+          "end": 17.18,
+          "prob": 1.0
+        },
+        {
+          "w": " what",
+          "start": 17.18,
+          "end": 17.4,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 17.4,
+          "end": 17.54,
+          "prob": 1.0
+        },
+        {
+          "w": " thought",
+          "start": 17.54,
+          "end": 17.66,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 17.66,
+      "end": 23.68,
+      "text": "we wanted we ended up taking a loan i had just finished total money makeover and i felt every",
+      "words": [
+        {
+          "w": " we",
+          "start": 17.66,
+          "end": 17.8,
+          "prob": 1.0
+        },
+        {
+          "w": " wanted",
+          "start": 17.8,
+          "end": 18.04,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 18.04,
+          "end": 18.58,
+          "prob": 0.999
+        },
+        {
+          "w": " ended",
+          "start": 18.58,
+          "end": 18.76,
+          "prob": 1.0
+        },
+        {
+          "w": " up",
+          "start": 18.76,
+          "end": 18.92,
+          "prob": 1.0
+        },
+        {
+          "w": " taking",
+          "start": 18.92,
+          "end": 19.12,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 19.12,
+          "end": 19.3,
+          "prob": 0.993
+        },
+        {
+          "w": " loan",
+          "start": 19.3,
+          "end": 19.48,
+          "prob": 1.0
+        },
+        {
+          "w": " i",
+          "start": 19.48,
+          "end": 19.94,
+          "prob": 0.967
+        },
+        {
+          "w": " had",
+          "start": 19.94,
+          "end": 20.06,
+          "prob": 0.986
+        },
+        {
+          "w": " just",
+          "start": 20.06,
+          "end": 20.22,
+          "prob": 1.0
+        },
+        {
+          "w": " finished",
+          "start": 20.22,
+          "end": 20.58,
+          "prob": 1.0
+        },
+        {
+          "w": " total",
+          "start": 20.58,
+          "end": 20.84,
+          "prob": 0.993
+        },
+        {
+          "w": " money",
+          "start": 20.84,
+          "end": 21.04,
+          "prob": 1.0
+        },
+        {
+          "w": " makeover",
+          "start": 21.04,
+          "end": 21.5,
+          "prob": 0.998
+        },
+        {
+          "w": " and",
+          "start": 21.5,
+          "end": 22.24,
+          "prob": 1.0
+        },
+        {
+          "w": " i",
+          "start": 22.24,
+          "end": 22.74,
+          "prob": 0.999
+        },
+        {
+          "w": " felt",
+          "start": 22.74,
+          "end": 23.1,
+          "prob": 1.0
+        },
+        {
+          "w": " every",
+          "start": 23.1,
+          "end": 23.68,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 23.68,
+      "end": 28.62,
+      "text": "dollar of that debt we decided to sit down and write a budget where every dollar was accounted",
+      "words": [
+        {
+          "w": " dollar",
+          "start": 23.68,
+          "end": 24.04,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 24.04,
+          "end": 24.82,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 24.82,
+          "end": 25.02,
+          "prob": 1.0
+        },
+        {
+          "w": " debt",
+          "start": 25.02,
+          "end": 25.32,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 25.32,
+          "end": 25.9,
+          "prob": 1.0
+        },
+        {
+          "w": " decided",
+          "start": 25.9,
+          "end": 26.2,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 26.2,
+          "end": 26.42,
+          "prob": 1.0
+        },
+        {
+          "w": " sit",
+          "start": 26.42,
+          "end": 26.6,
+          "prob": 1.0
+        },
+        {
+          "w": " down",
+          "start": 26.6,
+          "end": 26.88,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 26.88,
+          "end": 27.08,
+          "prob": 1.0
+        },
+        {
+          "w": " write",
+          "start": 27.08,
+          "end": 27.22,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 27.22,
+          "end": 27.32,
+          "prob": 1.0
+        },
+        {
+          "w": " budget",
+          "start": 27.32,
+          "end": 27.56,
+          "prob": 1.0
+        },
+        {
+          "w": " where",
+          "start": 27.56,
+          "end": 27.78,
+          "prob": 1.0
+        },
+        {
+          "w": " every",
+          "start": 27.78,
+          "end": 27.98,
+          "prob": 1.0
+        },
+        {
+          "w": " dollar",
+          "start": 27.98,
+          "end": 28.2,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 28.2,
+          "end": 28.42,
+          "prob": 1.0
+        },
+        {
+          "w": " accounted",
+          "start": 28.42,
+          "end": 28.62,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 28.62,
+      "end": 36.04,
+      "text": "for and we cut out non-essentials and paid as much as we could onto the debt after looking at it it",
+      "words": [
+        {
+          "w": " for",
+          "start": 28.62,
+          "end": 28.9,
+          "prob": 0.146
+        },
+        {
+          "w": " and",
+          "start": 28.9,
+          "end": 29.78,
+          "prob": 0.669
+        },
+        {
+          "w": " we",
+          "start": 29.78,
+          "end": 30.48,
+          "prob": 0.995
+        },
+        {
+          "w": " cut",
+          "start": 30.48,
+          "end": 30.88,
+          "prob": 0.999
+        },
+        {
+          "w": " out",
+          "start": 30.88,
+          "end": 31.1,
+          "prob": 0.996
+        },
+        {
+          "w": " non",
+          "start": 31.1,
+          "end": 31.28,
+          "prob": 0.99
+        },
+        {
+          "w": "-essentials",
+          "start": 31.28,
+          "end": 31.94,
+          "prob": 0.864
+        },
+        {
+          "w": " and",
+          "start": 31.94,
+          "end": 32.1,
+          "prob": 0.977
+        },
+        {
+          "w": " paid",
+          "start": 32.1,
+          "end": 32.46,
+          "prob": 0.998
+        },
+        {
+          "w": " as",
+          "start": 32.46,
+          "end": 32.56,
+          "prob": 0.999
+        },
+        {
+          "w": " much",
+          "start": 32.56,
+          "end": 32.8,
+          "prob": 1.0
+        },
+        {
+          "w": " as",
+          "start": 32.8,
+          "end": 32.88,
+          "prob": 0.97
+        },
+        {
+          "w": " we",
+          "start": 32.88,
+          "end": 32.98,
+          "prob": 0.999
+        },
+        {
+          "w": " could",
+          "start": 32.98,
+          "end": 33.22,
+          "prob": 1.0
+        },
+        {
+          "w": " onto",
+          "start": 33.22,
+          "end": 33.72,
+          "prob": 0.433
+        },
+        {
+          "w": " the",
+          "start": 33.72,
+          "end": 33.94,
+          "prob": 0.999
+        },
+        {
+          "w": " debt",
+          "start": 33.94,
+          "end": 34.1,
+          "prob": 0.991
+        },
+        {
+          "w": " after",
+          "start": 34.1,
+          "end": 34.88,
+          "prob": 0.187
+        },
+        {
+          "w": " looking",
+          "start": 34.88,
+          "end": 35.3,
+          "prob": 0.998
+        },
+        {
+          "w": " at",
+          "start": 35.3,
+          "end": 35.58,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 35.58,
+          "end": 35.78,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 35.78,
+          "end": 36.04,
+          "prob": 0.869
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 36.04,
+      "end": 42.48,
+      "text": "went from okay we can spend a couple hundred dollars to pay off this debt it was oh we trimmed",
+      "words": [
+        {
+          "w": " went",
+          "start": 36.04,
+          "end": 36.16,
+          "prob": 0.993
+        },
+        {
+          "w": " from",
+          "start": 36.16,
+          "end": 36.46,
+          "prob": 0.998
+        },
+        {
+          "w": " okay",
+          "start": 36.46,
+          "end": 36.98,
+          "prob": 0.854
+        },
+        {
+          "w": " we",
+          "start": 36.98,
+          "end": 37.16,
+          "prob": 0.717
+        },
+        {
+          "w": " can",
+          "start": 37.16,
+          "end": 37.34,
+          "prob": 0.988
+        },
+        {
+          "w": " spend",
+          "start": 37.34,
+          "end": 37.58,
+          "prob": 0.998
+        },
+        {
+          "w": " a",
+          "start": 37.58,
+          "end": 37.72,
+          "prob": 1.0
+        },
+        {
+          "w": " couple",
+          "start": 37.72,
+          "end": 37.92,
+          "prob": 1.0
+        },
+        {
+          "w": " hundred",
+          "start": 37.92,
+          "end": 38.12,
+          "prob": 0.986
+        },
+        {
+          "w": " dollars",
+          "start": 38.12,
+          "end": 38.46,
+          "prob": 0.997
+        },
+        {
+          "w": " to",
+          "start": 38.46,
+          "end": 38.94,
+          "prob": 0.999
+        },
+        {
+          "w": " pay",
+          "start": 38.94,
+          "end": 39.72,
+          "prob": 0.998
+        },
+        {
+          "w": " off",
+          "start": 39.72,
+          "end": 39.86,
+          "prob": 0.999
+        },
+        {
+          "w": " this",
+          "start": 39.86,
+          "end": 40.04,
+          "prob": 0.997
+        },
+        {
+          "w": " debt",
+          "start": 40.04,
+          "end": 40.22,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 40.22,
+          "end": 40.52,
+          "prob": 0.982
+        },
+        {
+          "w": " was",
+          "start": 40.52,
+          "end": 40.76,
+          "prob": 1.0
+        },
+        {
+          "w": " oh",
+          "start": 40.76,
+          "end": 41.64,
+          "prob": 0.88
+        },
+        {
+          "w": " we",
+          "start": 41.64,
+          "end": 42.16,
+          "prob": 0.993
+        },
+        {
+          "w": " trimmed",
+          "start": 42.16,
+          "end": 42.48,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 42.48,
+      "end": 48.44,
+      "text": "enough to where we can spend a thousand dollars a month on getting rid of this debt it was a huge",
+      "words": [
+        {
+          "w": " enough",
+          "start": 42.48,
+          "end": 42.76,
+          "prob": 0.999
+        },
+        {
+          "w": " to",
+          "start": 42.76,
+          "end": 42.96,
+          "prob": 0.995
+        },
+        {
+          "w": " where",
+          "start": 42.96,
+          "end": 43.06,
+          "prob": 0.999
+        },
+        {
+          "w": " we",
+          "start": 43.06,
+          "end": 43.24,
+          "prob": 1.0
+        },
+        {
+          "w": " can",
+          "start": 43.24,
+          "end": 43.36,
+          "prob": 0.999
+        },
+        {
+          "w": " spend",
+          "start": 43.36,
+          "end": 43.9,
+          "prob": 0.999
+        },
+        {
+          "w": " a",
+          "start": 43.9,
+          "end": 44.16,
+          "prob": 0.747
+        },
+        {
+          "w": " thousand",
+          "start": 44.16,
+          "end": 44.5,
+          "prob": 0.993
+        },
+        {
+          "w": " dollars",
+          "start": 44.5,
+          "end": 44.88,
+          "prob": 0.998
+        },
+        {
+          "w": " a",
+          "start": 44.88,
+          "end": 45.34,
+          "prob": 0.999
+        },
+        {
+          "w": " month",
+          "start": 45.34,
+          "end": 45.64,
+          "prob": 1.0
+        },
+        {
+          "w": " on",
+          "start": 45.64,
+          "end": 46.14,
+          "prob": 0.998
+        },
+        {
+          "w": " getting",
+          "start": 46.14,
+          "end": 46.34,
+          "prob": 1.0
+        },
+        {
+          "w": " rid",
+          "start": 46.34,
+          "end": 46.52,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 46.52,
+          "end": 46.64,
+          "prob": 1.0
+        },
+        {
+          "w": " this",
+          "start": 46.64,
+          "end": 46.76,
+          "prob": 0.984
+        },
+        {
+          "w": " debt",
+          "start": 46.76,
+          "end": 46.88,
+          "prob": 0.99
+        },
+        {
+          "w": " it",
+          "start": 46.88,
+          "end": 48.02,
+          "prob": 0.945
+        },
+        {
+          "w": " was",
+          "start": 48.02,
+          "end": 48.16,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 48.16,
+          "end": 48.26,
+          "prob": 1.0
+        },
+        {
+          "w": " huge",
+          "start": 48.26,
+          "end": 48.44,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 48.44,
+      "end": 55.04,
+      "text": "impact and we were able to get out of debt pretty quickly it was about seven months as we were",
+      "words": [
+        {
+          "w": " impact",
+          "start": 48.44,
+          "end": 48.72,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 48.72,
+          "end": 49.66,
+          "prob": 0.998
+        },
+        {
+          "w": " we",
+          "start": 49.66,
+          "end": 49.82,
+          "prob": 0.988
+        },
+        {
+          "w": " were",
+          "start": 49.82,
+          "end": 49.9,
+          "prob": 0.94
+        },
+        {
+          "w": " able",
+          "start": 49.9,
+          "end": 50.08,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 50.08,
+          "end": 50.18,
+          "prob": 1.0
+        },
+        {
+          "w": " get",
+          "start": 50.18,
+          "end": 50.32,
+          "prob": 1.0
+        },
+        {
+          "w": " out",
+          "start": 50.32,
+          "end": 50.44,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 50.44,
+          "end": 50.56,
+          "prob": 0.981
+        },
+        {
+          "w": " debt",
+          "start": 50.56,
+          "end": 50.68,
+          "prob": 0.843
+        },
+        {
+          "w": " pretty",
+          "start": 50.68,
+          "end": 52.02,
+          "prob": 0.999
+        },
+        {
+          "w": " quickly",
+          "start": 52.02,
+          "end": 52.4,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 52.4,
+          "end": 52.64,
+          "prob": 0.987
+        },
+        {
+          "w": " was",
+          "start": 52.64,
+          "end": 52.76,
+          "prob": 0.999
+        },
+        {
+          "w": " about",
+          "start": 52.76,
+          "end": 53.36,
+          "prob": 1.0
+        },
+        {
+          "w": " seven",
+          "start": 53.36,
+          "end": 53.7,
+          "prob": 0.98
+        },
+        {
+          "w": " months",
+          "start": 53.7,
+          "end": 54.04,
+          "prob": 0.998
+        },
+        {
+          "w": " as",
+          "start": 54.04,
+          "end": 54.8,
+          "prob": 0.939
+        },
+        {
+          "w": " we",
+          "start": 54.8,
+          "end": 54.94,
+          "prob": 1.0
+        },
+        {
+          "w": " were",
+          "start": 54.94,
+          "end": 55.04,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 55.04,
+      "end": 58.44,
+      "text": "paying down the debt i realized that it wasn't",
+      "words": [
+        {
+          "w": " paying",
+          "start": 55.04,
+          "end": 55.24,
+          "prob": 0.995
+        },
+        {
+          "w": " down",
+          "start": 55.24,
+          "end": 55.48,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 55.48,
+          "end": 55.62,
+          "prob": 0.999
+        },
+        {
+          "w": " debt",
+          "start": 55.62,
+          "end": 55.8,
+          "prob": 0.998
+        },
+        {
+          "w": " i",
+          "start": 55.8,
+          "end": 56.08,
+          "prob": 0.026
+        },
+        {
+          "w": " realized",
+          "start": 56.08,
+          "end": 56.54,
+          "prob": 0.996
+        },
+        {
+          "w": " that",
+          "start": 56.54,
+          "end": 57.12,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 57.12,
+          "end": 58.04,
+          "prob": 0.999
+        },
+        {
+          "w": " wasn't",
+          "start": 58.04,
+          "end": 58.44,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 58.62,
+      "end": 65.36,
+      "text": "just the reduction in our debt that was really the benefit of all of this it was the behavioral",
+      "words": [
+        {
+          "w": " just",
+          "start": 58.62,
+          "end": 59.2,
+          "prob": 0.569
+        },
+        {
+          "w": " the",
+          "start": 59.2,
+          "end": 59.52,
+          "prob": 0.997
+        },
+        {
+          "w": " reduction",
+          "start": 59.52,
+          "end": 61.02,
+          "prob": 0.975
+        },
+        {
+          "w": " in",
+          "start": 61.02,
+          "end": 61.28,
+          "prob": 0.974
+        },
+        {
+          "w": " our",
+          "start": 61.28,
+          "end": 61.36,
+          "prob": 0.998
+        },
+        {
+          "w": " debt",
+          "start": 61.36,
+          "end": 61.7,
+          "prob": 0.998
+        },
+        {
+          "w": " that",
+          "start": 61.7,
+          "end": 62.26,
+          "prob": 0.702
+        },
+        {
+          "w": " was",
+          "start": 62.26,
+          "end": 62.44,
+          "prob": 0.996
+        },
+        {
+          "w": " really",
+          "start": 62.44,
+          "end": 62.72,
+          "prob": 0.995
+        },
+        {
+          "w": " the",
+          "start": 62.72,
+          "end": 62.96,
+          "prob": 0.998
+        },
+        {
+          "w": " benefit",
+          "start": 62.96,
+          "end": 63.8,
+          "prob": 0.999
+        },
+        {
+          "w": " of",
+          "start": 63.8,
+          "end": 64.18,
+          "prob": 0.998
+        },
+        {
+          "w": " all",
+          "start": 64.18,
+          "end": 64.36,
+          "prob": 0.998
+        },
+        {
+          "w": " of",
+          "start": 64.36,
+          "end": 64.48,
+          "prob": 0.88
+        },
+        {
+          "w": " this",
+          "start": 64.48,
+          "end": 64.64,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 64.64,
+          "end": 64.74,
+          "prob": 0.068
+        },
+        {
+          "w": " was",
+          "start": 64.74,
+          "end": 64.86,
+          "prob": 0.994
+        },
+        {
+          "w": " the",
+          "start": 64.86,
+          "end": 64.98,
+          "prob": 0.749
+        },
+        {
+          "w": " behavioral",
+          "start": 64.98,
+          "end": 65.36,
+          "prob": 0.905
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 65.36,
+      "end": 72.08,
+      "text": "change that i had relative to finances that i knew was way more important than reducing",
+      "words": [
+        {
+          "w": " change",
+          "start": 65.36,
+          "end": 65.76,
+          "prob": 0.998
+        },
+        {
+          "w": " that",
+          "start": 65.76,
+          "end": 66.06,
+          "prob": 0.988
+        },
+        {
+          "w": " i",
+          "start": 66.06,
+          "end": 66.24,
+          "prob": 0.079
+        },
+        {
+          "w": " had",
+          "start": 66.24,
+          "end": 66.54,
+          "prob": 0.999
+        },
+        {
+          "w": " relative",
+          "start": 66.54,
+          "end": 67.22,
+          "prob": 0.986
+        },
+        {
+          "w": " to",
+          "start": 67.22,
+          "end": 67.46,
+          "prob": 0.999
+        },
+        {
+          "w": " finances",
+          "start": 67.46,
+          "end": 67.82,
+          "prob": 0.997
+        },
+        {
+          "w": " that",
+          "start": 67.82,
+          "end": 68.78,
+          "prob": 0.987
+        },
+        {
+          "w": " i",
+          "start": 68.78,
+          "end": 69.16,
+          "prob": 0.875
+        },
+        {
+          "w": " knew",
+          "start": 69.16,
+          "end": 69.48,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 69.48,
+          "end": 70.48,
+          "prob": 0.998
+        },
+        {
+          "w": " way",
+          "start": 70.48,
+          "end": 70.72,
+          "prob": 1.0
+        },
+        {
+          "w": " more",
+          "start": 70.72,
+          "end": 70.9,
+          "prob": 1.0
+        },
+        {
+          "w": " important",
+          "start": 70.9,
+          "end": 71.32,
+          "prob": 1.0
+        },
+        {
+          "w": " than",
+          "start": 71.32,
+          "end": 71.74,
+          "prob": 0.998
+        },
+        {
+          "w": " reducing",
+          "start": 71.74,
+          "end": 72.08,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 72.08,
+      "end": 78.0,
+      "text": "that dollar amount i was at peace after that because i knew that no matter what happens",
+      "words": [
+        {
+          "w": " that",
+          "start": 72.08,
+          "end": 72.42,
+          "prob": 0.999
+        },
+        {
+          "w": " dollar",
+          "start": 72.42,
+          "end": 72.7,
+          "prob": 0.999
+        },
+        {
+          "w": " amount",
+          "start": 72.7,
+          "end": 72.98,
+          "prob": 0.998
+        },
+        {
+          "w": " i",
+          "start": 72.98,
+          "end": 73.62,
+          "prob": 0.823
+        },
+        {
+          "w": " was",
+          "start": 73.62,
+          "end": 73.82,
+          "prob": 1.0
+        },
+        {
+          "w": " at",
+          "start": 73.82,
+          "end": 74.92,
+          "prob": 0.998
+        },
+        {
+          "w": " peace",
+          "start": 74.92,
+          "end": 75.3,
+          "prob": 0.999
+        },
+        {
+          "w": " after",
+          "start": 75.3,
+          "end": 75.96,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 75.96,
+          "end": 76.24,
+          "prob": 1.0
+        },
+        {
+          "w": " because",
+          "start": 76.24,
+          "end": 76.5,
+          "prob": 0.997
+        },
+        {
+          "w": " i",
+          "start": 76.5,
+          "end": 76.68,
+          "prob": 0.993
+        },
+        {
+          "w": " knew",
+          "start": 76.68,
+          "end": 76.9,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 76.9,
+          "end": 77.12,
+          "prob": 1.0
+        },
+        {
+          "w": " no",
+          "start": 77.12,
+          "end": 77.3,
+          "prob": 1.0
+        },
+        {
+          "w": " matter",
+          "start": 77.3,
+          "end": 77.46,
+          "prob": 1.0
+        },
+        {
+          "w": " what",
+          "start": 77.46,
+          "end": 77.68,
+          "prob": 1.0
+        },
+        {
+          "w": " happens",
+          "start": 77.68,
+          "end": 78.0,
+          "prob": 0.989
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 78.56,
+      "end": 82.36,
+      "text": "we had the skills to be able to put ourselves in a better position in the future",
+      "words": [
+        {
+          "w": " we",
+          "start": 78.56,
+          "end": 78.82,
+          "prob": 0.997
+        },
+        {
+          "w": " had",
+          "start": 78.82,
+          "end": 79.08,
+          "prob": 0.861
+        },
+        {
+          "w": " the",
+          "start": 79.08,
+          "end": 79.2,
+          "prob": 1.0
+        },
+        {
+          "w": " skills",
+          "start": 79.2,
+          "end": 79.6,
+          "prob": 0.951
+        },
+        {
+          "w": " to",
+          "start": 79.6,
+          "end": 79.86,
+          "prob": 1.0
+        },
+        {
+          "w": " be",
+          "start": 79.86,
+          "end": 79.96,
+          "prob": 1.0
+        },
+        {
+          "w": " able",
+          "start": 79.96,
+          "end": 80.2,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 80.2,
+          "end": 80.38,
+          "prob": 1.0
+        },
+        {
+          "w": " put",
+          "start": 80.38,
+          "end": 80.58,
+          "prob": 1.0
+        },
+        {
+          "w": " ourselves",
+          "start": 80.58,
+          "end": 80.84,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 80.84,
+          "end": 81.06,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 81.06,
+          "end": 81.14,
+          "prob": 1.0
+        },
+        {
+          "w": " better",
+          "start": 81.14,
+          "end": 81.3,
+          "prob": 1.0
+        },
+        {
+          "w": " position",
+          "start": 81.3,
+          "end": 81.62,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 81.62,
+          "end": 82.0,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 82.0,
+          "end": 82.1,
+          "prob": 1.0
+        },
+        {
+          "w": " future",
+          "start": 82.1,
+          "end": 82.36,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 83.0,
+      "end": 88.6,
+      "text": "so then later on as we ended up needing another car we didn't have to go into the",
+      "words": [
+        {
+          "w": " so",
+          "start": 83.0,
+          "end": 83.26,
+          "prob": 0.981
+        },
+        {
+          "w": " then",
+          "start": 83.26,
+          "end": 83.42,
+          "prob": 1.0
+        },
+        {
+          "w": " later",
+          "start": 83.42,
+          "end": 83.7,
+          "prob": 1.0
+        },
+        {
+          "w": " on",
+          "start": 83.7,
+          "end": 84.02,
+          "prob": 1.0
+        },
+        {
+          "w": " as",
+          "start": 84.02,
+          "end": 84.52,
+          "prob": 0.997
+        },
+        {
+          "w": " we",
+          "start": 84.52,
+          "end": 85.22,
+          "prob": 1.0
+        },
+        {
+          "w": " ended",
+          "start": 85.22,
+          "end": 85.4,
+          "prob": 0.999
+        },
+        {
+          "w": " up",
+          "start": 85.4,
+          "end": 85.58,
+          "prob": 1.0
+        },
+        {
+          "w": " needing",
+          "start": 85.58,
+          "end": 86.36,
+          "prob": 0.933
+        },
+        {
+          "w": " another",
+          "start": 86.36,
+          "end": 86.62,
+          "prob": 0.999
+        },
+        {
+          "w": " car",
+          "start": 86.62,
+          "end": 86.94,
+          "prob": 0.999
+        },
+        {
+          "w": " we",
+          "start": 86.94,
+          "end": 87.78,
+          "prob": 0.99
+        },
+        {
+          "w": " didn't",
+          "start": 87.78,
+          "end": 88.04,
+          "prob": 0.999
+        },
+        {
+          "w": " have",
+          "start": 88.04,
+          "end": 88.14,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 88.14,
+          "end": 88.3,
+          "prob": 1.0
+        },
+        {
+          "w": " go",
+          "start": 88.3,
+          "end": 88.44,
+          "prob": 0.999
+        },
+        {
+          "w": " into",
+          "start": 88.44,
+          "end": 88.56,
+          "prob": 0.924
+        },
+        {
+          "w": " the",
+          "start": 88.56,
+          "end": 88.6,
+          "prob": 0.139
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 88.62,
+      "end": 92.26,
+      "text": "debt we had the money to pay for it so make a budget and i'll see you tomorrow",
+      "words": [
+        {
+          "w": " debt",
+          "start": 88.62,
+          "end": 88.76,
+          "prob": 0.748
+        },
+        {
+          "w": " we",
+          "start": 88.76,
+          "end": 89.02,
+          "prob": 0.571
+        },
+        {
+          "w": " had",
+          "start": 89.02,
+          "end": 89.22,
+          "prob": 0.998
+        },
+        {
+          "w": " the",
+          "start": 89.22,
+          "end": 89.32,
+          "prob": 1.0
+        },
+        {
+          "w": " money",
+          "start": 89.32,
+          "end": 89.5,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 89.5,
+          "end": 89.64,
+          "prob": 1.0
+        },
+        {
+          "w": " pay",
+          "start": 89.64,
+          "end": 89.78,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 89.78,
+          "end": 90.0,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 90.0,
+          "end": 90.16,
+          "prob": 0.999
+        },
+        {
+          "w": " so",
+          "start": 90.16,
+          "end": 90.8,
+          "prob": 0.92
+        },
+        {
+          "w": " make",
+          "start": 90.8,
+          "end": 91.0,
+          "prob": 0.999
+        },
+        {
+          "w": " a",
+          "start": 91.0,
+          "end": 91.06,
+          "prob": 1.0
+        },
+        {
+          "w": " budget",
+          "start": 91.06,
+          "end": 91.34,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 91.34,
+          "end": 91.8,
+          "prob": 0.999
+        },
+        {
+          "w": " i'll",
+          "start": 91.8,
+          "end": 91.94,
+          "prob": 0.913
+        },
+        {
+          "w": " see",
+          "start": 91.94,
+          "end": 92.04,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 92.04,
+          "end": 92.1,
+          "prob": 1.0
+        },
+        {
+          "w": " tomorrow",
+          "start": 92.1,
+          "end": 92.26,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}

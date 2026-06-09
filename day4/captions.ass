@@ -1,0 +1,112 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap, Arial, 78, &H00FFFFFF, &H000000FF, &H00000000, &H64000000, -1, 0, 0, 0, 100, 100, 0, 0, 1, 6, 3, 2, 80, 80, 500, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.62,Cap,,0,0,0,,WE DIDN'T HAVE
+Dialogue: 0,0:00:00.62,0:00:01.58,Cap,,0,0,0,,MUCH MONEY WE
+Dialogue: 0,0:00:01.58,0:00:03.06,Cap,,0,0,0,,WEREN'T IRRESPONSIBLE WE
+Dialogue: 0,0:00:03.06,0:00:03.86,Cap,,0,0,0,,JUST WERE JUST
+Dialogue: 0,0:00:03.86,0:00:05.32,Cap,,0,0,0,,STARTING OUT AND
+Dialogue: 0,0:00:05.32,0:00:05.80,Cap,,0,0,0,,WE DIDN'T REALLY
+Dialogue: 0,0:00:05.80,0:00:06.98,Cap,,0,0,0,,HAVE A FINANCIAL
+Dialogue: 0,0:00:06.98,0:00:07.76,Cap,,0,0,0,,PLAN UP TO
+Dialogue: 0,0:00:07.76,0:00:08.86,Cap,,0,0,0,,THIS POINT MY
+Dialogue: 0,0:00:08.86,0:00:09.46,Cap,,0,0,0,,WIFE'S CAR HAD
+Dialogue: 0,0:00:09.46,0:00:10.10,Cap,,0,0,0,,JUST BROKEN DOWN
+Dialogue: 0,0:00:10.10,0:00:10.86,Cap,,0,0,0,,AND WE HAD
+Dialogue: 0,0:00:10.86,0:00:11.70,Cap,,0,0,0,,ABOUT SIX THOUSAND
+Dialogue: 0,0:00:11.70,0:00:13.02,Cap,,0,0,0,,DOLLARS SAVED WE
+Dialogue: 0,0:00:13.02,0:00:14.06,Cap,,0,0,0,,LOOKED FOR A
+Dialogue: 0,0:00:14.06,0:00:15.08,Cap,,0,0,0,,CAR FOUND ONE
+Dialogue: 0,0:00:15.08,0:00:15.58,Cap,,0,0,0,,THAT WAS 12
+Dialogue: 0,0:00:15.58,0:00:17.18,Cap,,0,0,0,,000 THAT WAS
+Dialogue: 0,0:00:17.18,0:00:17.66,Cap,,0,0,0,,WHAT WE THOUGHT
+Dialogue: 0,0:00:17.66,0:00:18.58,Cap,,0,0,0,,WE WANTED WE
+Dialogue: 0,0:00:18.58,0:00:19.12,Cap,,0,0,0,,ENDED UP TAKING
+Dialogue: 0,0:00:19.12,0:00:19.94,Cap,,0,0,0,,A LOAN I
+Dialogue: 0,0:00:19.94,0:00:20.58,Cap,,0,0,0,,HAD JUST FINISHED
+Dialogue: 0,0:00:20.58,0:00:21.50,Cap,,0,0,0,,TOTAL MONEY MAKEOVER
+Dialogue: 0,0:00:21.50,0:00:23.10,Cap,,0,0,0,,AND I FELT
+Dialogue: 0,0:00:23.10,0:00:24.82,Cap,,0,0,0,,EVERY DOLLAR OF
+Dialogue: 0,0:00:24.82,0:00:25.90,Cap,,0,0,0,,THAT DEBT WE
+Dialogue: 0,0:00:25.90,0:00:26.60,Cap,,0,0,0,,DECIDED TO SIT
+Dialogue: 0,0:00:26.60,0:00:27.22,Cap,,0,0,0,,DOWN AND WRITE
+Dialogue: 0,0:00:27.22,0:00:27.78,Cap,,0,0,0,,A BUDGET WHERE
+Dialogue: 0,0:00:27.78,0:00:28.42,Cap,,0,0,0,,EVERY DOLLAR WAS
+Dialogue: 0,0:00:28.42,0:00:29.78,Cap,,0,0,0,,ACCOUNTED FOR AND
+Dialogue: 0,0:00:29.78,0:00:31.10,Cap,,0,0,0,,WE CUT OUT
+Dialogue: 0,0:00:31.10,0:00:32.10,Cap,,0,0,0,,NON-ESSENTIALS AND
+Dialogue: 0,0:00:32.10,0:00:32.80,Cap,,0,0,0,,PAID AS MUCH
+Dialogue: 0,0:00:32.80,0:00:33.22,Cap,,0,0,0,,AS WE COULD
+Dialogue: 0,0:00:33.22,0:00:34.10,Cap,,0,0,0,,ONTO THE DEBT
+Dialogue: 0,0:00:34.10,0:00:35.58,Cap,,0,0,0,,AFTER LOOKING AT
+Dialogue: 0,0:00:35.58,0:00:36.16,Cap,,0,0,0,,IT IT WENT
+Dialogue: 0,0:00:36.16,0:00:37.16,Cap,,0,0,0,,FROM OKAY WE
+Dialogue: 0,0:00:37.16,0:00:37.72,Cap,,0,0,0,,CAN SPEND A
+Dialogue: 0,0:00:37.72,0:00:38.46,Cap,,0,0,0,,COUPLE HUNDRED DOLLARS
+Dialogue: 0,0:00:38.46,0:00:39.86,Cap,,0,0,0,,TO PAY OFF
+Dialogue: 0,0:00:39.86,0:00:40.52,Cap,,0,0,0,,THIS DEBT IT
+Dialogue: 0,0:00:40.52,0:00:42.16,Cap,,0,0,0,,WAS OH WE
+Dialogue: 0,0:00:42.16,0:00:42.96,Cap,,0,0,0,,TRIMMED ENOUGH TO
+Dialogue: 0,0:00:42.96,0:00:43.36,Cap,,0,0,0,,WHERE WE CAN
+Dialogue: 0,0:00:43.36,0:00:44.50,Cap,,0,0,0,,SPEND A THOUSAND
+Dialogue: 0,0:00:44.50,0:00:45.64,Cap,,0,0,0,,DOLLARS A MONTH
+Dialogue: 0,0:00:45.64,0:00:46.52,Cap,,0,0,0,,ON GETTING RID
+Dialogue: 0,0:00:46.52,0:00:46.88,Cap,,0,0,0,,OF THIS DEBT
+Dialogue: 0,0:00:46.88,0:00:48.26,Cap,,0,0,0,,IT WAS A
+Dialogue: 0,0:00:48.26,0:00:49.66,Cap,,0,0,0,,HUGE IMPACT AND
+Dialogue: 0,0:00:49.66,0:00:50.08,Cap,,0,0,0,,WE WERE ABLE
+Dialogue: 0,0:00:50.08,0:00:50.44,Cap,,0,0,0,,TO GET OUT
+Dialogue: 0,0:00:50.44,0:00:52.02,Cap,,0,0,0,,OF DEBT PRETTY
+Dialogue: 0,0:00:52.02,0:00:52.76,Cap,,0,0,0,,QUICKLY IT WAS
+Dialogue: 0,0:00:52.76,0:00:54.04,Cap,,0,0,0,,ABOUT SEVEN MONTHS
+Dialogue: 0,0:00:54.04,0:00:55.04,Cap,,0,0,0,,AS WE WERE
+Dialogue: 0,0:00:55.04,0:00:55.62,Cap,,0,0,0,,PAYING DOWN THE
+Dialogue: 0,0:00:55.62,0:00:56.54,Cap,,0,0,0,,DEBT I REALIZED
+Dialogue: 0,0:00:56.54,0:00:58.04,Cap,,0,0,0,,THAT IT
+Dialogue: 0,0:00:58.04,0:00:59.52,Cap,,0,0,0,,WASN'T JUST THE
+Dialogue: 0,0:00:59.52,0:01:01.02,Cap,,0,0,0,,REDUCTION
+Dialogue: 0,0:01:01.02,0:01:01.70,Cap,,0,0,0,,IN OUR DEBT
+Dialogue: 0,0:01:01.70,0:01:02.72,Cap,,0,0,0,,THAT WAS REALLY
+Dialogue: 0,0:01:02.72,0:01:04.18,Cap,,0,0,0,,THE BENEFIT OF
+Dialogue: 0,0:01:04.18,0:01:04.64,Cap,,0,0,0,,ALL OF THIS
+Dialogue: 0,0:01:04.64,0:01:04.98,Cap,,0,0,0,,IT WAS THE
+Dialogue: 0,0:01:04.98,0:01:06.06,Cap,,0,0,0,,BEHAVIORAL CHANGE THAT
+Dialogue: 0,0:01:06.06,0:01:07.22,Cap,,0,0,0,,I HAD RELATIVE
+Dialogue: 0,0:01:07.22,0:01:08.78,Cap,,0,0,0,,TO FINANCES THAT
+Dialogue: 0,0:01:08.78,0:01:10.48,Cap,,0,0,0,,I KNEW WAS
+Dialogue: 0,0:01:10.48,0:01:11.32,Cap,,0,0,0,,WAY MORE IMPORTANT
+Dialogue: 0,0:01:11.32,0:01:12.42,Cap,,0,0,0,,THAN REDUCING THAT
+Dialogue: 0,0:01:12.42,0:01:13.62,Cap,,0,0,0,,DOLLAR AMOUNT I
+Dialogue: 0,0:01:13.62,0:01:15.30,Cap,,0,0,0,,WAS AT PEACE
+Dialogue: 0,0:01:15.30,0:01:16.50,Cap,,0,0,0,,AFTER THAT BECAUSE
+Dialogue: 0,0:01:16.50,0:01:17.12,Cap,,0,0,0,,I KNEW THAT
+Dialogue: 0,0:01:17.12,0:01:17.68,Cap,,0,0,0,,NO MATTER WHAT
+Dialogue: 0,0:01:17.68,0:01:19.08,Cap,,0,0,0,,HAPPENS WE HAD
+Dialogue: 0,0:01:19.08,0:01:19.86,Cap,,0,0,0,,THE SKILLS TO
+Dialogue: 0,0:01:19.86,0:01:20.38,Cap,,0,0,0,,BE ABLE TO
+Dialogue: 0,0:01:20.38,0:01:21.06,Cap,,0,0,0,,PUT OURSELVES IN
+Dialogue: 0,0:01:21.06,0:01:21.62,Cap,,0,0,0,,A BETTER POSITION
+Dialogue: 0,0:01:21.62,0:01:23.00,Cap,,0,0,0,,IN THE FUTURE
+Dialogue: 0,0:01:23.00,0:01:23.70,Cap,,0,0,0,,SO THEN LATER
+Dialogue: 0,0:01:23.70,0:01:25.22,Cap,,0,0,0,,ON AS WE
+Dialogue: 0,0:01:25.22,0:01:26.36,Cap,,0,0,0,,ENDED UP NEEDING
+Dialogue: 0,0:01:26.36,0:01:27.78,Cap,,0,0,0,,ANOTHER CAR WE
+Dialogue: 0,0:01:27.78,0:01:28.30,Cap,,0,0,0,,DIDN'T HAVE TO
+Dialogue: 0,0:01:28.30,0:01:28.62,Cap,,0,0,0,,GO INTO THE
+Dialogue: 0,0:01:28.62,0:01:29.22,Cap,,0,0,0,,DEBT WE HAD
+Dialogue: 0,0:01:29.22,0:01:29.64,Cap,,0,0,0,,THE MONEY TO
+Dialogue: 0,0:01:29.64,0:01:30.16,Cap,,0,0,0,,PAY FOR IT
+Dialogue: 0,0:01:30.16,0:01:31.06,Cap,,0,0,0,,SO MAKE A
+Dialogue: 0,0:01:31.06,0:01:31.94,Cap,,0,0,0,,BUDGET AND I'LL
+Dialogue: 0,0:01:31.94,0:01:32.56,Cap,,0,0,0,,SEE YOU TOMORROW

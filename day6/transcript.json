@@ -1,0 +1,1237 @@
+{
+  "device": "cuda/float16",
+  "duration": 70.9333125,
+  "language": "en",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.98,
+      "text": "Today we're talking about compound interest. Now, if you're saving dollars into a savings account,",
+      "words": [
+        {
+          "w": " Today",
+          "start": 0.0,
+          "end": 0.42,
+          "prob": 0.838
+        },
+        {
+          "w": " we're",
+          "start": 0.42,
+          "end": 0.64,
+          "prob": 0.905
+        },
+        {
+          "w": " talking",
+          "start": 0.64,
+          "end": 0.74,
+          "prob": 0.998
+        },
+        {
+          "w": " about",
+          "start": 0.74,
+          "end": 0.94,
+          "prob": 0.998
+        },
+        {
+          "w": " compound",
+          "start": 0.94,
+          "end": 1.3,
+          "prob": 0.992
+        },
+        {
+          "w": " interest.",
+          "start": 1.3,
+          "end": 1.64,
+          "prob": 0.985
+        },
+        {
+          "w": " Now,",
+          "start": 1.94,
+          "end": 2.48,
+          "prob": 0.962
+        },
+        {
+          "w": " if",
+          "start": 2.58,
+          "end": 3.5,
+          "prob": 0.982
+        },
+        {
+          "w": " you're",
+          "start": 3.5,
+          "end": 3.72,
+          "prob": 0.996
+        },
+        {
+          "w": " saving",
+          "start": 3.72,
+          "end": 4.0,
+          "prob": 1.0
+        },
+        {
+          "w": " dollars",
+          "start": 4.0,
+          "end": 4.38,
+          "prob": 0.996
+        },
+        {
+          "w": " into",
+          "start": 4.38,
+          "end": 5.2,
+          "prob": 0.989
+        },
+        {
+          "w": " a",
+          "start": 5.2,
+          "end": 5.44,
+          "prob": 0.991
+        },
+        {
+          "w": " savings",
+          "start": 5.44,
+          "end": 5.72,
+          "prob": 0.996
+        },
+        {
+          "w": " account,",
+          "start": 5.72,
+          "end": 5.98,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.22,
+      "end": 12.76,
+      "text": "then your dollars are losing value because of inflation. Now, gold is a hedge against inflation.",
+      "words": [
+        {
+          "w": " then",
+          "start": 6.22,
+          "end": 6.74,
+          "prob": 0.996
+        },
+        {
+          "w": " your",
+          "start": 6.74,
+          "end": 7.26,
+          "prob": 0.994
+        },
+        {
+          "w": " dollars",
+          "start": 7.26,
+          "end": 7.68,
+          "prob": 0.998
+        },
+        {
+          "w": " are",
+          "start": 7.68,
+          "end": 8.08,
+          "prob": 1.0
+        },
+        {
+          "w": " losing",
+          "start": 8.08,
+          "end": 8.44,
+          "prob": 0.997
+        },
+        {
+          "w": " value",
+          "start": 8.44,
+          "end": 8.84,
+          "prob": 0.999
+        },
+        {
+          "w": " because",
+          "start": 8.84,
+          "end": 9.28,
+          "prob": 0.996
+        },
+        {
+          "w": " of",
+          "start": 9.28,
+          "end": 9.5,
+          "prob": 1.0
+        },
+        {
+          "w": " inflation.",
+          "start": 9.5,
+          "end": 9.84,
+          "prob": 0.999
+        },
+        {
+          "w": " Now,",
+          "start": 10.2,
+          "end": 10.76,
+          "prob": 0.985
+        },
+        {
+          "w": " gold",
+          "start": 10.78,
+          "end": 11.18,
+          "prob": 0.996
+        },
+        {
+          "w": " is",
+          "start": 11.18,
+          "end": 11.76,
+          "prob": 0.999
+        },
+        {
+          "w": " a",
+          "start": 11.76,
+          "end": 11.86,
+          "prob": 1.0
+        },
+        {
+          "w": " hedge",
+          "start": 11.86,
+          "end": 12.12,
+          "prob": 1.0
+        },
+        {
+          "w": " against",
+          "start": 12.12,
+          "end": 12.4,
+          "prob": 1.0
+        },
+        {
+          "w": " inflation.",
+          "start": 12.4,
+          "end": 12.76,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 13.04,
+      "end": 18.86,
+      "text": "That means it's going to maintain its value over time. If you have bad debt, it's going to compound",
+      "words": [
+        {
+          "w": " That",
+          "start": 13.04,
+          "end": 13.48,
+          "prob": 0.999
+        },
+        {
+          "w": " means",
+          "start": 13.48,
+          "end": 13.68,
+          "prob": 1.0
+        },
+        {
+          "w": " it's",
+          "start": 13.68,
+          "end": 13.86,
+          "prob": 0.999
+        },
+        {
+          "w": " going",
+          "start": 13.86,
+          "end": 13.98,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 13.98,
+          "end": 14.18,
+          "prob": 1.0
+        },
+        {
+          "w": " maintain",
+          "start": 14.18,
+          "end": 14.5,
+          "prob": 1.0
+        },
+        {
+          "w": " its",
+          "start": 14.5,
+          "end": 14.8,
+          "prob": 0.998
+        },
+        {
+          "w": " value",
+          "start": 14.8,
+          "end": 15.04,
+          "prob": 1.0
+        },
+        {
+          "w": " over",
+          "start": 15.04,
+          "end": 15.28,
+          "prob": 1.0
+        },
+        {
+          "w": " time.",
+          "start": 15.28,
+          "end": 15.54,
+          "prob": 1.0
+        },
+        {
+          "w": " If",
+          "start": 15.9,
+          "end": 16.46,
+          "prob": 0.999
+        },
+        {
+          "w": " you",
+          "start": 16.46,
+          "end": 16.7,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 16.7,
+          "end": 16.98,
+          "prob": 1.0
+        },
+        {
+          "w": " bad",
+          "start": 16.98,
+          "end": 17.32,
+          "prob": 1.0
+        },
+        {
+          "w": " debt,",
+          "start": 17.32,
+          "end": 17.58,
+          "prob": 1.0
+        },
+        {
+          "w": " it's",
+          "start": 17.78,
+          "end": 18.18,
+          "prob": 0.999
+        },
+        {
+          "w": " going",
+          "start": 18.18,
+          "end": 18.3,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 18.3,
+          "end": 18.46,
+          "prob": 1.0
+        },
+        {
+          "w": " compound",
+          "start": 18.46,
+          "end": 18.86,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 18.86,
+      "end": 25.28,
+      "text": "against you. It has this rate that you're paying, and it's going to become larger and become worse.",
+      "words": [
+        {
+          "w": " against",
+          "start": 18.86,
+          "end": 19.4,
+          "prob": 1.0
+        },
+        {
+          "w": " you.",
+          "start": 19.4,
+          "end": 19.8,
+          "prob": 1.0
+        },
+        {
+          "w": " It",
+          "start": 19.86,
+          "end": 20.32,
+          "prob": 1.0
+        },
+        {
+          "w": " has",
+          "start": 20.32,
+          "end": 20.6,
+          "prob": 1.0
+        },
+        {
+          "w": " this",
+          "start": 20.6,
+          "end": 20.86,
+          "prob": 1.0
+        },
+        {
+          "w": " rate",
+          "start": 20.86,
+          "end": 21.28,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 21.28,
+          "end": 21.82,
+          "prob": 0.999
+        },
+        {
+          "w": " you're",
+          "start": 21.82,
+          "end": 21.94,
+          "prob": 1.0
+        },
+        {
+          "w": " paying,",
+          "start": 21.94,
+          "end": 22.36,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 22.52,
+          "end": 23.1,
+          "prob": 1.0
+        },
+        {
+          "w": " it's",
+          "start": 23.1,
+          "end": 23.52,
+          "prob": 1.0
+        },
+        {
+          "w": " going",
+          "start": 23.52,
+          "end": 23.64,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 23.64,
+          "end": 23.78,
+          "prob": 1.0
+        },
+        {
+          "w": " become",
+          "start": 23.78,
+          "end": 23.92,
+          "prob": 1.0
+        },
+        {
+          "w": " larger",
+          "start": 23.92,
+          "end": 24.3,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 24.3,
+          "end": 24.7,
+          "prob": 0.998
+        },
+        {
+          "w": " become",
+          "start": 24.7,
+          "end": 24.94,
+          "prob": 0.999
+        },
+        {
+          "w": " worse.",
+          "start": 24.94,
+          "end": 25.28,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 25.28,
+      "end": 32.72,
+      "text": "Now, what we want is compounding investments that work for us. Now, when we put the initial",
+      "words": [
+        {
+          "w": " Now,",
+          "start": 25.28,
+          "end": 26.02,
+          "prob": 0.92
+        },
+        {
+          "w": " what",
+          "start": 26.08,
+          "end": 26.28,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 26.28,
+          "end": 26.52,
+          "prob": 0.999
+        },
+        {
+          "w": " want",
+          "start": 26.52,
+          "end": 26.8,
+          "prob": 1.0
+        },
+        {
+          "w": " is",
+          "start": 26.8,
+          "end": 27.38,
+          "prob": 0.998
+        },
+        {
+          "w": " compounding",
+          "start": 27.38,
+          "end": 28.46,
+          "prob": 0.994
+        },
+        {
+          "w": " investments",
+          "start": 28.46,
+          "end": 28.84,
+          "prob": 0.996
+        },
+        {
+          "w": " that",
+          "start": 28.84,
+          "end": 30.06,
+          "prob": 0.998
+        },
+        {
+          "w": " work",
+          "start": 30.06,
+          "end": 30.24,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 30.24,
+          "end": 30.54,
+          "prob": 1.0
+        },
+        {
+          "w": " us.",
+          "start": 30.54,
+          "end": 30.94,
+          "prob": 1.0
+        },
+        {
+          "w": " Now,",
+          "start": 31.06,
+          "end": 31.62,
+          "prob": 0.541
+        },
+        {
+          "w": " when",
+          "start": 31.64,
+          "end": 31.78,
+          "prob": 1.0
+        },
+        {
+          "w": " we",
+          "start": 31.78,
+          "end": 31.9,
+          "prob": 1.0
+        },
+        {
+          "w": " put",
+          "start": 31.9,
+          "end": 32.14,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 32.14,
+          "end": 32.42,
+          "prob": 1.0
+        },
+        {
+          "w": " initial",
+          "start": 32.42,
+          "end": 32.72,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 32.72,
+      "end": 39.12,
+      "text": "investment into that fund, it's going to receive a rate of return. But then the next term, the next",
+      "words": [
+        {
+          "w": " investment",
+          "start": 32.72,
+          "end": 33.54,
+          "prob": 1.0
+        },
+        {
+          "w": " into",
+          "start": 33.54,
+          "end": 33.98,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 33.98,
+          "end": 34.16,
+          "prob": 1.0
+        },
+        {
+          "w": " fund,",
+          "start": 34.16,
+          "end": 34.44,
+          "prob": 1.0
+        },
+        {
+          "w": " it's",
+          "start": 34.56,
+          "end": 34.8,
+          "prob": 0.999
+        },
+        {
+          "w": " going",
+          "start": 34.8,
+          "end": 34.88,
+          "prob": 0.882
+        },
+        {
+          "w": " to",
+          "start": 34.88,
+          "end": 35.0,
+          "prob": 1.0
+        },
+        {
+          "w": " receive",
+          "start": 35.0,
+          "end": 35.28,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 35.28,
+          "end": 35.52,
+          "prob": 1.0
+        },
+        {
+          "w": " rate",
+          "start": 35.52,
+          "end": 35.74,
+          "prob": 0.997
+        },
+        {
+          "w": " of",
+          "start": 35.74,
+          "end": 35.88,
+          "prob": 1.0
+        },
+        {
+          "w": " return.",
+          "start": 35.88,
+          "end": 36.16,
+          "prob": 1.0
+        },
+        {
+          "w": " But",
+          "start": 36.5,
+          "end": 37.06,
+          "prob": 1.0
+        },
+        {
+          "w": " then",
+          "start": 37.06,
+          "end": 37.26,
+          "prob": 0.999
+        },
+        {
+          "w": " the",
+          "start": 37.26,
+          "end": 37.44,
+          "prob": 0.995
+        },
+        {
+          "w": " next",
+          "start": 37.44,
+          "end": 37.84,
+          "prob": 1.0
+        },
+        {
+          "w": " term,",
+          "start": 37.84,
+          "end": 38.58,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 38.72,
+          "end": 38.92,
+          "prob": 1.0
+        },
+        {
+          "w": " next",
+          "start": 38.92,
+          "end": 39.12,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 39.12,
+      "end": 45.26,
+      "text": "period of time, is going to get another rate of return on that new amount that you received the",
+      "words": [
+        {
+          "w": " period",
+          "start": 39.12,
+          "end": 39.48,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 39.48,
+          "end": 39.66,
+          "prob": 1.0
+        },
+        {
+          "w": " time,",
+          "start": 39.66,
+          "end": 39.98,
+          "prob": 1.0
+        },
+        {
+          "w": " is",
+          "start": 40.06,
+          "end": 40.5,
+          "prob": 1.0
+        },
+        {
+          "w": " going",
+          "start": 40.5,
+          "end": 40.7,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 40.7,
+          "end": 40.9,
+          "prob": 1.0
+        },
+        {
+          "w": " get",
+          "start": 40.9,
+          "end": 41.06,
+          "prob": 1.0
+        },
+        {
+          "w": " another",
+          "start": 41.06,
+          "end": 41.46,
+          "prob": 1.0
+        },
+        {
+          "w": " rate",
+          "start": 41.46,
+          "end": 42.1,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 42.1,
+          "end": 42.36,
+          "prob": 1.0
+        },
+        {
+          "w": " return",
+          "start": 42.36,
+          "end": 42.64,
+          "prob": 1.0
+        },
+        {
+          "w": " on",
+          "start": 42.64,
+          "end": 43.28,
+          "prob": 0.98
+        },
+        {
+          "w": " that",
+          "start": 43.28,
+          "end": 43.46,
+          "prob": 1.0
+        },
+        {
+          "w": " new",
+          "start": 43.46,
+          "end": 43.74,
+          "prob": 0.996
+        },
+        {
+          "w": " amount",
+          "start": 43.74,
+          "end": 44.16,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 44.16,
+          "end": 44.72,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 44.72,
+          "end": 44.8,
+          "prob": 1.0
+        },
+        {
+          "w": " received",
+          "start": 44.8,
+          "end": 45.06,
+          "prob": 0.996
+        },
+        {
+          "w": " the",
+          "start": 45.06,
+          "end": 45.26,
+          "prob": 0.983
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 45.26,
+      "end": 51.86,
+      "text": "previous one. And so it continues over time to where the money that you're making from that",
+      "words": [
+        {
+          "w": " previous",
+          "start": 45.26,
+          "end": 45.54,
+          "prob": 1.0
+        },
+        {
+          "w": " one.",
+          "start": 45.54,
+          "end": 45.8,
+          "prob": 1.0
+        },
+        {
+          "w": " And",
+          "start": 46.02,
+          "end": 46.48,
+          "prob": 0.997
+        },
+        {
+          "w": " so",
+          "start": 46.48,
+          "end": 46.66,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 46.66,
+          "end": 47.3,
+          "prob": 0.899
+        },
+        {
+          "w": " continues",
+          "start": 47.3,
+          "end": 47.84,
+          "prob": 1.0
+        },
+        {
+          "w": " over",
+          "start": 47.84,
+          "end": 48.3,
+          "prob": 1.0
+        },
+        {
+          "w": " time",
+          "start": 48.3,
+          "end": 48.68,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 48.68,
+          "end": 49.38,
+          "prob": 0.999
+        },
+        {
+          "w": " where",
+          "start": 49.38,
+          "end": 49.54,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 49.54,
+          "end": 49.82,
+          "prob": 1.0
+        },
+        {
+          "w": " money",
+          "start": 49.82,
+          "end": 50.16,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 50.16,
+          "end": 50.36,
+          "prob": 1.0
+        },
+        {
+          "w": " you're",
+          "start": 50.36,
+          "end": 50.64,
+          "prob": 1.0
+        },
+        {
+          "w": " making",
+          "start": 50.64,
+          "end": 51.28,
+          "prob": 1.0
+        },
+        {
+          "w": " from",
+          "start": 51.28,
+          "end": 51.68,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 51.68,
+          "end": 51.86,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 51.86,
+      "end": 54.88,
+      "text": "investment is continuing to add to itself.",
+      "words": [
+        {
+          "w": " investment",
+          "start": 51.86,
+          "end": 52.32,
+          "prob": 1.0
+        },
+        {
+          "w": " is",
+          "start": 52.32,
+          "end": 52.92,
+          "prob": 1.0
+        },
+        {
+          "w": " continuing",
+          "start": 52.92,
+          "end": 53.38,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 53.38,
+          "end": 53.8,
+          "prob": 1.0
+        },
+        {
+          "w": " add",
+          "start": 53.8,
+          "end": 54.12,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 54.12,
+          "end": 54.58,
+          "prob": 1.0
+        },
+        {
+          "w": " itself.",
+          "start": 54.58,
+          "end": 54.88,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 55.28,
+      "end": 60.04,
+      "text": "In a multiplying way, it's an exponential function. When you reinvest dividends,",
+      "words": [
+        {
+          "w": " In",
+          "start": 55.28,
+          "end": 55.62,
+          "prob": 0.073
+        },
+        {
+          "w": " a",
+          "start": 55.62,
+          "end": 55.66,
+          "prob": 0.989
+        },
+        {
+          "w": " multiplying",
+          "start": 55.66,
+          "end": 56.2,
+          "prob": 0.99
+        },
+        {
+          "w": " way,",
+          "start": 56.2,
+          "end": 56.64,
+          "prob": 0.994
+        },
+        {
+          "w": " it's",
+          "start": 56.74,
+          "end": 57.0,
+          "prob": 0.971
+        },
+        {
+          "w": " an",
+          "start": 57.0,
+          "end": 57.04,
+          "prob": 0.995
+        },
+        {
+          "w": " exponential",
+          "start": 57.04,
+          "end": 57.68,
+          "prob": 0.995
+        },
+        {
+          "w": " function.",
+          "start": 57.68,
+          "end": 58.14,
+          "prob": 0.997
+        },
+        {
+          "w": " When",
+          "start": 58.54,
+          "end": 59.06,
+          "prob": 0.992
+        },
+        {
+          "w": " you",
+          "start": 59.06,
+          "end": 59.2,
+          "prob": 0.998
+        },
+        {
+          "w": " reinvest",
+          "start": 59.2,
+          "end": 59.72,
+          "prob": 0.99
+        },
+        {
+          "w": " dividends,",
+          "start": 59.72,
+          "end": 60.04,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 60.38,
+      "end": 65.94,
+      "text": "it makes it to where your money is working for you, and you're not having to work for it.",
+      "words": [
+        {
+          "w": " it",
+          "start": 60.38,
+          "end": 60.76,
+          "prob": 0.988
+        },
+        {
+          "w": " makes",
+          "start": 60.76,
+          "end": 61.02,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 61.02,
+          "end": 61.16,
+          "prob": 0.996
+        },
+        {
+          "w": " to",
+          "start": 61.16,
+          "end": 61.28,
+          "prob": 0.986
+        },
+        {
+          "w": " where",
+          "start": 61.28,
+          "end": 61.42,
+          "prob": 0.997
+        },
+        {
+          "w": " your",
+          "start": 61.42,
+          "end": 61.78,
+          "prob": 0.669
+        },
+        {
+          "w": " money",
+          "start": 61.78,
+          "end": 62.62,
+          "prob": 0.998
+        },
+        {
+          "w": " is",
+          "start": 62.62,
+          "end": 62.96,
+          "prob": 0.998
+        },
+        {
+          "w": " working",
+          "start": 62.96,
+          "end": 63.3,
+          "prob": 0.999
+        },
+        {
+          "w": " for",
+          "start": 63.3,
+          "end": 63.66,
+          "prob": 0.988
+        },
+        {
+          "w": " you,",
+          "start": 63.66,
+          "end": 63.96,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 64.02,
+          "end": 64.38,
+          "prob": 0.992
+        },
+        {
+          "w": " you're",
+          "start": 64.38,
+          "end": 64.54,
+          "prob": 0.996
+        },
+        {
+          "w": " not",
+          "start": 64.54,
+          "end": 64.7,
+          "prob": 1.0
+        },
+        {
+          "w": " having",
+          "start": 64.7,
+          "end": 64.98,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 64.98,
+          "end": 65.2,
+          "prob": 1.0
+        },
+        {
+          "w": " work",
+          "start": 65.2,
+          "end": 65.48,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 65.48,
+          "end": 65.74,
+          "prob": 0.999
+        },
+        {
+          "w": " it.",
+          "start": 65.74,
+          "end": 65.94,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 66.2,
+      "end": 69.46,
+      "text": "So go look into compound interest, and I'll see you later.",
+      "words": [
+        {
+          "w": " So",
+          "start": 66.2,
+          "end": 66.52,
+          "prob": 0.981
+        },
+        {
+          "w": " go",
+          "start": 66.52,
+          "end": 66.64,
+          "prob": 0.937
+        },
+        {
+          "w": " look",
+          "start": 66.64,
+          "end": 66.78,
+          "prob": 0.995
+        },
+        {
+          "w": " into",
+          "start": 66.78,
+          "end": 66.98,
+          "prob": 0.993
+        },
+        {
+          "w": " compound",
+          "start": 66.98,
+          "end": 67.34,
+          "prob": 0.949
+        },
+        {
+          "w": " interest,",
+          "start": 67.34,
+          "end": 67.8,
+          "prob": 0.998
+        },
+        {
+          "w": " and",
+          "start": 68.04,
+          "end": 68.6,
+          "prob": 1.0
+        },
+        {
+          "w": " I'll",
+          "start": 68.6,
+          "end": 68.9,
+          "prob": 0.999
+        },
+        {
+          "w": " see",
+          "start": 68.9,
+          "end": 69.1,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 69.1,
+          "end": 69.24,
+          "prob": 1.0
+        },
+        {
+          "w": " later.",
+          "start": 69.24,
+          "end": 69.46,
+          "prob": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap, Arial, 78, &H00FFFFFF, &H000000FF, &H00000000, &H64000000, -1, 0, 0, 0, 100, 100, 0, 0, 1, 6, 3, 2, 80, 80, 500, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.72,Cap,,0,0,0,,A DISCIPLINED READING
+Dialogue: 0,0:00:00.72,0:00:01.98,Cap,,0,0,0,,SCHEDULE CAN PLACE
+Dialogue: 0,0:00:01.98,0:00:02.30,Cap,,0,0,0,,YOU IN A
+Dialogue: 0,0:00:02.30,0:00:03.02,Cap,,0,0,0,,GREAT POSITION IN
+Dialogue: 0,0:00:03.02,0:00:03.50,Cap,,0,0,0,,YOUR LIFE.
+Dialogue: 0,0:00:03.50,0:00:04.26,Cap,,0,0,0,,BOOKS ARE REALLY
+Dialogue: 0,0:00:04.26,0:00:05.16,Cap,,0,0,0,,JUST A WAY
+Dialogue: 0,0:00:05.16,0:00:06.00,Cap,,0,0,0,,OF PASSING ON
+Dialogue: 0,0:00:06.00,0:00:06.84,Cap,,0,0,0,,WISDOM THAT PEOPLE
+Dialogue: 0,0:00:06.84,0:00:07.32,Cap,,0,0,0,,HAVE LEARNED THE
+Dialogue: 0,0:00:07.32,0:00:07.86,Cap,,0,0,0,,HARD WAY,
+Dialogue: 0,0:00:07.86,0:00:08.38,Cap,,0,0,0,,AND WHEN YOU
+Dialogue: 0,0:00:08.38,0:00:08.78,Cap,,0,0,0,,READ,
+Dialogue: 0,0:00:08.78,0:00:09.30,Cap,,0,0,0,,YOU DON'T HAVE
+Dialogue: 0,0:00:09.30,0:00:09.70,Cap,,0,0,0,,TO LEARN THE
+Dialogue: 0,0:00:09.70,0:00:10.14,Cap,,0,0,0,,HARD WAY.
+Dialogue: 0,0:00:10.14,0:00:10.46,Cap,,0,0,0,,TAKE,
+Dialogue: 0,0:00:10.46,0:00:10.96,Cap,,0,0,0,,FOR EXAMPLE,
+Dialogue: 0,0:00:10.96,0:00:12.00,Cap,,0,0,0,,TOTAL MONEY MAKEOVER.
+Dialogue: 0,0:00:12.00,0:00:12.64,Cap,,0,0,0,,I READ THAT
+Dialogue: 0,0:00:12.64,0:00:14.48,Cap,,0,0,0,,BOOK IN 2010.
+Dialogue: 0,0:00:14.48,0:00:15.20,Cap,,0,0,0,,I HADN'T EVEN
+Dialogue: 0,0:00:15.20,0:00:15.96,Cap,,0,0,0,,REALLY GOT STARTED
+Dialogue: 0,0:00:15.96,0:00:16.78,Cap,,0,0,0,,ON FINANCE.
+Dialogue: 0,0:00:16.78,0:00:17.46,Cap,,0,0,0,,I WAS IN
+Dialogue: 0,0:00:17.46,0:00:18.44,Cap,,0,0,0,,THE MARINES IN
+Dialogue: 0,0:00:18.44,0:00:19.68,Cap,,0,0,0,,29 PALMS ON
+Dialogue: 0,0:00:19.68,0:00:20.28,Cap,,0,0,0,,A FIELD EXERCISE
+Dialogue: 0,0:00:20.28,0:00:21.72,Cap,,0,0,0,,WHEN I HAD
+Dialogue: 0,0:00:21.72,0:00:22.34,Cap,,0,0,0,,DECIDED I WAS
+Dialogue: 0,0:00:22.34,0:00:22.68,Cap,,0,0,0,,GOING TO READ
+Dialogue: 0,0:00:22.68,0:00:23.22,Cap,,0,0,0,,THIS BOOK.
+Dialogue: 0,0:00:23.22,0:00:23.98,Cap,,0,0,0,,MY WIFE WAS
+Dialogue: 0,0:00:23.98,0:00:24.82,Cap,,0,0,0,,AN AVID READER.
+Dialogue: 0,0:00:24.82,0:00:25.60,Cap,,0,0,0,,I WASN'T.
+Dialogue: 0,0:00:25.60,0:00:26.30,Cap,,0,0,0,,I DIDN'T EVEN
+Dialogue: 0,0:00:26.30,0:00:27.04,Cap,,0,0,0,,READ THE BOOKS
+Dialogue: 0,0:00:27.04,0:00:27.30,Cap,,0,0,0,,THAT I WAS
+Dialogue: 0,0:00:27.30,0:00:27.84,Cap,,0,0,0,,SUPPOSED TO IN
+Dialogue: 0,0:00:27.84,0:00:28.22,Cap,,0,0,0,,HIGH SCHOOL.
+Dialogue: 0,0:00:28.22,0:00:29.32,Cap,,0,0,0,,SHE TOLD ME,
+Dialogue: 0,0:00:29.32,0:00:29.90,Cap,,0,0,0,,HEY,
+Dialogue: 0,0:00:29.90,0:00:30.66,Cap,,0,0,0,,YOU SHOULD FIND
+Dialogue: 0,0:00:30.66,0:00:31.52,Cap,,0,0,0,,BOOKS ON SUBJECTS
+Dialogue: 0,0:00:31.52,0:00:32.48,Cap,,0,0,0,,YOU'RE INTERESTED IN.
+Dialogue: 0,0:00:32.48,0:00:33.10,Cap,,0,0,0,,AND I KNEW,
+Dialogue: 0,0:00:33.10,0:00:34.30,Cap,,0,0,0,,ALTHOUGH I WASN'T
+Dialogue: 0,0:00:34.30,0:00:34.74,Cap,,0,0,0,,GOING TO LIKE
+Dialogue: 0,0:00:34.74,0:00:36.14,Cap,,0,0,0,,THE PAIN OF
+Dialogue: 0,0:00:36.14,0:00:36.66,Cap,,0,0,0,,HAVING TO GIVE
+Dialogue: 0,0:00:36.66,0:00:37.48,Cap,,0,0,0,,UP SPENDING HOWEVER
+Dialogue: 0,0:00:37.48,0:00:38.26,Cap,,0,0,0,,I WANTED TO,
+Dialogue: 0,0:00:38.26,0:00:39.06,Cap,,0,0,0,,I WOULD LIKE
+Dialogue: 0,0:00:39.06,0:00:39.62,Cap,,0,0,0,,THE OUTCOME THAT
+Dialogue: 0,0:00:39.62,0:00:40.18,Cap,,0,0,0,,CAME WHEN I
+Dialogue: 0,0:00:40.18,0:00:40.84,Cap,,0,0,0,,WAS DISCIPLINED WITH
+Dialogue: 0,0:00:40.84,0:00:41.36,Cap,,0,0,0,,MY MONEY.
+Dialogue: 0,0:00:41.36,0:00:41.94,Cap,,0,0,0,,I FOUND THIS
+Dialogue: 0,0:00:41.94,0:00:42.30,Cap,,0,0,0,,BOOK,
+Dialogue: 0,0:00:42.30,0:00:43.32,Cap,,0,0,0,,TOTAL MONEY MAKEOVER.
+Dialogue: 0,0:00:43.32,0:00:43.88,Cap,,0,0,0,,I WAS IN
+Dialogue: 0,0:00:43.88,0:00:44.72,Cap,,0,0,0,,29 PALMS,
+Dialogue: 0,0:00:44.72,0:00:45.58,Cap,,0,0,0,,2ND BATTALION,
+Dialogue: 0,0:00:45.58,0:00:46.34,Cap,,0,0,0,,11TH MARINES.
+Dialogue: 0,0:00:46.34,0:00:46.94,Cap,,0,0,0,,WHEN I'M SITTING
+Dialogue: 0,0:00:46.94,0:00:47.34,Cap,,0,0,0,,THERE,
+Dialogue: 0,0:00:47.34,0:00:48.52,Cap,,0,0,0,,JUST CRACKED IT
+Dialogue: 0,0:00:48.52,0:00:48.88,Cap,,0,0,0,,OPEN,
+Dialogue: 0,0:00:48.88,0:00:49.60,Cap,,0,0,0,,MAYBE I'M ON
+Dialogue: 0,0:00:49.60,0:00:50.44,Cap,,0,0,0,,PAGE 6,
+Dialogue: 0,0:00:50.44,0:00:51.40,Cap,,0,0,0,,AND THE BATTALION
+Dialogue: 0,0:00:51.40,0:00:52.20,Cap,,0,0,0,,SERGEANT MAJOR WALKS
+Dialogue: 0,0:00:52.20,0:00:52.84,Cap,,0,0,0,,UP TO ME.
+Dialogue: 0,0:00:52.84,0:00:53.64,Cap,,0,0,0,,HE SAID,
+Dialogue: 0,0:00:53.64,0:00:54.42,Cap,,0,0,0,,WHAT ARE YOU
+Dialogue: 0,0:00:54.42,0:00:54.84,Cap,,0,0,0,,READING?
+Dialogue: 0,0:00:54.84,0:00:55.82,Cap,,0,0,0,,AND I IMMEDIATELY
+Dialogue: 0,0:00:55.82,0:00:56.46,Cap,,0,0,0,,STOOD UP,
+Dialogue: 0,0:00:56.46,0:00:56.98,Cap,,0,0,0,,GOT A PARADE
+Dialogue: 0,0:00:56.98,0:00:57.40,Cap,,0,0,0,,REST,
+Dialogue: 0,0:00:57.40,0:00:57.88,Cap,,0,0,0,,AND HE TOOK
+Dialogue: 0,0:00:57.88,0:00:58.22,Cap,,0,0,0,,THE BOOK.
+Dialogue: 0,0:00:58.22,0:00:59.20,Cap,,0,0,0,,AND HE LOOKED
+Dialogue: 0,0:00:59.20,0:00:59.62,Cap,,0,0,0,,AT IT,
+Dialogue: 0,0:00:59.62,0:01:00.16,Cap,,0,0,0,,AND HE GAVE
+Dialogue: 0,0:01:00.16,0:01:00.58,Cap,,0,0,0,,ME A LOOK
+Dialogue: 0,0:01:00.58,0:01:01.18,Cap,,0,0,0,,THAT I DIDN'T
+Dialogue: 0,0:01:01.18,0:01:02.46,Cap,,0,0,0,,KNOW THAT BATTALION
+Dialogue: 0,0:01:02.46,0:01:03.22,Cap,,0,0,0,,SERGEANT MAJORS WERE
+Dialogue: 0,0:01:03.22,0:01:04.32,Cap,,0,0,0,,CAPABLE OF.
+Dialogue: 0,0:01:04.32,0:01:05.54,Cap,,0,0,0,,HE LOOKED HAPPY.
+Dialogue: 0,0:01:05.54,0:01:06.34,Cap,,0,0,0,,IT WASN'T LIKE
+Dialogue: 0,0:01:06.34,0:01:06.98,Cap,,0,0,0,,ANY OTHER LOOK
+Dialogue: 0,0:01:06.98,0:01:07.44,Cap,,0,0,0,,I HAD SEEN
+Dialogue: 0,0:01:07.44,0:01:07.96,Cap,,0,0,0,,FROM HIM.
+Dialogue: 0,0:01:07.96,0:01:08.42,Cap,,0,0,0,,HE WAS A
+Dialogue: 0,0:01:08.42,0:01:08.94,Cap,,0,0,0,,STERN,
+Dialogue: 0,0:01:08.94,0:01:10.36,Cap,,0,0,0,,COLD MAN WHO
+Dialogue: 0,0:01:10.36,0:01:11.16,Cap,,0,0,0,,HAD TO WRANGLE
+Dialogue: 0,0:01:11.16,0:01:12.36,Cap,,0,0,0,,THOUSANDS OF MARINES
+Dialogue: 0,0:01:12.36,0:01:13.44,Cap,,0,0,0,,AND KEEP THEM
+Dialogue: 0,0:01:13.44,0:01:14.08,Cap,,0,0,0,,ALL IN LINE.
+Dialogue: 0,0:01:14.08,0:01:14.68,Cap,,0,0,0,,HE WAS THE
+Dialogue: 0,0:01:14.68,0:01:15.18,Cap,,0,0,0,,HAMMER.
+Dialogue: 0,0:01:15.18,0:01:16.48,Cap,,0,0,0,,SO HE SAID,
+Dialogue: 0,0:01:16.48,0:01:17.24,Cap,,0,0,0,,HANDING ME THE
+Dialogue: 0,0:01:17.24,0:01:17.82,Cap,,0,0,0,,BOOK BACK,
+Dialogue: 0,0:01:17.82,0:01:19.08,Cap,,0,0,0,,SIT DOWN AND
+Dialogue: 0,0:01:19.08,0:01:19.96,Cap,,0,0,0,,READ THIS ENTIRE
+Dialogue: 0,0:01:19.96,0:01:20.60,Cap,,0,0,0,,BOOK.
+Dialogue: 0,0:01:20.60,0:01:21.88,Cap,,0,0,0,,AND I SAT
+Dialogue: 0,0:01:21.88,0:01:22.38,Cap,,0,0,0,,DOWN,
+Dialogue: 0,0:01:22.38,0:01:23.16,Cap,,0,0,0,,AND I READ
+Dialogue: 0,0:01:23.16,0:01:23.94,Cap,,0,0,0,,IT ALL THE
+Dialogue: 0,0:01:23.94,0:01:24.30,Cap,,0,0,0,,WAY TO THE
+Dialogue: 0,0:01:24.30,0:01:24.70,Cap,,0,0,0,,END.
+Dialogue: 0,0:01:24.70,0:01:25.28,Cap,,0,0,0,,AND IT WAS
+Dialogue: 0,0:01:25.28,0:01:25.80,Cap,,0,0,0,,THE MOST I'VE
+Dialogue: 0,0:01:25.80,0:01:26.40,Cap,,0,0,0,,EVER READ IN
+Dialogue: 0,0:01:26.40,0:01:27.04,Cap,,0,0,0,,A SINGLE SITTING,
+Dialogue: 0,0:01:27.04,0:01:27.84,Cap,,0,0,0,,AND I THINK
+Dialogue: 0,0:01:27.84,0:01:28.32,Cap,,0,0,0,,I WAS SITTING
+Dialogue: 0,0:01:28.32,0:01:29.16,Cap,,0,0,0,,THERE FOR 12
+Dialogue: 0,0:01:29.16,0:01:30.54,Cap,,0,0,0,,OR 13 HOURS.
+Dialogue: 0,0:01:30.54,0:01:31.06,Cap,,0,0,0,,WHEN I WAS
+Dialogue: 0,0:01:31.06,0:01:31.40,Cap,,0,0,0,,DONE,
+Dialogue: 0,0:01:31.40,0:01:31.96,Cap,,0,0,0,,I KNEW HOW
+Dialogue: 0,0:01:31.96,0:01:32.44,Cap,,0,0,0,,TO BUDGET,
+Dialogue: 0,0:01:32.44,0:01:32.94,Cap,,0,0,0,,I KNEW THE
+Dialogue: 0,0:01:32.94,0:01:33.68,Cap,,0,0,0,,BASICS OF PERSONAL
+Dialogue: 0,0:01:33.68,0:01:34.30,Cap,,0,0,0,,FINANCE,
+Dialogue: 0,0:01:34.30,0:01:34.92,Cap,,0,0,0,,AND I KNEW
+Dialogue: 0,0:01:34.92,0:01:35.90,Cap,,0,0,0,,TO AVOID BANKRUPTCY,
+Dialogue: 0,0:01:35.90,0:01:37.10,Cap,,0,0,0,,WHICH I DIDN'T
+Dialogue: 0,0:01:37.10,0:01:37.92,Cap,,0,0,0,,KNOW ANYTHING ABOUT.
+Dialogue: 0,0:01:37.92,0:01:38.68,Cap,,0,0,0,,BUT DAVE RAMSEY
+Dialogue: 0,0:01:38.68,0:01:39.26,Cap,,0,0,0,,KNEW ABOUT IT,
+Dialogue: 0,0:01:39.26,0:01:39.92,Cap,,0,0,0,,SO I'M GLAD
+Dialogue: 0,0:01:39.92,0:01:40.32,Cap,,0,0,0,,I READ THE
+Dialogue: 0,0:01:40.32,0:01:40.62,Cap,,0,0,0,,BOOK.
+Dialogue: 0,0:01:40.62,0:01:41.42,Cap,,0,0,0,,PICK ONE BOOK.
+Dialogue: 0,0:01:41.42,0:01:41.92,Cap,,0,0,0,,TAKE THE NUMBER
+Dialogue: 0,0:01:41.92,0:01:42.58,Cap,,0,0,0,,OF PAGES AND
+Dialogue: 0,0:01:42.58,0:01:43.18,Cap,,0,0,0,,DIVIDE BY THE
+Dialogue: 0,0:01:43.18,0:01:43.86,Cap,,0,0,0,,TIME PERIOD THAT
+Dialogue: 0,0:01:43.86,0:01:44.66,Cap,,0,0,0,,YOU'RE TARGETING FOR.
+Dialogue: 0,0:01:44.66,0:01:45.10,Cap,,0,0,0,,THEN YOU'RE GOING
+Dialogue: 0,0:01:45.10,0:01:45.36,Cap,,0,0,0,,TO HAVE YOUR
+Dialogue: 0,0:01:45.36,0:01:45.98,Cap,,0,0,0,,NUMBER OF PAGES
+Dialogue: 0,0:01:45.98,0:01:46.42,Cap,,0,0,0,,THAT YOU SHOULD
+Dialogue: 0,0:01:46.42,0:01:47.18,Cap,,0,0,0,,READ PER DAY.
+Dialogue: 0,0:01:47.18,0:01:47.92,Cap,,0,0,0,,SET A TIME.
+Dialogue: 0,0:01:47.92,0:01:48.74,Cap,,0,0,0,,USUALLY I LIKE
+Dialogue: 0,0:01:48.74,0:01:49.56,Cap,,0,0,0,,TO READ A
+Dialogue: 0,0:01:49.56,0:01:50.44,Cap,,0,0,0,,LITTLE BIT AFTER
+Dialogue: 0,0:01:50.44,0:01:50.94,Cap,,0,0,0,,A WORKOUT,
+Dialogue: 0,0:01:50.94,0:01:51.42,Cap,,0,0,0,,IF I HAVE
+Dialogue: 0,0:01:51.42,0:01:51.82,Cap,,0,0,0,,TIME,
+Dialogue: 0,0:01:51.82,0:01:52.44,Cap,,0,0,0,,AND RIGHT BEFORE
+Dialogue: 0,0:01:52.44,0:01:52.84,Cap,,0,0,0,,BED.
+Dialogue: 0,0:01:52.84,0:01:53.50,Cap,,0,0,0,,CREATE A DISCIPLINED
+Dialogue: 0,0:01:53.50,0:01:54.24,Cap,,0,0,0,,READING SCHEDULE,
+Dialogue: 0,0:01:54.24,0:01:55.46,Cap,,0,0,0,,AND GET STARTED.
+Dialogue: 0,0:01:55.46,0:01:56.36,Cap,,0,0,0,,SEE YOU TOMORROW.

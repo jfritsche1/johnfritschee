@@ -1,0 +1,87 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap, Arial, 78, &H00FFFFFF, &H000000FF, &H00000000, &H64000000, -1, 0, 0, 0, 100, 100, 0, 0, 1, 6, 3, 2, 80, 80, 500, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:00.74,Cap,,0,0,0,,TODAY WE'RE TALKING
+Dialogue: 0,0:00:00.74,0:00:01.94,Cap,,0,0,0,,ABOUT COMPOUND INTEREST.
+Dialogue: 0,0:00:01.94,0:00:02.58,Cap,,0,0,0,,NOW,
+Dialogue: 0,0:00:02.58,0:00:04.00,Cap,,0,0,0,,IF YOU'RE SAVING
+Dialogue: 0,0:00:04.00,0:00:05.44,Cap,,0,0,0,,DOLLARS INTO A
+Dialogue: 0,0:00:05.44,0:00:06.22,Cap,,0,0,0,,SAVINGS ACCOUNT,
+Dialogue: 0,0:00:06.22,0:00:07.68,Cap,,0,0,0,,THEN YOUR DOLLARS
+Dialogue: 0,0:00:07.68,0:00:08.84,Cap,,0,0,0,,ARE LOSING VALUE
+Dialogue: 0,0:00:08.84,0:00:10.20,Cap,,0,0,0,,BECAUSE OF INFLATION.
+Dialogue: 0,0:00:10.20,0:00:10.78,Cap,,0,0,0,,NOW,
+Dialogue: 0,0:00:10.78,0:00:11.86,Cap,,0,0,0,,GOLD IS A
+Dialogue: 0,0:00:11.86,0:00:13.04,Cap,,0,0,0,,HEDGE AGAINST INFLATION.
+Dialogue: 0,0:00:13.04,0:00:13.86,Cap,,0,0,0,,THAT MEANS IT'S
+Dialogue: 0,0:00:13.86,0:00:14.50,Cap,,0,0,0,,GOING TO MAINTAIN
+Dialogue: 0,0:00:14.50,0:00:15.28,Cap,,0,0,0,,ITS VALUE OVER
+Dialogue: 0,0:00:15.28,0:00:15.90,Cap,,0,0,0,,TIME.
+Dialogue: 0,0:00:15.90,0:00:16.98,Cap,,0,0,0,,IF YOU HAVE
+Dialogue: 0,0:00:16.98,0:00:17.78,Cap,,0,0,0,,BAD DEBT,
+Dialogue: 0,0:00:17.78,0:00:18.46,Cap,,0,0,0,,IT'S GOING TO
+Dialogue: 0,0:00:18.46,0:00:19.86,Cap,,0,0,0,,COMPOUND AGAINST YOU.
+Dialogue: 0,0:00:19.86,0:00:20.86,Cap,,0,0,0,,IT HAS THIS
+Dialogue: 0,0:00:20.86,0:00:21.94,Cap,,0,0,0,,RATE THAT YOU'RE
+Dialogue: 0,0:00:21.94,0:00:22.52,Cap,,0,0,0,,PAYING,
+Dialogue: 0,0:00:22.52,0:00:23.64,Cap,,0,0,0,,AND IT'S GOING
+Dialogue: 0,0:00:23.64,0:00:24.30,Cap,,0,0,0,,TO BECOME LARGER
+Dialogue: 0,0:00:24.30,0:00:25.28,Cap,,0,0,0,,AND BECOME WORSE.
+Dialogue: 0,0:00:25.28,0:00:26.08,Cap,,0,0,0,,NOW,
+Dialogue: 0,0:00:26.08,0:00:26.80,Cap,,0,0,0,,WHAT WE WANT
+Dialogue: 0,0:00:26.80,0:00:28.46,Cap,,0,0,0,,IS COMPOUNDING
+Dialogue: 0,0:00:28.46,0:00:30.06,Cap,,0,0,0,,INVESTMENTS THAT
+Dialogue: 0,0:00:30.06,0:00:31.06,Cap,,0,0,0,,WORK FOR US.
+Dialogue: 0,0:00:31.06,0:00:31.64,Cap,,0,0,0,,NOW,
+Dialogue: 0,0:00:31.64,0:00:32.14,Cap,,0,0,0,,WHEN WE PUT
+Dialogue: 0,0:00:32.14,0:00:33.54,Cap,,0,0,0,,THE INITIAL INVESTMENT
+Dialogue: 0,0:00:33.54,0:00:34.56,Cap,,0,0,0,,INTO THAT FUND,
+Dialogue: 0,0:00:34.56,0:00:35.00,Cap,,0,0,0,,IT'S GOING TO
+Dialogue: 0,0:00:35.00,0:00:35.74,Cap,,0,0,0,,RECEIVE A RATE
+Dialogue: 0,0:00:35.74,0:00:36.50,Cap,,0,0,0,,OF RETURN.
+Dialogue: 0,0:00:36.50,0:00:37.44,Cap,,0,0,0,,BUT THEN THE
+Dialogue: 0,0:00:37.44,0:00:38.72,Cap,,0,0,0,,NEXT TERM,
+Dialogue: 0,0:00:38.72,0:00:39.48,Cap,,0,0,0,,THE NEXT PERIOD
+Dialogue: 0,0:00:39.48,0:00:40.06,Cap,,0,0,0,,OF TIME,
+Dialogue: 0,0:00:40.06,0:00:40.90,Cap,,0,0,0,,IS GOING TO
+Dialogue: 0,0:00:40.90,0:00:42.10,Cap,,0,0,0,,GET ANOTHER RATE
+Dialogue: 0,0:00:42.10,0:00:43.28,Cap,,0,0,0,,OF RETURN ON
+Dialogue: 0,0:00:43.28,0:00:44.16,Cap,,0,0,0,,THAT NEW AMOUNT
+Dialogue: 0,0:00:44.16,0:00:45.06,Cap,,0,0,0,,THAT YOU RECEIVED
+Dialogue: 0,0:00:45.06,0:00:46.02,Cap,,0,0,0,,THE PREVIOUS ONE.
+Dialogue: 0,0:00:46.02,0:00:47.30,Cap,,0,0,0,,AND SO IT
+Dialogue: 0,0:00:47.30,0:00:48.68,Cap,,0,0,0,,CONTINUES OVER TIME
+Dialogue: 0,0:00:48.68,0:00:49.82,Cap,,0,0,0,,TO WHERE THE
+Dialogue: 0,0:00:49.82,0:00:50.64,Cap,,0,0,0,,MONEY THAT YOU'RE
+Dialogue: 0,0:00:50.64,0:00:51.86,Cap,,0,0,0,,MAKING FROM THAT
+Dialogue: 0,0:00:51.86,0:00:53.38,Cap,,0,0,0,,INVESTMENT IS CONTINUING
+Dialogue: 0,0:00:53.38,0:00:54.58,Cap,,0,0,0,,TO ADD TO
+Dialogue: 0,0:00:54.58,0:00:55.28,Cap,,0,0,0,,ITSELF.
+Dialogue: 0,0:00:55.28,0:00:56.20,Cap,,0,0,0,,IN A MULTIPLYING
+Dialogue: 0,0:00:56.20,0:00:56.74,Cap,,0,0,0,,WAY,
+Dialogue: 0,0:00:56.74,0:00:57.68,Cap,,0,0,0,,IT'S AN EXPONENTIAL
+Dialogue: 0,0:00:57.68,0:00:58.54,Cap,,0,0,0,,FUNCTION.
+Dialogue: 0,0:00:58.54,0:00:59.72,Cap,,0,0,0,,WHEN YOU REINVEST
+Dialogue: 0,0:00:59.72,0:01:00.38,Cap,,0,0,0,,DIVIDENDS,
+Dialogue: 0,0:01:00.38,0:01:01.16,Cap,,0,0,0,,IT MAKES IT
+Dialogue: 0,0:01:01.16,0:01:01.78,Cap,,0,0,0,,TO WHERE YOUR
+Dialogue: 0,0:01:01.78,0:01:03.30,Cap,,0,0,0,,MONEY IS WORKING
+Dialogue: 0,0:01:03.30,0:01:04.02,Cap,,0,0,0,,FOR YOU,
+Dialogue: 0,0:01:04.02,0:01:04.70,Cap,,0,0,0,,AND YOU'RE NOT
+Dialogue: 0,0:01:04.70,0:01:05.48,Cap,,0,0,0,,HAVING TO WORK
+Dialogue: 0,0:01:05.48,0:01:06.20,Cap,,0,0,0,,FOR IT.
+Dialogue: 0,0:01:06.20,0:01:06.78,Cap,,0,0,0,,SO GO LOOK
+Dialogue: 0,0:01:06.78,0:01:08.04,Cap,,0,0,0,,INTO COMPOUND INTEREST,
+Dialogue: 0,0:01:08.04,0:01:09.10,Cap,,0,0,0,,AND I'LL SEE
+Dialogue: 0,0:01:09.10,0:01:09.76,Cap,,0,0,0,,YOU LATER.

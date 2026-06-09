@@ -1,0 +1,118 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap, Arial, 78, &H00FFFFFF, &H000000FF, &H00000000, &H64000000, -1, 0, 0, 0, 100, 100, 0, 0, 1, 6, 3, 2, 80, 80, 500, 1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:00.00,0:00:01.00,Cap,,0,0,0,,DIVIDENDS ARE MONEY
+Dialogue: 0,0:00:01.00,0:00:01.86,Cap,,0,0,0,,YOU RECEIVE FOR
+Dialogue: 0,0:00:01.86,0:00:02.76,Cap,,0,0,0,,OWNING A STOCK.
+Dialogue: 0,0:00:02.76,0:00:03.66,Cap,,0,0,0,,THE COMPANY DECIDES
+Dialogue: 0,0:00:03.66,0:00:04.40,Cap,,0,0,0,,HOW MUCH THEY'RE
+Dialogue: 0,0:00:04.40,0:00:04.76,Cap,,0,0,0,,GOING TO PAY
+Dialogue: 0,0:00:04.76,0:00:05.34,Cap,,0,0,0,,FOR A DIVIDEND
+Dialogue: 0,0:00:05.34,0:00:06.30,Cap,,0,0,0,,AND THE FREQUENCY
+Dialogue: 0,0:00:06.30,0:00:06.94,Cap,,0,0,0,,IN WHICH THEY'RE
+Dialogue: 0,0:00:06.94,0:00:07.24,Cap,,0,0,0,,GOING TO PAY
+Dialogue: 0,0:00:07.24,0:00:07.44,Cap,,0,0,0,,IT.
+Dialogue: 0,0:00:07.44,0:00:08.24,Cap,,0,0,0,,NOT ALL STOCKS
+Dialogue: 0,0:00:08.24,0:00:09.26,Cap,,0,0,0,,HAVE DIVIDENDS,
+Dialogue: 0,0:00:09.26,0:00:10.16,Cap,,0,0,0,,BUT WE CAN
+Dialogue: 0,0:00:10.16,0:00:11.10,Cap,,0,0,0,,PRETTY EASILY FIND
+Dialogue: 0,0:00:11.10,0:00:11.58,Cap,,0,0,0,,OUT WITH A
+Dialogue: 0,0:00:11.58,0:00:12.42,Cap,,0,0,0,,GOOGLE SEARCH IF
+Dialogue: 0,0:00:12.42,0:00:13.04,Cap,,0,0,0,,THEY DO.
+Dialogue: 0,0:00:13.04,0:00:13.46,Cap,,0,0,0,,IF WE GO
+Dialogue: 0,0:00:13.46,0:00:14.70,Cap,,0,0,0,,TO GOOGLE AND
+Dialogue: 0,0:00:14.70,0:00:16.18,Cap,,0,0,0,,LOOK FOR COCA
+Dialogue: 0,0:00:16.18,0:00:17.04,Cap,,0,0,0,,-COLA DIVIDEND,
+Dialogue: 0,0:00:17.04,0:00:17.36,Cap,,0,0,0,,WE'RE GOING TO
+Dialogue: 0,0:00:17.36,0:00:18.24,Cap,,0,0,0,,SEE THE AMOUNT
+Dialogue: 0,0:00:18.24,0:00:19.64,Cap,,0,0,0,,PAID ANNUALLY,
+Dialogue: 0,0:00:19.64,0:00:21.60,Cap,,0,0,0,,2.66%.
+Dialogue: 0,0:00:21.60,0:00:22.58,Cap,,0,0,0,,THAT MEANS THAT
+Dialogue: 0,0:00:22.58,0:00:23.40,Cap,,0,0,0,,THE QUARTERLY DIVIDEND
+Dialogue: 0,0:00:23.40,0:00:25.02,Cap,,0,0,0,,IS 53
+Dialogue: 0,0:00:25.02,0:00:25.80,Cap,,0,0,0,,CENTS.
+Dialogue: 0,0:00:25.80,0:00:26.30,Cap,,0,0,0,,BUT THERE'S A
+Dialogue: 0,0:00:26.30,0:00:26.80,Cap,,0,0,0,,COUPLE OF THINGS
+Dialogue: 0,0:00:26.80,0:00:27.26,Cap,,0,0,0,,WE WANT TO
+Dialogue: 0,0:00:27.26,0:00:27.92,Cap,,0,0,0,,KNOW WITH A
+Dialogue: 0,0:00:27.92,0:00:28.66,Cap,,0,0,0,,STOCK WHEN WE'RE
+Dialogue: 0,0:00:28.66,0:00:30.06,Cap,,0,0,0,,CONSIDERING THE DIVIDEND.
+Dialogue: 0,0:00:30.06,0:00:30.68,Cap,,0,0,0,,IF WE GO
+Dialogue: 0,0:00:30.68,0:00:31.68,Cap,,0,0,0,,TO DIVIDEND.COM,
+Dialogue: 0,0:00:31.68,0:00:32.32,Cap,,0,0,0,,WE CAN SEARCH
+Dialogue: 0,0:00:32.32,0:00:32.92,Cap,,0,0,0,,FOR,
+Dialogue: 0,0:00:32.92,0:00:34.88,Cap,,0,0,0,,LET'S GO KO,
+Dialogue: 0,0:00:34.88,0:00:36.04,Cap,,0,0,0,,THAT'S THE TICKER
+Dialogue: 0,0:00:36.04,0:00:37.00,Cap,,0,0,0,,FOR COCA-COLA.
+Dialogue: 0,0:00:37.00,0:00:37.64,Cap,,0,0,0,,SO AS WE
+Dialogue: 0,0:00:37.64,0:00:38.26,Cap,,0,0,0,,BRING UP THE
+Dialogue: 0,0:00:38.26,0:00:38.68,Cap,,0,0,0,,STOCK,
+Dialogue: 0,0:00:38.68,0:00:39.00,Cap,,0,0,0,,WE WANT TO
+Dialogue: 0,0:00:39.00,0:00:39.42,Cap,,0,0,0,,LOOK AT THE
+Dialogue: 0,0:00:39.42,0:00:40.70,Cap,,0,0,0,,FREQUENCY IN WHICH
+Dialogue: 0,0:00:40.70,0:00:41.46,Cap,,0,0,0,,THEY'RE PAYING THE
+Dialogue: 0,0:00:41.46,0:00:42.10,Cap,,0,0,0,,DIVIDEND AND HOW
+Dialogue: 0,0:00:42.10,0:00:42.88,Cap,,0,0,0,,MUCH.
+Dialogue: 0,0:00:42.88,0:00:43.70,Cap,,0,0,0,,SO IF WE
+Dialogue: 0,0:00:43.70,0:00:44.02,Cap,,0,0,0,,LOOK AT THE
+Dialogue: 0,0:00:44.02,0:00:44.50,Cap,,0,0,0,,FREQUENCY,
+Dialogue: 0,0:00:44.50,0:00:44.90,Cap,,0,0,0,,WE CAN SEE
+Dialogue: 0,0:00:44.90,0:00:45.52,Cap,,0,0,0,,IT'S QUARTERLY,
+Dialogue: 0,0:00:45.52,0:00:47.06,Cap,,0,0,0,,AND THEN WE
+Dialogue: 0,0:00:47.06,0:00:47.96,Cap,,0,0,0,,CAN SEE THAT
+Dialogue: 0,0:00:47.96,0:00:50.34,Cap,,0,0,0,,AN ANNUALIZED DIVIDEND
+Dialogue: 0,0:00:50.34,0:00:51.96,Cap,,0,0,0,,YIELD IS $2
+Dialogue: 0,0:00:51.96,0:00:53.88,Cap,,0,0,0,,.12.
+Dialogue: 0,0:00:53.88,0:00:54.84,Cap,,0,0,0,,AND IF WE
+Dialogue: 0,0:00:54.84,0:00:55.62,Cap,,0,0,0,,GO DOWN,
+Dialogue: 0,0:00:55.62,0:00:56.12,Cap,,0,0,0,,WE CAN SEE
+Dialogue: 0,0:00:56.12,0:00:56.84,Cap,,0,0,0,,THE DATES THAT
+Dialogue: 0,0:00:56.84,0:00:57.46,Cap,,0,0,0,,ARE IMPORTANT.
+Dialogue: 0,0:00:57.46,0:00:58.34,Cap,,0,0,0,,THE NEXT EXPECTED
+Dialogue: 0,0:00:58.34,0:00:59.10,Cap,,0,0,0,,PAY DATE IS
+Dialogue: 0,0:00:59.10,0:00:59.90,Cap,,0,0,0,,JULY 1ST,
+Dialogue: 0,0:00:59.90,0:01:00.78,Cap,,0,0,0,,2026.
+Dialogue: 0,0:01:00.78,0:01:01.46,Cap,,0,0,0,,IF YOU PURCHASE
+Dialogue: 0,0:01:01.46,0:01:02.28,Cap,,0,0,0,,YOUR SHARES BEFORE
+Dialogue: 0,0:01:02.28,0:01:03.42,Cap,,0,0,0,,JUNE 12TH,
+Dialogue: 0,0:01:03.42,0:01:03.82,Cap,,0,0,0,,THEN YOU'RE GOING
+Dialogue: 0,0:01:03.82,0:01:04.54,Cap,,0,0,0,,TO RECEIVE THE
+Dialogue: 0,0:01:04.54,0:01:05.74,Cap,,0,0,0,,DIVIDEND PAYOUT.
+Dialogue: 0,0:01:05.74,0:01:06.78,Cap,,0,0,0,,REINVESTING DIVIDENDS IS
+Dialogue: 0,0:01:06.78,0:01:07.44,Cap,,0,0,0,,A GREAT WAY
+Dialogue: 0,0:01:07.44,0:01:08.38,Cap,,0,0,0,,TO COMPOUND YOUR
+Dialogue: 0,0:01:08.38,0:01:08.96,Cap,,0,0,0,,RETURNS.
+Dialogue: 0,0:01:08.96,0:01:09.80,Cap,,0,0,0,,IT MAKES IT
+Dialogue: 0,0:01:09.80,0:01:10.06,Cap,,0,0,0,,TO WHERE YOU
+Dialogue: 0,0:01:10.06,0:01:11.04,Cap,,0,0,0,,GO FROM A
+Dialogue: 0,0:01:11.04,0:01:13.02,Cap,,0,0,0,,LINEAR INCREASE BASED
+Dialogue: 0,0:01:13.02,0:01:13.86,Cap,,0,0,0,,ON PRICE ACTION
+Dialogue: 0,0:01:13.86,0:01:15.24,Cap,,0,0,0,,TO A COMPOUNDING
+Dialogue: 0,0:01:15.24,0:01:16.36,Cap,,0,0,0,,RETURN THAT'S GOING
+Dialogue: 0,0:01:16.36,0:01:16.92,Cap,,0,0,0,,TO BE CONTINUALLY
+Dialogue: 0,0:01:16.92,0:01:17.86,Cap,,0,0,0,,WORKING FOR YOU
+Dialogue: 0,0:01:17.86,0:01:18.86,Cap,,0,0,0,,AND MAKING YOU
+Dialogue: 0,0:01:18.86,0:01:19.26,Cap,,0,0,0,,MONEY.
+Dialogue: 0,0:01:19.26,0:01:19.82,Cap,,0,0,0,,THIS IS NOT
+Dialogue: 0,0:01:19.82,0:01:20.66,Cap,,0,0,0,,FINANCIAL ADVICE,
+Dialogue: 0,0:01:20.66,0:01:21.20,Cap,,0,0,0,,THIS IS FINANCIAL
+Dialogue: 0,0:01:21.20,0:01:22.16,Cap,,0,0,0,,EDUCATION.
+Dialogue: 0,0:01:22.16,0:01:23.22,Cap,,0,0,0,,SO GO LOOK
+Dialogue: 0,0:01:23.22,0:01:23.84,Cap,,0,0,0,,AND FIND SOME
+Dialogue: 0,0:01:23.84,0:01:24.56,Cap,,0,0,0,,STOCKS THAT YOU'RE
+Dialogue: 0,0:01:24.56,0:01:25.40,Cap,,0,0,0,,INTERESTED IN,
+Dialogue: 0,0:01:25.40,0:01:26.26,Cap,,0,0,0,,MAKE SOME GOOD
+Dialogue: 0,0:01:26.26,0:01:26.64,Cap,,0,0,0,,DECISIONS,
+Dialogue: 0,0:01:26.64,0:01:27.28,Cap,,0,0,0,,AND I'LL SEE
+Dialogue: 0,0:01:27.28,0:01:27.86,Cap,,0,0,0,,YOU TOMORROW.

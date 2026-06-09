@@ -1,0 +1,2989 @@
+{
+  "device": "cuda/float16",
+  "duration": 116.672,
+  "language": "en",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.34,
+      "text": "A disciplined reading schedule can place you in a great position in your life.",
+      "words": [
+        {
+          "w": " A",
+          "start": 0.0,
+          "end": 0.14,
+          "prob": 0.938
+        },
+        {
+          "w": " disciplined",
+          "start": 0.14,
+          "end": 0.42,
+          "prob": 0.996
+        },
+        {
+          "w": " reading",
+          "start": 0.42,
+          "end": 0.72,
+          "prob": 1.0
+        },
+        {
+          "w": " schedule",
+          "start": 0.72,
+          "end": 1.08,
+          "prob": 1.0
+        },
+        {
+          "w": " can",
+          "start": 1.08,
+          "end": 1.7,
+          "prob": 0.999
+        },
+        {
+          "w": " place",
+          "start": 1.7,
+          "end": 1.98,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 1.98,
+          "end": 2.12,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 2.12,
+          "end": 2.24,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 2.24,
+          "end": 2.3,
+          "prob": 0.999
+        },
+        {
+          "w": " great",
+          "start": 2.3,
+          "end": 2.48,
+          "prob": 1.0
+        },
+        {
+          "w": " position",
+          "start": 2.48,
+          "end": 2.82,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 2.82,
+          "end": 3.02,
+          "prob": 1.0
+        },
+        {
+          "w": " your",
+          "start": 3.02,
+          "end": 3.1,
+          "prob": 1.0
+        },
+        {
+          "w": " life.",
+          "start": 3.1,
+          "end": 3.34,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.5,
+      "end": 7.74,
+      "text": "Books are really just a way of passing on wisdom that people have learned the hard way,",
+      "words": [
+        {
+          "w": " Books",
+          "start": 3.5,
+          "end": 3.82,
+          "prob": 0.999
+        },
+        {
+          "w": " are",
+          "start": 3.82,
+          "end": 4.02,
+          "prob": 1.0
+        },
+        {
+          "w": " really",
+          "start": 4.02,
+          "end": 4.26,
+          "prob": 0.999
+        },
+        {
+          "w": " just",
+          "start": 4.26,
+          "end": 4.6,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 4.6,
+          "end": 4.88,
+          "prob": 1.0
+        },
+        {
+          "w": " way",
+          "start": 4.88,
+          "end": 5.16,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 5.16,
+          "end": 5.38,
+          "prob": 1.0
+        },
+        {
+          "w": " passing",
+          "start": 5.38,
+          "end": 5.78,
+          "prob": 1.0
+        },
+        {
+          "w": " on",
+          "start": 5.78,
+          "end": 6.0,
+          "prob": 1.0
+        },
+        {
+          "w": " wisdom",
+          "start": 6.0,
+          "end": 6.3,
+          "prob": 0.999
+        },
+        {
+          "w": " that",
+          "start": 6.3,
+          "end": 6.62,
+          "prob": 1.0
+        },
+        {
+          "w": " people",
+          "start": 6.62,
+          "end": 6.84,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 6.84,
+          "end": 7.0,
+          "prob": 0.999
+        },
+        {
+          "w": " learned",
+          "start": 7.0,
+          "end": 7.2,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 7.2,
+          "end": 7.32,
+          "prob": 1.0
+        },
+        {
+          "w": " hard",
+          "start": 7.32,
+          "end": 7.5,
+          "prob": 1.0
+        },
+        {
+          "w": " way,",
+          "start": 7.5,
+          "end": 7.74,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7.86,
+      "end": 10.02,
+      "text": "and when you read, you don't have to learn the hard way.",
+      "words": [
+        {
+          "w": " and",
+          "start": 7.86,
+          "end": 8.1,
+          "prob": 1.0
+        },
+        {
+          "w": " when",
+          "start": 8.1,
+          "end": 8.24,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 8.24,
+          "end": 8.38,
+          "prob": 1.0
+        },
+        {
+          "w": " read,",
+          "start": 8.38,
+          "end": 8.66,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 8.78,
+          "end": 9.02,
+          "prob": 1.0
+        },
+        {
+          "w": " don't",
+          "start": 9.02,
+          "end": 9.18,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 9.18,
+          "end": 9.3,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 9.3,
+          "end": 9.42,
+          "prob": 1.0
+        },
+        {
+          "w": " learn",
+          "start": 9.42,
+          "end": 9.6,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 9.6,
+          "end": 9.7,
+          "prob": 1.0
+        },
+        {
+          "w": " hard",
+          "start": 9.7,
+          "end": 9.86,
+          "prob": 1.0
+        },
+        {
+          "w": " way.",
+          "start": 9.86,
+          "end": 10.02,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.14,
+      "end": 11.82,
+      "text": "Take, for example, Total Money Makeover.",
+      "words": [
+        {
+          "w": " Take,",
+          "start": 10.14,
+          "end": 10.38,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 10.46,
+          "end": 10.58,
+          "prob": 1.0
+        },
+        {
+          "w": " example,",
+          "start": 10.58,
+          "end": 10.9,
+          "prob": 1.0
+        },
+        {
+          "w": " Total",
+          "start": 10.96,
+          "end": 11.18,
+          "prob": 0.999
+        },
+        {
+          "w": " Money",
+          "start": 11.18,
+          "end": 11.4,
+          "prob": 1.0
+        },
+        {
+          "w": " Makeover.",
+          "start": 11.4,
+          "end": 11.82,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 12.0,
+      "end": 14.12,
+      "text": "I read that book in 2010.",
+      "words": [
+        {
+          "w": " I",
+          "start": 12.0,
+          "end": 12.28,
+          "prob": 1.0
+        },
+        {
+          "w": " read",
+          "start": 12.28,
+          "end": 12.5,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 12.5,
+          "end": 12.64,
+          "prob": 1.0
+        },
+        {
+          "w": " book",
+          "start": 12.64,
+          "end": 12.94,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 12.94,
+          "end": 13.44,
+          "prob": 1.0
+        },
+        {
+          "w": " 2010.",
+          "start": 13.44,
+          "end": 14.12,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 14.48,
+      "end": 16.48,
+      "text": "I hadn't even really got started on finance.",
+      "words": [
+        {
+          "w": " I",
+          "start": 14.48,
+          "end": 14.86,
+          "prob": 1.0
+        },
+        {
+          "w": " hadn't",
+          "start": 14.86,
+          "end": 15.06,
+          "prob": 1.0
+        },
+        {
+          "w": " even",
+          "start": 15.06,
+          "end": 15.2,
+          "prob": 1.0
+        },
+        {
+          "w": " really",
+          "start": 15.2,
+          "end": 15.4,
+          "prob": 1.0
+        },
+        {
+          "w": " got",
+          "start": 15.4,
+          "end": 15.6,
+          "prob": 1.0
+        },
+        {
+          "w": " started",
+          "start": 15.6,
+          "end": 15.96,
+          "prob": 1.0
+        },
+        {
+          "w": " on",
+          "start": 15.96,
+          "end": 16.12,
+          "prob": 1.0
+        },
+        {
+          "w": " finance.",
+          "start": 16.12,
+          "end": 16.48,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 16.78,
+      "end": 20.28,
+      "text": "I was in the Marines in 29 Palms on a field exercise",
+      "words": [
+        {
+          "w": " I",
+          "start": 16.78,
+          "end": 17.22,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 17.22,
+          "end": 17.34,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 17.34,
+          "end": 17.46,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 17.46,
+          "end": 17.56,
+          "prob": 1.0
+        },
+        {
+          "w": " Marines",
+          "start": 17.56,
+          "end": 17.84,
+          "prob": 0.925
+        },
+        {
+          "w": " in",
+          "start": 17.84,
+          "end": 18.44,
+          "prob": 0.622
+        },
+        {
+          "w": " 29",
+          "start": 18.44,
+          "end": 18.78,
+          "prob": 0.989
+        },
+        {
+          "w": " Palms",
+          "start": 18.78,
+          "end": 19.3,
+          "prob": 0.902
+        },
+        {
+          "w": " on",
+          "start": 19.3,
+          "end": 19.68,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 19.68,
+          "end": 19.72,
+          "prob": 0.999
+        },
+        {
+          "w": " field",
+          "start": 19.72,
+          "end": 19.92,
+          "prob": 1.0
+        },
+        {
+          "w": " exercise",
+          "start": 19.92,
+          "end": 20.28,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 20.28,
+      "end": 23.06,
+      "text": "when I had decided I was going to read this book.",
+      "words": [
+        {
+          "w": " when",
+          "start": 20.28,
+          "end": 21.06,
+          "prob": 0.998
+        },
+        {
+          "w": " I",
+          "start": 21.06,
+          "end": 21.6,
+          "prob": 1.0
+        },
+        {
+          "w": " had",
+          "start": 21.6,
+          "end": 21.72,
+          "prob": 0.453
+        },
+        {
+          "w": " decided",
+          "start": 21.72,
+          "end": 22.04,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 22.04,
+          "end": 22.26,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 22.26,
+          "end": 22.34,
+          "prob": 1.0
+        },
+        {
+          "w": " going",
+          "start": 22.34,
+          "end": 22.4,
+          "prob": 0.982
+        },
+        {
+          "w": " to",
+          "start": 22.4,
+          "end": 22.5,
+          "prob": 1.0
+        },
+        {
+          "w": " read",
+          "start": 22.5,
+          "end": 22.68,
+          "prob": 1.0
+        },
+        {
+          "w": " this",
+          "start": 22.68,
+          "end": 22.82,
+          "prob": 1.0
+        },
+        {
+          "w": " book.",
+          "start": 22.82,
+          "end": 23.06,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 23.22,
+      "end": 24.66,
+      "text": "My wife was an avid reader.",
+      "words": [
+        {
+          "w": " My",
+          "start": 23.22,
+          "end": 23.54,
+          "prob": 1.0
+        },
+        {
+          "w": " wife",
+          "start": 23.54,
+          "end": 23.82,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 23.82,
+          "end": 23.98,
+          "prob": 1.0
+        },
+        {
+          "w": " an",
+          "start": 23.98,
+          "end": 24.1,
+          "prob": 1.0
+        },
+        {
+          "w": " avid",
+          "start": 24.1,
+          "end": 24.42,
+          "prob": 1.0
+        },
+        {
+          "w": " reader.",
+          "start": 24.42,
+          "end": 24.66,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 24.82,
+      "end": 25.6,
+      "text": "I wasn't.",
+      "words": [
+        {
+          "w": " I",
+          "start": 24.82,
+          "end": 25.18,
+          "prob": 1.0
+        },
+        {
+          "w": " wasn't.",
+          "start": 25.18,
+          "end": 25.6,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 25.6,
+      "end": 28.22,
+      "text": "I didn't even read the books that I was supposed to in high school.",
+      "words": [
+        {
+          "w": " I",
+          "start": 25.6,
+          "end": 25.94,
+          "prob": 1.0
+        },
+        {
+          "w": " didn't",
+          "start": 25.94,
+          "end": 26.16,
+          "prob": 1.0
+        },
+        {
+          "w": " even",
+          "start": 26.16,
+          "end": 26.3,
+          "prob": 0.999
+        },
+        {
+          "w": " read",
+          "start": 26.3,
+          "end": 26.64,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 26.64,
+          "end": 26.86,
+          "prob": 1.0
+        },
+        {
+          "w": " books",
+          "start": 26.86,
+          "end": 27.04,
+          "prob": 0.999
+        },
+        {
+          "w": " that",
+          "start": 27.04,
+          "end": 27.14,
+          "prob": 0.966
+        },
+        {
+          "w": " I",
+          "start": 27.14,
+          "end": 27.22,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 27.22,
+          "end": 27.3,
+          "prob": 1.0
+        },
+        {
+          "w": " supposed",
+          "start": 27.3,
+          "end": 27.54,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 27.54,
+          "end": 27.74,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 27.74,
+          "end": 27.84,
+          "prob": 0.99
+        },
+        {
+          "w": " high",
+          "start": 27.84,
+          "end": 27.96,
+          "prob": 1.0
+        },
+        {
+          "w": " school.",
+          "start": 27.96,
+          "end": 28.22,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 28.22,
+      "end": 32.38,
+      "text": "She told me, hey, you should find books on subjects you're interested in.",
+      "words": [
+        {
+          "w": " She",
+          "start": 28.22,
+          "end": 28.56,
+          "prob": 0.749
+        },
+        {
+          "w": " told",
+          "start": 28.56,
+          "end": 29.0,
+          "prob": 0.997
+        },
+        {
+          "w": " me,",
+          "start": 29.0,
+          "end": 29.3,
+          "prob": 1.0
+        },
+        {
+          "w": " hey,",
+          "start": 29.32,
+          "end": 29.8,
+          "prob": 0.723
+        },
+        {
+          "w": " you",
+          "start": 29.9,
+          "end": 30.3,
+          "prob": 0.999
+        },
+        {
+          "w": " should",
+          "start": 30.3,
+          "end": 30.46,
+          "prob": 1.0
+        },
+        {
+          "w": " find",
+          "start": 30.46,
+          "end": 30.66,
+          "prob": 1.0
+        },
+        {
+          "w": " books",
+          "start": 30.66,
+          "end": 30.9,
+          "prob": 1.0
+        },
+        {
+          "w": " on",
+          "start": 30.9,
+          "end": 31.04,
+          "prob": 1.0
+        },
+        {
+          "w": " subjects",
+          "start": 31.04,
+          "end": 31.52,
+          "prob": 0.999
+        },
+        {
+          "w": " you're",
+          "start": 31.52,
+          "end": 31.78,
+          "prob": 0.998
+        },
+        {
+          "w": " interested",
+          "start": 31.78,
+          "end": 32.06,
+          "prob": 1.0
+        },
+        {
+          "w": " in.",
+          "start": 32.06,
+          "end": 32.38,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 32.48,
+      "end": 38.14,
+      "text": "And I knew, although I wasn't going to like the pain of having to give up spending however I wanted to,",
+      "words": [
+        {
+          "w": " And",
+          "start": 32.48,
+          "end": 32.74,
+          "prob": 0.983
+        },
+        {
+          "w": " I",
+          "start": 32.74,
+          "end": 32.8,
+          "prob": 0.999
+        },
+        {
+          "w": " knew,",
+          "start": 32.8,
+          "end": 33.06,
+          "prob": 1.0
+        },
+        {
+          "w": " although",
+          "start": 33.1,
+          "end": 33.7,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 33.7,
+          "end": 33.98,
+          "prob": 1.0
+        },
+        {
+          "w": " wasn't",
+          "start": 33.98,
+          "end": 34.3,
+          "prob": 1.0
+        },
+        {
+          "w": " going",
+          "start": 34.3,
+          "end": 34.38,
+          "prob": 0.903
+        },
+        {
+          "w": " to",
+          "start": 34.38,
+          "end": 34.48,
+          "prob": 1.0
+        },
+        {
+          "w": " like",
+          "start": 34.48,
+          "end": 34.74,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 34.74,
+          "end": 35.18,
+          "prob": 1.0
+        },
+        {
+          "w": " pain",
+          "start": 35.18,
+          "end": 35.86,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 35.86,
+          "end": 36.14,
+          "prob": 1.0
+        },
+        {
+          "w": " having",
+          "start": 36.14,
+          "end": 36.32,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 36.32,
+          "end": 36.5,
+          "prob": 1.0
+        },
+        {
+          "w": " give",
+          "start": 36.5,
+          "end": 36.66,
+          "prob": 1.0
+        },
+        {
+          "w": " up",
+          "start": 36.66,
+          "end": 36.84,
+          "prob": 1.0
+        },
+        {
+          "w": " spending",
+          "start": 36.84,
+          "end": 37.1,
+          "prob": 0.998
+        },
+        {
+          "w": " however",
+          "start": 37.1,
+          "end": 37.48,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 37.48,
+          "end": 37.72,
+          "prob": 1.0
+        },
+        {
+          "w": " wanted",
+          "start": 37.72,
+          "end": 37.94,
+          "prob": 1.0
+        },
+        {
+          "w": " to,",
+          "start": 37.94,
+          "end": 38.14,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 38.26,
+      "end": 41.26,
+      "text": "I would like the outcome that came when I was disciplined with my money.",
+      "words": [
+        {
+          "w": " I",
+          "start": 38.26,
+          "end": 38.74,
+          "prob": 1.0
+        },
+        {
+          "w": " would",
+          "start": 38.74,
+          "end": 38.88,
+          "prob": 1.0
+        },
+        {
+          "w": " like",
+          "start": 38.88,
+          "end": 39.06,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 39.06,
+          "end": 39.18,
+          "prob": 1.0
+        },
+        {
+          "w": " outcome",
+          "start": 39.18,
+          "end": 39.44,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 39.44,
+          "end": 39.62,
+          "prob": 1.0
+        },
+        {
+          "w": " came",
+          "start": 39.62,
+          "end": 39.88,
+          "prob": 1.0
+        },
+        {
+          "w": " when",
+          "start": 39.88,
+          "end": 40.1,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 40.1,
+          "end": 40.18,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 40.18,
+          "end": 40.32,
+          "prob": 1.0
+        },
+        {
+          "w": " disciplined",
+          "start": 40.32,
+          "end": 40.58,
+          "prob": 0.984
+        },
+        {
+          "w": " with",
+          "start": 40.58,
+          "end": 40.84,
+          "prob": 1.0
+        },
+        {
+          "w": " my",
+          "start": 40.84,
+          "end": 41.04,
+          "prob": 1.0
+        },
+        {
+          "w": " money.",
+          "start": 41.04,
+          "end": 41.26,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 41.36,
+      "end": 43.16,
+      "text": "I found this book, Total Money Makeover.",
+      "words": [
+        {
+          "w": " I",
+          "start": 41.36,
+          "end": 41.6,
+          "prob": 0.999
+        },
+        {
+          "w": " found",
+          "start": 41.6,
+          "end": 41.82,
+          "prob": 1.0
+        },
+        {
+          "w": " this",
+          "start": 41.82,
+          "end": 41.94,
+          "prob": 1.0
+        },
+        {
+          "w": " book,",
+          "start": 41.94,
+          "end": 42.22,
+          "prob": 1.0
+        },
+        {
+          "w": " Total",
+          "start": 42.3,
+          "end": 42.54,
+          "prob": 0.996
+        },
+        {
+          "w": " Money",
+          "start": 42.54,
+          "end": 42.7,
+          "prob": 0.996
+        },
+        {
+          "w": " Makeover.",
+          "start": 42.7,
+          "end": 43.16,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 43.32,
+      "end": 46.08,
+      "text": "I was in 29 Palms, 2nd Battalion, 11th Marines.",
+      "words": [
+        {
+          "w": " I",
+          "start": 43.32,
+          "end": 43.62,
+          "prob": 0.999
+        },
+        {
+          "w": " was",
+          "start": 43.62,
+          "end": 43.76,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 43.76,
+          "end": 43.88,
+          "prob": 1.0
+        },
+        {
+          "w": " 29",
+          "start": 43.88,
+          "end": 44.12,
+          "prob": 0.994
+        },
+        {
+          "w": " Palms,",
+          "start": 44.12,
+          "end": 44.64,
+          "prob": 0.996
+        },
+        {
+          "w": " 2nd",
+          "start": 44.72,
+          "end": 45.2,
+          "prob": 0.993
+        },
+        {
+          "w": " Battalion,",
+          "start": 45.2,
+          "end": 45.56,
+          "prob": 0.998
+        },
+        {
+          "w": " 11th",
+          "start": 45.58,
+          "end": 45.86,
+          "prob": 1.0
+        },
+        {
+          "w": " Marines.",
+          "start": 45.86,
+          "end": 46.08,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 46.34,
+      "end": 50.28,
+      "text": "When I'm sitting there, just cracked it open, maybe I'm on page 6,",
+      "words": [
+        {
+          "w": " When",
+          "start": 46.34,
+          "end": 46.64,
+          "prob": 1.0
+        },
+        {
+          "w": " I'm",
+          "start": 46.64,
+          "end": 46.76,
+          "prob": 1.0
+        },
+        {
+          "w": " sitting",
+          "start": 46.76,
+          "end": 46.94,
+          "prob": 1.0
+        },
+        {
+          "w": " there,",
+          "start": 46.94,
+          "end": 47.2,
+          "prob": 1.0
+        },
+        {
+          "w": " just",
+          "start": 47.34,
+          "end": 47.8,
+          "prob": 1.0
+        },
+        {
+          "w": " cracked",
+          "start": 47.8,
+          "end": 48.32,
+          "prob": 0.999
+        },
+        {
+          "w": " it",
+          "start": 48.32,
+          "end": 48.52,
+          "prob": 1.0
+        },
+        {
+          "w": " open,",
+          "start": 48.52,
+          "end": 48.76,
+          "prob": 1.0
+        },
+        {
+          "w": " maybe",
+          "start": 48.88,
+          "end": 49.28,
+          "prob": 1.0
+        },
+        {
+          "w": " I'm",
+          "start": 49.28,
+          "end": 49.52,
+          "prob": 1.0
+        },
+        {
+          "w": " on",
+          "start": 49.52,
+          "end": 49.6,
+          "prob": 1.0
+        },
+        {
+          "w": " page",
+          "start": 49.6,
+          "end": 49.84,
+          "prob": 1.0
+        },
+        {
+          "w": " 6,",
+          "start": 49.84,
+          "end": 50.28,
+          "prob": 0.758
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 50.44,
+      "end": 52.66,
+      "text": "and the battalion sergeant major walks up to me.",
+      "words": [
+        {
+          "w": " and",
+          "start": 50.44,
+          "end": 50.94,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 50.94,
+          "end": 51.04,
+          "prob": 1.0
+        },
+        {
+          "w": " battalion",
+          "start": 51.04,
+          "end": 51.4,
+          "prob": 0.871
+        },
+        {
+          "w": " sergeant",
+          "start": 51.4,
+          "end": 51.78,
+          "prob": 0.996
+        },
+        {
+          "w": " major",
+          "start": 51.78,
+          "end": 51.92,
+          "prob": 0.989
+        },
+        {
+          "w": " walks",
+          "start": 51.92,
+          "end": 52.2,
+          "prob": 1.0
+        },
+        {
+          "w": " up",
+          "start": 52.2,
+          "end": 52.36,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 52.36,
+          "end": 52.52,
+          "prob": 1.0
+        },
+        {
+          "w": " me.",
+          "start": 52.52,
+          "end": 52.66,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 52.84,
+      "end": 54.68,
+      "text": "He said, what are you reading?",
+      "words": [
+        {
+          "w": " He",
+          "start": 52.84,
+          "end": 53.16,
+          "prob": 1.0
+        },
+        {
+          "w": " said,",
+          "start": 53.16,
+          "end": 53.42,
+          "prob": 1.0
+        },
+        {
+          "w": " what",
+          "start": 53.64,
+          "end": 54.26,
+          "prob": 0.994
+        },
+        {
+          "w": " are",
+          "start": 54.26,
+          "end": 54.4,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 54.4,
+          "end": 54.42,
+          "prob": 1.0
+        },
+        {
+          "w": " reading?",
+          "start": 54.42,
+          "end": 54.68,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 54.84,
+      "end": 57.26,
+      "text": "And I immediately stood up, got a parade rest,",
+      "words": [
+        {
+          "w": " And",
+          "start": 54.84,
+          "end": 55.22,
+          "prob": 0.942
+        },
+        {
+          "w": " I",
+          "start": 55.22,
+          "end": 55.52,
+          "prob": 1.0
+        },
+        {
+          "w": " immediately",
+          "start": 55.52,
+          "end": 55.82,
+          "prob": 1.0
+        },
+        {
+          "w": " stood",
+          "start": 55.82,
+          "end": 56.16,
+          "prob": 1.0
+        },
+        {
+          "w": " up,",
+          "start": 56.16,
+          "end": 56.44,
+          "prob": 1.0
+        },
+        {
+          "w": " got",
+          "start": 56.46,
+          "end": 56.6,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 56.6,
+          "end": 56.74,
+          "prob": 0.761
+        },
+        {
+          "w": " parade",
+          "start": 56.74,
+          "end": 56.98,
+          "prob": 0.999
+        },
+        {
+          "w": " rest,",
+          "start": 56.98,
+          "end": 57.26,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 57.4,
+      "end": 58.16,
+      "text": "and he took the book.",
+      "words": [
+        {
+          "w": " and",
+          "start": 57.4,
+          "end": 57.62,
+          "prob": 1.0
+        },
+        {
+          "w": " he",
+          "start": 57.62,
+          "end": 57.72,
+          "prob": 1.0
+        },
+        {
+          "w": " took",
+          "start": 57.72,
+          "end": 57.88,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 57.88,
+          "end": 58.02,
+          "prob": 1.0
+        },
+        {
+          "w": " book.",
+          "start": 58.02,
+          "end": 58.16,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 58.22,
+      "end": 60.58,
+      "text": "And he looked at it, and he gave me a look",
+      "words": [
+        {
+          "w": " And",
+          "start": 58.22,
+          "end": 58.4,
+          "prob": 0.003
+        },
+        {
+          "w": " he",
+          "start": 58.4,
+          "end": 59.02,
+          "prob": 0.992
+        },
+        {
+          "w": " looked",
+          "start": 59.02,
+          "end": 59.2,
+          "prob": 0.982
+        },
+        {
+          "w": " at",
+          "start": 59.2,
+          "end": 59.38,
+          "prob": 1.0
+        },
+        {
+          "w": " it,",
+          "start": 59.38,
+          "end": 59.6,
+          "prob": 0.998
+        },
+        {
+          "w": " and",
+          "start": 59.62,
+          "end": 59.88,
+          "prob": 1.0
+        },
+        {
+          "w": " he",
+          "start": 59.88,
+          "end": 59.98,
+          "prob": 1.0
+        },
+        {
+          "w": " gave",
+          "start": 59.98,
+          "end": 60.16,
+          "prob": 1.0
+        },
+        {
+          "w": " me",
+          "start": 60.16,
+          "end": 60.28,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 60.28,
+          "end": 60.38,
+          "prob": 1.0
+        },
+        {
+          "w": " look",
+          "start": 60.38,
+          "end": 60.58,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 60.58,
+      "end": 63.86,
+      "text": "that I didn't know that battalion sergeant majors were capable of.",
+      "words": [
+        {
+          "w": " that",
+          "start": 60.58,
+          "end": 60.76,
+          "prob": 0.998
+        },
+        {
+          "w": " I",
+          "start": 60.76,
+          "end": 60.9,
+          "prob": 1.0
+        },
+        {
+          "w": " didn't",
+          "start": 60.9,
+          "end": 61.18,
+          "prob": 1.0
+        },
+        {
+          "w": " know",
+          "start": 61.18,
+          "end": 61.44,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 61.44,
+          "end": 62.04,
+          "prob": 0.997
+        },
+        {
+          "w": " battalion",
+          "start": 62.04,
+          "end": 62.46,
+          "prob": 0.954
+        },
+        {
+          "w": " sergeant",
+          "start": 62.46,
+          "end": 62.78,
+          "prob": 0.999
+        },
+        {
+          "w": " majors",
+          "start": 62.78,
+          "end": 62.98,
+          "prob": 0.996
+        },
+        {
+          "w": " were",
+          "start": 62.98,
+          "end": 63.22,
+          "prob": 1.0
+        },
+        {
+          "w": " capable",
+          "start": 63.22,
+          "end": 63.48,
+          "prob": 1.0
+        },
+        {
+          "w": " of.",
+          "start": 63.48,
+          "end": 63.86,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 64.32,
+      "end": 65.4,
+      "text": "He looked happy.",
+      "words": [
+        {
+          "w": " He",
+          "start": 64.32,
+          "end": 64.76,
+          "prob": 1.0
+        },
+        {
+          "w": " looked",
+          "start": 64.76,
+          "end": 65.0,
+          "prob": 0.999
+        },
+        {
+          "w": " happy.",
+          "start": 65.0,
+          "end": 65.4,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 65.54,
+      "end": 67.84,
+      "text": "It wasn't like any other look I had seen from him.",
+      "words": [
+        {
+          "w": " It",
+          "start": 65.54,
+          "end": 65.84,
+          "prob": 1.0
+        },
+        {
+          "w": " wasn't",
+          "start": 65.84,
+          "end": 66.14,
+          "prob": 1.0
+        },
+        {
+          "w": " like",
+          "start": 66.14,
+          "end": 66.34,
+          "prob": 1.0
+        },
+        {
+          "w": " any",
+          "start": 66.34,
+          "end": 66.56,
+          "prob": 1.0
+        },
+        {
+          "w": " other",
+          "start": 66.56,
+          "end": 66.78,
+          "prob": 1.0
+        },
+        {
+          "w": " look",
+          "start": 66.78,
+          "end": 66.98,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 66.98,
+          "end": 67.12,
+          "prob": 1.0
+        },
+        {
+          "w": " had",
+          "start": 67.12,
+          "end": 67.22,
+          "prob": 1.0
+        },
+        {
+          "w": " seen",
+          "start": 67.22,
+          "end": 67.44,
+          "prob": 1.0
+        },
+        {
+          "w": " from",
+          "start": 67.44,
+          "end": 67.66,
+          "prob": 1.0
+        },
+        {
+          "w": " him.",
+          "start": 67.66,
+          "end": 67.84,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 67.96,
+      "end": 69.8,
+      "text": "He was a stern, cold man",
+      "words": [
+        {
+          "w": " He",
+          "start": 67.96,
+          "end": 68.2,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 68.2,
+          "end": 68.3,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 68.3,
+          "end": 68.42,
+          "prob": 1.0
+        },
+        {
+          "w": " stern,",
+          "start": 68.42,
+          "end": 68.86,
+          "prob": 1.0
+        },
+        {
+          "w": " cold",
+          "start": 68.94,
+          "end": 69.42,
+          "prob": 1.0
+        },
+        {
+          "w": " man",
+          "start": 69.42,
+          "end": 69.8,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 69.8,
+      "end": 72.36,
+      "text": "who had to wrangle thousands of Marines",
+      "words": [
+        {
+          "w": " who",
+          "start": 69.8,
+          "end": 70.36,
+          "prob": 0.994
+        },
+        {
+          "w": " had",
+          "start": 70.36,
+          "end": 70.6,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 70.6,
+          "end": 70.8,
+          "prob": 1.0
+        },
+        {
+          "w": " wrangle",
+          "start": 70.8,
+          "end": 71.16,
+          "prob": 1.0
+        },
+        {
+          "w": " thousands",
+          "start": 71.16,
+          "end": 71.72,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 71.72,
+          "end": 72.12,
+          "prob": 1.0
+        },
+        {
+          "w": " Marines",
+          "start": 72.12,
+          "end": 72.36,
+          "prob": 0.633
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 72.36,
+      "end": 73.98,
+      "text": "and keep them all in line.",
+      "words": [
+        {
+          "w": " and",
+          "start": 72.36,
+          "end": 72.96,
+          "prob": 0.996
+        },
+        {
+          "w": " keep",
+          "start": 72.96,
+          "end": 73.26,
+          "prob": 1.0
+        },
+        {
+          "w": " them",
+          "start": 73.26,
+          "end": 73.44,
+          "prob": 1.0
+        },
+        {
+          "w": " all",
+          "start": 73.44,
+          "end": 73.6,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 73.6,
+          "end": 73.72,
+          "prob": 1.0
+        },
+        {
+          "w": " line.",
+          "start": 73.72,
+          "end": 73.98,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 74.08,
+      "end": 74.98,
+      "text": "He was the hammer.",
+      "words": [
+        {
+          "w": " He",
+          "start": 74.08,
+          "end": 74.38,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 74.38,
+          "end": 74.56,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 74.56,
+          "end": 74.68,
+          "prob": 0.999
+        },
+        {
+          "w": " hammer.",
+          "start": 74.68,
+          "end": 74.98,
+          "prob": 0.954
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 75.18,
+      "end": 77.6,
+      "text": "So he said, handing me the book back,",
+      "words": [
+        {
+          "w": " So",
+          "start": 75.18,
+          "end": 75.62,
+          "prob": 0.999
+        },
+        {
+          "w": " he",
+          "start": 75.62,
+          "end": 76.0,
+          "prob": 0.722
+        },
+        {
+          "w": " said,",
+          "start": 76.0,
+          "end": 76.3,
+          "prob": 1.0
+        },
+        {
+          "w": " handing",
+          "start": 76.48,
+          "end": 76.98,
+          "prob": 0.998
+        },
+        {
+          "w": " me",
+          "start": 76.98,
+          "end": 77.14,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 77.14,
+          "end": 77.24,
+          "prob": 1.0
+        },
+        {
+          "w": " book",
+          "start": 77.24,
+          "end": 77.38,
+          "prob": 1.0
+        },
+        {
+          "w": " back,",
+          "start": 77.38,
+          "end": 77.6,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 77.82,
+      "end": 80.42,
+      "text": "sit down and read this entire book.",
+      "words": [
+        {
+          "w": " sit",
+          "start": 77.82,
+          "end": 78.22,
+          "prob": 0.974
+        },
+        {
+          "w": " down",
+          "start": 78.22,
+          "end": 78.58,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 78.58,
+          "end": 79.08,
+          "prob": 0.995
+        },
+        {
+          "w": " read",
+          "start": 79.08,
+          "end": 79.4,
+          "prob": 1.0
+        },
+        {
+          "w": " this",
+          "start": 79.4,
+          "end": 79.62,
+          "prob": 1.0
+        },
+        {
+          "w": " entire",
+          "start": 79.62,
+          "end": 79.96,
+          "prob": 1.0
+        },
+        {
+          "w": " book.",
+          "start": 79.96,
+          "end": 80.42,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 80.6,
+      "end": 82.32,
+      "text": "And I sat down,",
+      "words": [
+        {
+          "w": " And",
+          "start": 80.6,
+          "end": 80.92,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 80.92,
+          "end": 81.44,
+          "prob": 1.0
+        },
+        {
+          "w": " sat",
+          "start": 81.44,
+          "end": 81.88,
+          "prob": 1.0
+        },
+        {
+          "w": " down,",
+          "start": 81.88,
+          "end": 82.32,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 82.38,
+      "end": 84.56,
+      "text": "and I read it all the way to the end.",
+      "words": [
+        {
+          "w": " and",
+          "start": 82.38,
+          "end": 82.74,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 82.74,
+          "end": 82.88,
+          "prob": 1.0
+        },
+        {
+          "w": " read",
+          "start": 82.88,
+          "end": 83.16,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 83.16,
+          "end": 83.36,
+          "prob": 1.0
+        },
+        {
+          "w": " all",
+          "start": 83.36,
+          "end": 83.76,
+          "prob": 0.968
+        },
+        {
+          "w": " the",
+          "start": 83.76,
+          "end": 83.94,
+          "prob": 1.0
+        },
+        {
+          "w": " way",
+          "start": 83.94,
+          "end": 84.06,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 84.06,
+          "end": 84.18,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 84.18,
+          "end": 84.3,
+          "prob": 1.0
+        },
+        {
+          "w": " end.",
+          "start": 84.3,
+          "end": 84.56,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 84.7,
+      "end": 87.04,
+      "text": "And it was the most I've ever read in a single sitting,",
+      "words": [
+        {
+          "w": " And",
+          "start": 84.7,
+          "end": 85.0,
+          "prob": 1.0
+        },
+        {
+          "w": " it",
+          "start": 85.0,
+          "end": 85.12,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 85.12,
+          "end": 85.28,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 85.28,
+          "end": 85.36,
+          "prob": 1.0
+        },
+        {
+          "w": " most",
+          "start": 85.36,
+          "end": 85.54,
+          "prob": 1.0
+        },
+        {
+          "w": " I've",
+          "start": 85.54,
+          "end": 85.8,
+          "prob": 1.0
+        },
+        {
+          "w": " ever",
+          "start": 85.8,
+          "end": 85.9,
+          "prob": 1.0
+        },
+        {
+          "w": " read",
+          "start": 85.9,
+          "end": 86.18,
+          "prob": 1.0
+        },
+        {
+          "w": " in",
+          "start": 86.18,
+          "end": 86.4,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 86.4,
+          "end": 86.48,
+          "prob": 1.0
+        },
+        {
+          "w": " single",
+          "start": 86.48,
+          "end": 86.72,
+          "prob": 1.0
+        },
+        {
+          "w": " sitting,",
+          "start": 86.72,
+          "end": 87.04,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 87.04,
+      "end": 90.32,
+      "text": "and I think I was sitting there for 12 or 13 hours.",
+      "words": [
+        {
+          "w": " and",
+          "start": 87.04,
+          "end": 87.4,
+          "prob": 0.869
+        },
+        {
+          "w": " I",
+          "start": 87.4,
+          "end": 87.56,
+          "prob": 0.996
+        },
+        {
+          "w": " think",
+          "start": 87.56,
+          "end": 87.84,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 87.84,
+          "end": 87.98,
+          "prob": 1.0
+        },
+        {
+          "w": " was",
+          "start": 87.98,
+          "end": 88.1,
+          "prob": 1.0
+        },
+        {
+          "w": " sitting",
+          "start": 88.1,
+          "end": 88.32,
+          "prob": 1.0
+        },
+        {
+          "w": " there",
+          "start": 88.32,
+          "end": 88.54,
+          "prob": 1.0
+        },
+        {
+          "w": " for",
+          "start": 88.54,
+          "end": 88.76,
+          "prob": 1.0
+        },
+        {
+          "w": " 12",
+          "start": 88.76,
+          "end": 89.16,
+          "prob": 0.997
+        },
+        {
+          "w": " or",
+          "start": 89.16,
+          "end": 89.52,
+          "prob": 1.0
+        },
+        {
+          "w": " 13",
+          "start": 89.52,
+          "end": 89.88,
+          "prob": 1.0
+        },
+        {
+          "w": " hours.",
+          "start": 89.88,
+          "end": 90.32,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 90.54,
+      "end": 92.32,
+      "text": "When I was done, I knew how to budget,",
+      "words": [
+        {
+          "w": " When",
+          "start": 90.54,
+          "end": 90.82,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 90.82,
+          "end": 90.94,
+          "prob": 0.949
+        },
+        {
+          "w": " was",
+          "start": 90.94,
+          "end": 91.06,
+          "prob": 1.0
+        },
+        {
+          "w": " done,",
+          "start": 91.06,
+          "end": 91.3,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 91.4,
+          "end": 91.68,
+          "prob": 1.0
+        },
+        {
+          "w": " knew",
+          "start": 91.68,
+          "end": 91.84,
+          "prob": 1.0
+        },
+        {
+          "w": " how",
+          "start": 91.84,
+          "end": 91.96,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 91.96,
+          "end": 92.04,
+          "prob": 1.0
+        },
+        {
+          "w": " budget,",
+          "start": 92.04,
+          "end": 92.32,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 92.44,
+      "end": 94.12,
+      "text": "I knew the basics of personal finance,",
+      "words": [
+        {
+          "w": " I",
+          "start": 92.44,
+          "end": 92.66,
+          "prob": 1.0
+        },
+        {
+          "w": " knew",
+          "start": 92.66,
+          "end": 92.82,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 92.82,
+          "end": 92.94,
+          "prob": 1.0
+        },
+        {
+          "w": " basics",
+          "start": 92.94,
+          "end": 93.22,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 93.22,
+          "end": 93.4,
+          "prob": 1.0
+        },
+        {
+          "w": " personal",
+          "start": 93.4,
+          "end": 93.68,
+          "prob": 1.0
+        },
+        {
+          "w": " finance,",
+          "start": 93.68,
+          "end": 94.12,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 94.3,
+      "end": 95.82,
+      "text": "and I knew to avoid bankruptcy,",
+      "words": [
+        {
+          "w": " and",
+          "start": 94.3,
+          "end": 94.58,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 94.58,
+          "end": 94.72,
+          "prob": 1.0
+        },
+        {
+          "w": " knew",
+          "start": 94.72,
+          "end": 94.92,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 94.92,
+          "end": 95.12,
+          "prob": 0.996
+        },
+        {
+          "w": " avoid",
+          "start": 95.12,
+          "end": 95.36,
+          "prob": 1.0
+        },
+        {
+          "w": " bankruptcy,",
+          "start": 95.36,
+          "end": 95.82,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 95.9,
+      "end": 97.78,
+      "text": "which I didn't know anything about.",
+      "words": [
+        {
+          "w": " which",
+          "start": 95.9,
+          "end": 96.5,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 96.5,
+          "end": 96.84,
+          "prob": 1.0
+        },
+        {
+          "w": " didn't",
+          "start": 96.84,
+          "end": 97.1,
+          "prob": 1.0
+        },
+        {
+          "w": " know",
+          "start": 97.1,
+          "end": 97.22,
+          "prob": 1.0
+        },
+        {
+          "w": " anything",
+          "start": 97.22,
+          "end": 97.48,
+          "prob": 1.0
+        },
+        {
+          "w": " about.",
+          "start": 97.48,
+          "end": 97.78,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 97.92,
+      "end": 100.48,
+      "text": "But Dave Ramsey knew about it, so I'm glad I read the book.",
+      "words": [
+        {
+          "w": " But",
+          "start": 97.92,
+          "end": 98.14,
+          "prob": 0.994
+        },
+        {
+          "w": " Dave",
+          "start": 98.14,
+          "end": 98.36,
+          "prob": 0.997
+        },
+        {
+          "w": " Ramsey",
+          "start": 98.36,
+          "end": 98.68,
+          "prob": 1.0
+        },
+        {
+          "w": " knew",
+          "start": 98.68,
+          "end": 98.82,
+          "prob": 1.0
+        },
+        {
+          "w": " about",
+          "start": 98.82,
+          "end": 99.04,
+          "prob": 1.0
+        },
+        {
+          "w": " it,",
+          "start": 99.04,
+          "end": 99.2,
+          "prob": 1.0
+        },
+        {
+          "w": " so",
+          "start": 99.26,
+          "end": 99.48,
+          "prob": 1.0
+        },
+        {
+          "w": " I'm",
+          "start": 99.48,
+          "end": 99.76,
+          "prob": 1.0
+        },
+        {
+          "w": " glad",
+          "start": 99.76,
+          "end": 99.92,
+          "prob": 1.0
+        },
+        {
+          "w": " I",
+          "start": 99.92,
+          "end": 100.06,
+          "prob": 1.0
+        },
+        {
+          "w": " read",
+          "start": 100.06,
+          "end": 100.22,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 100.22,
+          "end": 100.32,
+          "prob": 1.0
+        },
+        {
+          "w": " book.",
+          "start": 100.32,
+          "end": 100.48,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 100.62,
+      "end": 102.34,
+      "text": "Pick one book. Take the number of pages",
+      "words": [
+        {
+          "w": " Pick",
+          "start": 100.62,
+          "end": 100.78,
+          "prob": 0.997
+        },
+        {
+          "w": " one",
+          "start": 100.78,
+          "end": 101.02,
+          "prob": 1.0
+        },
+        {
+          "w": " book.",
+          "start": 101.02,
+          "end": 101.3,
+          "prob": 1.0
+        },
+        {
+          "w": " Take",
+          "start": 101.42,
+          "end": 101.6,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 101.6,
+          "end": 101.74,
+          "prob": 1.0
+        },
+        {
+          "w": " number",
+          "start": 101.74,
+          "end": 101.92,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 101.92,
+          "end": 102.02,
+          "prob": 1.0
+        },
+        {
+          "w": " pages",
+          "start": 102.02,
+          "end": 102.34,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 102.34,
+      "end": 104.52,
+      "text": "and divide by the time period that you're targeting for.",
+      "words": [
+        {
+          "w": " and",
+          "start": 102.34,
+          "end": 102.58,
+          "prob": 0.959
+        },
+        {
+          "w": " divide",
+          "start": 102.58,
+          "end": 102.86,
+          "prob": 1.0
+        },
+        {
+          "w": " by",
+          "start": 102.86,
+          "end": 103.1,
+          "prob": 1.0
+        },
+        {
+          "w": " the",
+          "start": 103.1,
+          "end": 103.18,
+          "prob": 1.0
+        },
+        {
+          "w": " time",
+          "start": 103.18,
+          "end": 103.4,
+          "prob": 1.0
+        },
+        {
+          "w": " period",
+          "start": 103.4,
+          "end": 103.64,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 103.64,
+          "end": 103.86,
+          "prob": 0.998
+        },
+        {
+          "w": " you're",
+          "start": 103.86,
+          "end": 104.0,
+          "prob": 1.0
+        },
+        {
+          "w": " targeting",
+          "start": 104.0,
+          "end": 104.28,
+          "prob": 1.0
+        },
+        {
+          "w": " for.",
+          "start": 104.28,
+          "end": 104.52,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 104.66,
+      "end": 107.04,
+      "text": "Then you're going to have your number of pages that you should read per day.",
+      "words": [
+        {
+          "w": " Then",
+          "start": 104.66,
+          "end": 104.92,
+          "prob": 1.0
+        },
+        {
+          "w": " you're",
+          "start": 104.92,
+          "end": 105.04,
+          "prob": 0.998
+        },
+        {
+          "w": " going",
+          "start": 105.04,
+          "end": 105.1,
+          "prob": 0.619
+        },
+        {
+          "w": " to",
+          "start": 105.1,
+          "end": 105.16,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 105.16,
+          "end": 105.28,
+          "prob": 1.0
+        },
+        {
+          "w": " your",
+          "start": 105.28,
+          "end": 105.36,
+          "prob": 0.999
+        },
+        {
+          "w": " number",
+          "start": 105.36,
+          "end": 105.58,
+          "prob": 1.0
+        },
+        {
+          "w": " of",
+          "start": 105.58,
+          "end": 105.7,
+          "prob": 1.0
+        },
+        {
+          "w": " pages",
+          "start": 105.7,
+          "end": 105.98,
+          "prob": 1.0
+        },
+        {
+          "w": " that",
+          "start": 105.98,
+          "end": 106.14,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 106.14,
+          "end": 106.26,
+          "prob": 1.0
+        },
+        {
+          "w": " should",
+          "start": 106.26,
+          "end": 106.42,
+          "prob": 1.0
+        },
+        {
+          "w": " read",
+          "start": 106.42,
+          "end": 106.66,
+          "prob": 1.0
+        },
+        {
+          "w": " per",
+          "start": 106.66,
+          "end": 106.8,
+          "prob": 1.0
+        },
+        {
+          "w": " day.",
+          "start": 106.8,
+          "end": 107.04,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 107.18,
+      "end": 107.76,
+      "text": "Set a time.",
+      "words": [
+        {
+          "w": " Set",
+          "start": 107.18,
+          "end": 107.4,
+          "prob": 0.987
+        },
+        {
+          "w": " a",
+          "start": 107.4,
+          "end": 107.5,
+          "prob": 1.0
+        },
+        {
+          "w": " time.",
+          "start": 107.5,
+          "end": 107.76,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 107.92,
+      "end": 110.86,
+      "text": "Usually I like to read a little bit after a workout,",
+      "words": [
+        {
+          "w": " Usually",
+          "start": 107.92,
+          "end": 108.32,
+          "prob": 0.999
+        },
+        {
+          "w": " I",
+          "start": 108.32,
+          "end": 108.6,
+          "prob": 0.817
+        },
+        {
+          "w": " like",
+          "start": 108.6,
+          "end": 108.74,
+          "prob": 1.0
+        },
+        {
+          "w": " to",
+          "start": 108.74,
+          "end": 108.94,
+          "prob": 1.0
+        },
+        {
+          "w": " read",
+          "start": 108.94,
+          "end": 109.36,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 109.36,
+          "end": 109.56,
+          "prob": 1.0
+        },
+        {
+          "w": " little",
+          "start": 109.56,
+          "end": 109.8,
+          "prob": 1.0
+        },
+        {
+          "w": " bit",
+          "start": 109.8,
+          "end": 110.0,
+          "prob": 1.0
+        },
+        {
+          "w": " after",
+          "start": 110.0,
+          "end": 110.44,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 110.44,
+          "end": 110.6,
+          "prob": 1.0
+        },
+        {
+          "w": " workout,",
+          "start": 110.6,
+          "end": 110.86,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 110.94,
+      "end": 112.66,
+      "text": "if I have time, and right before bed.",
+      "words": [
+        {
+          "w": " if",
+          "start": 110.94,
+          "end": 111.16,
+          "prob": 0.999
+        },
+        {
+          "w": " I",
+          "start": 111.16,
+          "end": 111.26,
+          "prob": 1.0
+        },
+        {
+          "w": " have",
+          "start": 111.26,
+          "end": 111.42,
+          "prob": 0.999
+        },
+        {
+          "w": " time,",
+          "start": 111.42,
+          "end": 111.7,
+          "prob": 1.0
+        },
+        {
+          "w": " and",
+          "start": 111.82,
+          "end": 112.1,
+          "prob": 1.0
+        },
+        {
+          "w": " right",
+          "start": 112.1,
+          "end": 112.22,
+          "prob": 0.99
+        },
+        {
+          "w": " before",
+          "start": 112.22,
+          "end": 112.44,
+          "prob": 1.0
+        },
+        {
+          "w": " bed.",
+          "start": 112.44,
+          "end": 112.66,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 112.84,
+      "end": 114.12,
+      "text": "Create a disciplined reading schedule,",
+      "words": [
+        {
+          "w": " Create",
+          "start": 112.84,
+          "end": 113.14,
+          "prob": 1.0
+        },
+        {
+          "w": " a",
+          "start": 113.14,
+          "end": 113.26,
+          "prob": 1.0
+        },
+        {
+          "w": " disciplined",
+          "start": 113.26,
+          "end": 113.5,
+          "prob": 0.973
+        },
+        {
+          "w": " reading",
+          "start": 113.5,
+          "end": 113.76,
+          "prob": 1.0
+        },
+        {
+          "w": " schedule,",
+          "start": 113.76,
+          "end": 114.12,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 114.24,
+      "end": 116.06,
+      "text": "and get started. See you tomorrow.",
+      "words": [
+        {
+          "w": " and",
+          "start": 114.24,
+          "end": 114.54,
+          "prob": 0.999
+        },
+        {
+          "w": " get",
+          "start": 114.54,
+          "end": 114.66,
+          "prob": 0.999
+        },
+        {
+          "w": " started.",
+          "start": 114.66,
+          "end": 114.92,
+          "prob": 1.0
+        },
+        {
+          "w": " See",
+          "start": 115.46,
+          "end": 115.86,
+          "prob": 1.0
+        },
+        {
+          "w": " you",
+          "start": 115.86,
+          "end": 115.92,
+          "prob": 0.995
+        },
+        {
+          "w": " tomorrow.",
+          "start": 115.92,
+          "end": 116.06,
+          "prob": 0.999
+        }
+      ]
+    }
+  ]
+}
